@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke: pantalla</title>
+  <meta name="theme-color" content="#161a3a">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="host" id="host">
+
+  <header class="host-top">
+    <h1 class="display">Karaoke</h1>
+    <span id="roomChip" class="chip amber" hidden></span>
+    <span id="peopleChip" class="chip" hidden></span>
+    <span id="modeChip" class="chip" hidden></span>
+    <span id="micChip" class="chip coral">Micrófono apagado</span>
+    <span class="grow"></span>
+    <button id="btnMic" class="btn ghost small" type="button">Micrófono</button>
+    <button id="btnSettings" class="btn ghost small" type="button">Reglas</button>
+    <button id="btnControl" class="btn ghost small" type="button">Control desde el celular</button>
+    <button id="btnFull" class="btn ghost small" type="button">Pantalla completa</button>
+  </header>
+
+  <section class="stage" id="stage" aria-label="Escenario">
+    <div class="stage-head">
+      <div class="who display" id="who"></div>
+      <div class="what" id="what"></div>
+    </div>
+    <span class="chip tonechip" id="toneChip" hidden>Escuchando</span>
+
+    <div class="lyrics-wrap" id="lyricsWrap">
+      <div id="lyrics" hidden></div>
+      <div id="idleMsg" class="idle-msg"></div>
+    </div>
+
+    <div class="stage-foot">
+      <canvas id="ribbon" aria-label="Línea de la voz"></canvas>
+      <div class="score-live"><div class="n display" id="liveScore">–</div><div class="l">puntaje parcial</div></div>
+    </div>
+
+    <div class="floaters" id="floaters" aria-hidden="true"></div>
+    <div id="overlay" class="overlay" hidden></div>
+  </section>
+
+  <aside class="side">
+    <div class="panel qr-panel">
+      <canvas id="qr" width="150" height="150" aria-label="Código QR para entrar"></canvas>
+      <div>
+        <h2>Entra con tu celular</h2>
+        <div class="code display" id="roomCode">----</div>
+        <p class="hint" id="roomUrl"></p>
+      </div>
+    </div>
+    <div class="panel"><h2>Siguientes</h2><ol class="list" id="nextList"></ol></div>
+    <div class="panel"><h2>Marcador de la noche</h2><ol class="list" id="boardList"></ol></div>
+    <div class="video-box" id="videoBox"><div id="ytPlayer"></div></div>
+  </aside>
+
+  <footer class="host-bar" id="bar">
+    <button id="btnNext" class="btn mint" type="button" hidden>Llamar al siguiente</button>
+    <button id="btnStart" class="btn mint" type="button" hidden>Empezar ya</button>
+    <button id="btnPass" class="btn amber" type="button" hidden>Pasar su turno</button>
+    <button id="btnSkip" class="btn ghost" type="button" hidden>Saltar</button>
+    <button id="btnFinish" class="btn ghost" type="button" hidden>Terminar canción</button>
+    <span class="sep"></span>
+    <button id="btnOffMinus" class="btn ghost small" type="button" title="La letra va adelantada: retrasarla medio segundo" hidden>Letra −0.5 s</button>
+    <button id="btnOffPlus" class="btn ghost small" type="button" title="La letra va atrasada: adelantarla medio segundo" hidden>Letra +0.5 s</button>
+    <button id="btnVideoPick" class="btn ghost small" type="button" hidden>Cambiar video</button>
+    <button id="btnMode" class="btn ghost small" type="button">Ver video grande</button>
+  </footer>
+</div>
+
+<!-- Inicio: crear o reanudar sala -->
+<dialog id="dlgStart">
+  <h2 class="display">Karaoke</h2>
+  <div class="stack">
+    <p class="hint" id="startInfo"></p>
+    <button id="btnCreate" class="btn big" type="button">Crear sala nueva</button>
+    <button id="btnResume" class="btn ghost" type="button" hidden>Reanudar sala</button>
+    <p class="hint">Después abre el micrófono desde el botón Micrófono y presiona Pantalla completa.</p>
+  </div>
+</dialog>
+
+<!-- Micrófono -->
+<dialog id="dlgMic">
+  <h2>Micrófono y voz</h2>
+  <div class="stack">
+    <p id="micStatus" class="status">Aún no hay micrófono activo.</p>
+    <div class="row"><button id="btnMicOn" class="btn" type="button">Activar micrófono</button><button id="btnMicClean" class="btn mint small" type="button">Modo calificación limpia</button></div>
+    <div class="field"><label for="micInput">Entrada de audio</label><select id="micInput"><option>Activa el micrófono primero</option></select></div>
+    <div class="field"><label for="micChannel">Canal del receptor</label>
+      <select id="micChannel"><option value="auto">Automático (recomendado)</option><option value="mix">Mezcla de los dos micrófonos</option><option value="left">Solo izquierdo</option><option value="right">Solo derecho</option></select>
+      <p id="micLevels" class="hint"></p></div>
+    <div class="field"><label for="micThr">Umbral de voz <span id="micThrVal" class="hint"></span></label><input id="micThr" type="range" min="0" max="100" step="1">
+      <div class="row"><button id="btnCalib" class="btn ghost small" type="button" disabled>Calibrar con silencio</button><span class="hint">Sin cantar y con la música de fondo.</span></div></div>
+    <div class="field"><span class="lbl">Procesamiento del navegador</span>
+      <label class="check"><input id="chkEcho" type="checkbox"><span>Cancelación de eco<small>Puede recortar la voz.</small></span></label>
+      <label class="check"><input id="chkNs" type="checkbox"><span>Supresión de ruido<small>Algunos receptores recortan notas sostenidas.</small></span></label>
+      <label class="check"><input id="chkAgc" type="checkbox"><span>Volumen automático<small>Déjalo apagado para calificar.</small></span></label></div>
+    <hr style="border:0;border-top:2px solid var(--line);width:100%">
+    <label class="check"><input id="chkAmp" type="checkbox" disabled><span>Amplificar mi voz por la salida de audio<small>Empieza con el volumen bajo. Puede silbar si el micrófono está cerca de la bocina.</small></span></label>
+    <div class="field"><label for="micVol">Volumen de la voz <span id="micVolVal" class="hint"></span></label><input id="micVol" type="range" min="0" max="100"></div>
+    <div class="field"><label for="micRev">Reverberación <span id="micRevVal" class="hint"></span></label><input id="micRev" type="range" min="0" max="100"></div>
+    <div class="field"><label for="micOut">Salida de la voz</label><select id="micOut"><option value="">Predeterminada del sistema</option></select>
+      <p class="hint">El video siempre sale por la salida predeterminada del sistema. Para que música y voz salgan juntas, elige esa misma salida como predeterminada en Windows.</p></div>
+    <p id="micWarn" class="status warn" hidden></p>
+    <div class="row"><a class="btn ghost small" href="prueba.html" target="_blank" rel="noopener">Laboratorio de micrófono</a><span class="grow"></span><button class="btn" id="btnMicClose" type="button">Listo</button></div>
+  </div>
+</dialog>
+
+<!-- Reglas -->
+<dialog id="dlgSettings">
+  <h2>Reglas de la sala</h2>
+  <div class="stack">
+    <div class="field"><label for="sDiff">Dificultad de la calificación</label><select id="sDiff"><option value="fiesta">Fiesta (muy tolerante)</option><option value="normal">Normal</option><option value="pro">Pro</option></select></div>
+    <div class="field"><label for="sMaxCons">Canciones seguidas por persona</label><input id="sMaxCons" type="number" min="1" max="5"><p class="hint">Si nadie más está esperando, puede seguir.</p></div>
+    <div class="field"><label for="sReady">Segundos para decir "estoy listo"</label><input id="sReady" type="number" min="10" max="300"></div>
+    <div class="field"><label for="sPassSpots">Lugares que se recorre quien pasa su turno</label><input id="sPassSpots" type="number" min="1" max="6"></div>
+    <div class="field"><label for="sMaxPass">Pases permitidos por canción</label><input id="sMaxPass" type="number" min="0" max="5"></div>
+    <div class="field"><label for="sMaxPend">Canciones pendientes por persona</label><input id="sMaxPend" type="number" min="1" max="10"></div>
+    <div class="field"><label for="sExplicit">Contenido explícito</label><select id="sExplicit"><option value="etiqueta">Permitir, con etiqueta</option><option value="ocultar-si">Ocultar las explícitas seguras</option><option value="ocultar-todo">Ocultar las explícitas y las posibles</option></select></div>
+    <label class="check"><input id="sAuto" type="checkbox"><span>Pasar solo al siguiente cantante<small>Si lo apagas, tú presionas Llamar al siguiente.</small></span></label>
+    <label class="check"><input id="sNarrate" type="checkbox"><span>Anunciar el nombre en voz alta</span></label>
+    <div class="row"><button class="btn ghost" id="btnClose" type="button" style="margin-left:auto">Cerrar sala</button><button class="btn" id="btnSettingsOk" type="button">Guardar</button></div>
+  </div>
+</dialog>
+
+<!-- Control remoto -->
+<dialog id="dlgControl">
+  <h2>Control desde el celular</h2>
+  <div class="stack">
+    <p class="hint">Escanea este código con el celular del anfitrión. Permite llamar, saltar y terminar canciones sin tocar la laptop. No lo muestres a los invitados.</p>
+    <canvas id="qrControl" width="240" height="240" style="width:240px;height:240px;border-radius:12px;background:#fff;justify-self:center"></canvas>
+    <button class="btn" id="btnControlOk" type="button">Cerrar</button>
+  </div>
+</dialog>
+
+<script src="libs/qrcode.js"></script>
+<script type="module" src="js/pantalla.js"></script>
+</body>
+</html>

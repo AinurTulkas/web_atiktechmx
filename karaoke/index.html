@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke</title>
+  <meta name="theme-color" content="#161a3a">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main class="landing">
+  <div>
+    <h1 class="display">Karaoke</h1>
+    <p class="lead">Cada quien se apunta desde su celular, la letra sigue la música y la app califica tu ejecución.</p>
+  </div>
+  <div class="cards">
+    <section class="card">
+      <h2>Pantalla del karaoke</h2>
+      <p class="hint">Ábrela en la laptop o la tele. Crea la sala y muestra el QR para que entren.</p>
+      <a class="btn big block" href="pantalla.html">Crear una sala</a>
+    </section>
+    <section class="card">
+      <h2>Entrar con mi celular</h2>
+      <p class="hint">Escribe el código de cuatro letras que ves en la pantalla.</p>
+      <input id="code" class="code-input" type="text" maxlength="6" placeholder="ABCD" autocapitalize="characters" autocomplete="off" aria-label="Código de la sala">
+      <button id="go" class="btn big block" type="button">Entrar</button>
+    </section>
+    <section class="card">
+      <h2>Probar el micrófono</h2>
+      <p class="hint">Laboratorio para revisar el micrófono, el tono, el retraso y la voz amplificada.</p>
+      <a class="btn ghost block" href="prueba.html">Abrir el laboratorio</a>
+    </section>
+  </div>
+</main>
+<script>
+  (function () {
+    var input = document.getElementById('code');
+    function go() {
+      var c = input.value.trim().toUpperCase();
+      if (c) location.href = 'cantar.html?sala=' + encodeURIComponent(c);
+    }
+    document.getElementById('go').addEventListener('click', go);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
+  })();
+</script>
+</body>
+</html>

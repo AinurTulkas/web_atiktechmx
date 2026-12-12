@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Karaoke</title>
+  <meta name="theme-color" content="#161a3a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="app-top">
+    <span class="logo display">Karaoke</span>
+    <span id="roomTag" class="chip amber" hidden></span>
+    <span class="sp"></span>
+    <span id="meTag" class="chip" hidden></span>
+  </header>
+  <main class="app-main" id="main"></main>
+</div>
+<nav id="tabs" class="tabs" hidden></nav>
+<button id="reactFab" class="react-fab" type="button" aria-label="Reaccionar" hidden>👏</button>
+<div id="reactSheet" class="react-sheet" hidden></div>
+<script type="module" src="js/cantar.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Karaoke: laboratorio de micrófono</title>
+  <meta name="theme-color" content="#161a3a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%A4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/prueba.css">
+</head>
+<body>
+
+<header class="top">
+  <h1 class="display">Karaoke</h1>
+  <p class="tag">Prototipo del motor de calificación, versión 0.2.1</p>
+  <p id="browserNote" class="note" hidden></p>
+</header>
+
+<main class="layout">
+
+  <!-- ======================= ESCENARIO ======================= -->
+  <section aria-label="Escenario">
+    <div class="marquee">
+      <div class="stage-head">
+        <div id="noteName" class="note-name display" data-state="idle" aria-live="off">–</div>
+        <div id="noteDetail" class="note-detail">Activa el micrófono para empezar</div>
+        <div id="stateChip" class="chip" data-state="idle" role="status">Sin micrófono</div>
+      </div>
+
+      <div class="ribbon-wrap">
+        <canvas id="ribbon" role="img" aria-label="Línea de tu voz en los últimos segundos"></canvas>
+        <div id="countdown" class="countdown display" data-on="false" aria-live="assertive"></div>
+      </div>
+
+      <div class="meter-row">
+        <div class="meter" aria-hidden="true">
+          <div id="meterFill"></div>
+          <div id="meterThr"></div>
+        </div>
+        <div id="meterDb" class="meter-db">–</div>
+      </div>
+    </div>
+
+    <div class="session">
+      <div class="row">
+        <div class="seg" role="radiogroup" aria-label="Dificultad">
+          <input type="radio" name="difficulty" id="diffFiesta" value="fiesta"><label for="diffFiesta">Fiesta</label>
+          <input type="radio" name="difficulty" id="diffNormal" value="normal"><label for="diffNormal">Normal</label>
+          <input type="radio" name="difficulty" id="diffPro" value="pro"><label for="diffPro">Pro</label>
+        </div>
+        <span class="live-score">Puntaje parcial: <strong id="liveScore">–</strong></span>
+      </div>
+
+      <div class="row">
+        <button id="btnQuick" class="btn" type="button">Cantar 20 segundos</button>
+        <button id="btnVideo" class="btn ghost" type="button">Cantar con el video</button>
+        <button id="btnFinish" class="btn ghost" type="button" disabled>Terminar</button>
+      </div>
+
+      <div id="result" class="result" data-on="false" aria-live="polite">
+        <div class="result-top">
+          <div id="resultScore" class="result-score display">0</div>
+          <div>
+            <div id="resultStars" class="stars" aria-label="Estrellas"></div>
+            <div class="hint" id="resultMode"></div>
+          </div>
+        </div>
+        <p id="resultMsg" class="result-msg"></p>
+        <div class="bars">
+          <div class="bar"><span>Firmeza</span><div class="track"><div class="fill" id="barSteady"></div></div><span class="val" id="valSteady"></span></div>
+          <div class="bar"><span>Centrado</span><div class="track"><div class="fill" id="barCentered"></div></div><span class="val" id="valCentered"></span></div>
+          <div class="bar"><span>Variedad</span><div class="track"><div class="fill" id="barVariety"></div></div><span class="val" id="valVariety"></span></div>
+          <div class="bar"><span>Presencia</span><div class="track"><div class="fill" id="barPresence"></div></div><span class="val" id="valPresence"></span></div>
+        </div>
+        <p id="resultFoot" class="result-foot"></p>
+        <p id="resultWarn" class="status warn" hidden></p>
+      </div>
+
+      <div class="video-block">
+        <div class="field">
+          <label for="videoUrl">Video de karaoke de YouTube (opcional)</label>
+          <div class="row">
+            <input id="videoUrl" type="url" inputmode="url" placeholder="Pega el enlace del video" style="flex:1; min-width: 220px;">
+            <button id="btnLoadVideo" class="btn small" type="button">Cargar</button>
+          </div>
+        </div>
+        <p id="videoMsg" class="hint">El video se queda visible, como lo exige YouTube. Si no lo cargas, usa la prueba de 20 segundos.</p>
+        <div class="video-box"><div id="ytPlayer"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTROLES ======================= -->
+  <aside class="controls" aria-label="Controles">
+
+    <details open>
+      <summary>Micrófono</summary>
+      <div class="panel">
+        <div class="row">
+          <button id="btnActivate" class="btn" type="button">Activar micrófono</button>
+          <button id="btnAutoDetect" class="btn ghost small" type="button" disabled>Detectar al hablar</button>
+        </div>
+        <p id="micStatus" class="status">Aún no hay micrófono activo.</p>
+
+        <div class="field">
+          <label for="inputSelect">Entrada de audio</label>
+          <select id="inputSelect" disabled><option>Activa el micrófono primero</option></select>
+        </div>
+
+        <div id="detectList" class="detect-list" aria-live="polite"></div>
+
+        <div class="field">
+          <label for="channelSelect">Canal del receptor</label>
+          <select id="channelSelect">
+            <option value="auto">Automático (recomendado)</option>
+            <option value="mix">Mezcla de los dos micrófonos</option>
+            <option value="left">Solo izquierdo</option>
+            <option value="right">Solo derecho</option>
+          </select>
+          <p id="chLevels" class="hint"></p>
+        </div>
+
+        <div class="field">
+          <label for="thrRange">Umbral de voz <span class="value" id="thrValue"></span></label>
+          <input id="thrRange" type="range" min="0" max="100" step="1">
+          <div class="row">
+            <button id="btnCalibrate" class="btn ghost small" type="button" disabled>Calibrar con silencio</button>
+            <span class="hint">Calibra sin cantar, con la música de fondo si la habrá.</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="lbl">Procesamiento del navegador</span>
+          <label class="check"><input id="chkEcho" type="checkbox"><span>Cancelación de eco<small>Ayuda contra silbidos al amplificar. Puede recortar la voz.</small></span></label>
+          <label class="check"><input id="chkNs" type="checkbox"><span>Supresión de ruido<small>Algunos receptores recortan las notas sostenidas.</small></span></label>
+          <label class="check"><input id="chkAgc" type="checkbox"><span>Control automático de volumen<small>Deja apagado para calificar.</small></span></label>
+        </div>
+
+        <p id="trackInfo" class="hint"></p>
+        <div class="row">
+          <button id="btnClean" class="btn mint small" type="button">Modo calificación limpia</button>
+          <span class="hint">Apaga eco, ruido, volumen automático y la voz amplificada.</span>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Voz amplificada</summary>
+      <div class="panel">
+        <label class="check"><input id="chkAmplify" type="checkbox" disabled><span>Amplificar mi voz<small>Sale por la salida de audio elegida. Empieza con el volumen bajo.</small></span></label>
+
+        <div class="field">
+          <label for="volRange">Volumen de la voz <span class="value" id="volValue"></span></label>
+          <input id="volRange" type="range" min="0" max="100" step="1">
+        </div>
+        <div class="field">
+          <label for="revRange">Reverberación <span class="value" id="revValue"></span></label>
+          <input id="revRange" type="range" min="0" max="100" step="1">
+        </div>
+        <div class="field">
+          <label for="outputSelect">Salida de la voz</label>
+          <select id="outputSelect"><option value="">Predeterminada del sistema</option></select>
+          <p id="outputNote" class="hint">El video de YouTube siempre sale por la salida predeterminada del sistema. Para que música y voz salgan juntas, elige la misma salida como predeterminada en Windows.</p>
+        </div>
+        <p id="feedbackMsg" class="status warn" hidden></p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Retraso de la voz</summary>
+      <div class="panel">
+        <p class="hint">Mide cuánto tarda la voz en salir por la bocina. Pon el micrófono junto a la bocina, con volumen medio y sin hablar.</p>
+        <div class="row">
+          <button id="btnLatency" class="btn ghost small" type="button" disabled>Medir retraso</button>
+        </div>
+        <p id="latencyOut" class="status">Sin medir.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Guía para la prueba</summary>
+      <div class="panel">
+        <ol class="guide">
+          <li>Carga los dos micrófonos, enciéndelos y conecta el receptor a la laptop.</li>
+          <li>Toca Activar micrófono y permite el acceso.</li>
+          <li>Toca Detectar al hablar y habla por uno de los micrófonos. La app elige el que se mueve.</li>
+          <li>Toca Calibrar con silencio y no hables dos segundos.</li>
+          <li>Canta unas notas y mira la línea: se pone verde cuando sostienes una nota.</li>
+          <li>Toca Cantar 20 segundos y canta cualquier canción.</li>
+          <li>Activa Amplificar mi voz con el volumen bajo y súbelo poco a poco.</li>
+          <li>Mide el retraso y copia el diagnóstico para enviármelo.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details>
+      <summary>Diagnóstico</summary>
+      <div class="panel">
+        <div class="row">
+          <button id="btnReport" class="btn ghost small" type="button">Generar y copiar</button>
+        </div>
+        <textarea id="reportOut" readonly aria-label="Diagnóstico para copiar"></textarea>
+      </div>
+    </details>
+
+  </aside>
+</main>
+
+<script type="module" src="js/prueba.js"></script>
+</body>
+</html>

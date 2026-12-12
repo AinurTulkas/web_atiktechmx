@@ -1,0 +1,17 @@
+{
+  "name": "Karaoke Atik",
+  "short_name": "Karaoke",
+  "description": "Karaoke con cola de cantantes, letra sincronizada y calificación.",
+  "start_url": "./cantar.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161a3a",
+  "theme_color": "#161a3a",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
