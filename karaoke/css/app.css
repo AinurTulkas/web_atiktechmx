@@ -261,3 +261,5 @@ dialog .stack { display: grid; gap: 14px; }
 .my-rooms h3 { font-size: 1rem; color: var(--muted); }
 .my-rooms .stack { display: grid; gap: 8px; }
 .my-rooms .btn { text-align: left; }
+.my-room-row { flex-wrap: nowrap; }
+.my-room-row .grow { text-align: left; }

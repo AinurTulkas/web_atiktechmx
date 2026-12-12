@@ -113,7 +113,9 @@ async function renderMyRooms() {
     const exp = meta.expiresAt || (meta.closedAt || meta.lastSeenAt || meta.createdAt || 0) + ROOM_TTL_MS;
     const days = Math.max(0, Math.ceil((exp - now()) / 86400000));
     const label = 'Sala ' + r.code + (meta.closedAt ? ' · cerrada' : ' · abierta') + ' · vence en ' + days + (days === 1 ? ' día' : ' días');
-    listEl.append(h('button', { class: 'btn ghost', type: 'button', text: label, onclick: () => openRoom(r.code) }));
+    listEl.append(h('div', { class: 'row my-room-row' },
+      h('button', { class: 'btn ghost grow', type: 'button', text: label, onclick: () => openRoom(r.code) }),
+      h('button', { class: 'btn ghost', type: 'button', text: 'Eliminar', 'aria-label': 'Eliminar la sala ' + r.code, onclick: () => deleteRoom(r.code) })));
   }
   if (!listEl.children.length) box.hidden = true;
 }
@@ -1036,6 +1038,17 @@ async function openControl() {
   $('dlgControl').showModal();
 }
 
+async function deleteRoom(code) {
+  if (!confirm('¿Eliminar la sala ' + code + ' para siempre? Se borran su cola, su historial y su marcador. Esto no se puede deshacer.')) return;
+  await S.backend.remove('rooms/' + code);
+  forgetHostRoom(code);
+  if (S.code === code) leaveRoomToStart('Sala ' + code + ' eliminada.');
+  else {
+    toast('Sala ' + code + ' eliminada.');
+    renderMyRooms();
+  }
+}
+
 async function closeRoom() {
   if (!S.isHost) return;
   if (!confirm('¿Cerrar la sala ' + S.code + '? Los invitados saldrán. La sala se conserva 7 días por si quieres reanudarla con el mismo código; después se elimina.')) return;
@@ -1146,6 +1159,7 @@ function wireUi() {
   $('btnSettings').addEventListener('click', openSettings);
   $('btnSettingsOk').addEventListener('click', saveSettings);
   $('btnClose').addEventListener('click', closeRoom);
+  $('btnDeleteRoom').addEventListener('click', () => { if (S.isHost && S.code) deleteRoom(S.code); });
   $('btnControl').addEventListener('click', openControl);
   $('btnControlOk').addEventListener('click', () => $('dlgControl').close());
   $('btnFull').addEventListener('click', () => {
