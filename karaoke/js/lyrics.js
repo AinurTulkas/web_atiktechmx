@@ -48,9 +48,15 @@ export function pickBest(results, durationHint) {
 }
 
 async function search(params) {
-  const res = await fetch(BASE + '/search?' + new URLSearchParams(params).toString(), { headers: { Accept: 'application/json' } });
-  if (!res.ok) throw new Error('LRCLIB respondió ' + res.status);
-  return res.json();
+  const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 8000) : null;
+  try {
+    const res = await fetch(BASE + '/search?' + new URLSearchParams(params).toString(), { headers: { Accept: 'application/json' }, signal: ctrl ? ctrl.signal : undefined });
+    if (!res.ok) throw new Error('LRCLIB respondió ' + res.status);
+    return await res.json();
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
 }
 
 /**
@@ -65,11 +71,19 @@ export async function fetchLyrics({ artist, title, duration }) {
     { q: t + ' ' + shortArtist(artist) },
   ];
   let plain = null;
+  let lastError = null;
   for (const p of attempts) {
-    const arr = await search(p);
+    let arr;
+    try {
+      arr = await search(p);
+    } catch (e) {
+      lastError = e;
+      continue;
+    }
     const best = pickBest(arr, duration);
     if (best) return { lines: parseLrc(best.syncedLyrics), duration: best.duration || null, plain: best.plainLyrics || null, id: best.id };
     if (!plain && arr && arr[0] && arr[0].plainLyrics) plain = arr[0].plainLyrics;
   }
+  if (!plain && lastError) throw lastError;
   return { lines: null, duration: null, plain };
 }

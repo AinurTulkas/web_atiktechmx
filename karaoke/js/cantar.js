@@ -147,14 +147,10 @@ async function enterRoom(code) {
   sub('history', (v) => { S.history = v || {}; refreshAll(); });
   sub('state', (v) => { S.state = v || { phase: 'idle' }; onStateChange(); refreshAll(); });
 
+  // Siempre se confirma el nombre al entrar, aunque ya haya identidad guardada
+  // en este celular: así nadie entra con el nombre de otra persona.
   const saved = store.get('me.' + code, null);
-  const people = (await S.backend.get(rp('people'))) || {};
-  if (saved && people[saved.pid]) {
-    S.me = saved;
-    startApp();
-  } else {
-    showJoin();
-  }
+  showJoin(saved && saved.name ? saved.name : store.get('lastName', ''));
 }
 
 // ---------------------------------------------------------------------------
@@ -170,7 +166,7 @@ function showJoin(prefill = '') {
   input.addEventListener('keydown', (e) => e.key === 'Enter' && go());
   box.append(
     h('h2', { text: '¿Cómo te llamas?' }),
-    h('p', { class: 'hint', text: 'Así te anunciamos cuando sea tu turno. Si regresas con el mismo nombre, recuperas tu lugar.' }),
+    h('p', { class: 'hint', text: prefill ? 'Confirma tu nombre para entrar a esta sala. Si regresas con el mismo nombre, recuperas tu lugar.' : 'Así te anunciamos cuando sea tu turno. Si regresas con el mismo nombre, recuperas tu lugar.' }),
     input,
     h('button', { class: 'btn big block', type: 'button', onclick: go, text: 'Entrar al karaoke' }));
   main.append(box);
@@ -181,6 +177,10 @@ async function tryJoin(raw, box, input) {
   const name = String(raw || '').trim().replace(/\s+/g, ' ').slice(0, 20);
   if (!name) return toast('Escribe tu nombre.');
   const people = (await S.backend.get(rp('people'))) || {};
+  const saved = store.get('me.' + S.code, null);
+  if (saved && people[saved.pid] && normName(people[saved.pid].name) === normName(name)) {
+    return adopt(saved.pid, people[saved.pid].name);
+  }
   const same = Object.entries(people).find(([, p]) => normName(p.name) === normName(name));
   if (same) {
     clear(box);
@@ -207,12 +207,14 @@ async function createPerson(name) {
   await S.backend.set(rp('people/' + pid), { name, joinedAt: now(), lastSeen: now() });
   S.me = { pid, name };
   store.set('me.' + S.code, S.me);
+  store.set('lastName', name);
   startApp();
 }
 
 function adopt(pid, name) {
   S.me = { pid, name };
   store.set('me.' + S.code, S.me);
+  store.set('lastName', name);
   S.backend.update(rp('people/' + pid), { lastSeen: now() });
   startApp();
 }
@@ -406,7 +408,7 @@ function updateBuscar() {
     else if (t.enCola.length) tags.push(h('span', { class: 'chip amber', text: 'En cola: ' + t.enCola.join(', ') }));
     box.append(
       h('div', { class: 'song' + (mine.has(s.id) ? ' mine' : '') },
-        h('div', null, h('div', { class: 't', text: s.t }), h('div', { class: 'a', text: s.a + (s.c ? ' con ' + s.c : '') }), tags.length ? h('div', { class: 'tags' }, tags) : null),
+        h('div', { class: 'song-main' }, h('div', { class: 't', text: s.t }), h('div', { class: 'a', text: s.a + (s.c ? ' con ' + s.c : '') }), tags.length ? h('div', { class: 'tags' }, tags) : null),
         h('button', { class: 'btn small', type: 'button', disabled: mine.has(s.id), onclick: () => addSong(s), text: mine.has(s.id) ? 'Listo' : 'Apuntar' })));
   }
 
@@ -453,7 +455,7 @@ function updateLista() {
   for (const it of mine) {
     const pos = ord.findIndex((x) => x.id === it.id) + 1;
     songs.append(h('div', { class: 'song mine' },
-      h('div', null, h('div', { class: 't', text: it.title }), h('div', { class: 'a', text: it.artist }), it.holdSlots ? h('div', { class: 'tags' }, h('span', { class: 'chip amber', text: 'Pasaste tu turno' })) : null),
+      h('div', { class: 'song-main' }, h('div', { class: 't', text: it.title }), h('div', { class: 'a', text: it.artist }), it.holdSlots ? h('div', { class: 'tags' }, h('span', { class: 'chip amber', text: 'Pasaste tu turno' })) : null),
       h('div', { class: 'row' }, h('span', { class: 'pos display', text: pos || '–', title: 'Lugar en la cola' }), h('button', { class: 'btn ghost small', type: 'button', onclick: () => S.backend.remove(rp('queue/' + it.id)), text: 'Quitar' }))));
   }
   v.append(songs);
@@ -462,7 +464,7 @@ function updateLista() {
   if (done.length) {
     v.append(h('h2', { text: 'Lo que ya cantaste' }));
     const d = h('div', { class: 'songs' });
-    done.forEach((x) => d.append(h('div', { class: 'song' }, h('div', null, h('div', { class: 't', text: x.title }), h('div', { class: 'a', text: x.artist })), h('span', { class: 'pos display', text: typeof x.score === 'number' ? x.score : '–' }))));
+    done.forEach((x) => d.append(h('div', { class: 'song' }, h('div', { class: 'song-main' }, h('div', { class: 't', text: x.title }), h('div', { class: 'a', text: x.artist })), h('span', { class: 'pos display', text: typeof x.score === 'number' ? x.score : '–' }))));
     v.append(d);
   }
 
@@ -498,7 +500,7 @@ function updateCola() {
   const ord = order();
   if (!ord.length) v.append(h('p', { class: 'hint', text: 'No hay nadie esperando.' }));
   const songs = h('div', { class: 'songs' });
-  ord.slice(0, 20).forEach((it, i) => songs.append(h('div', { class: 'song' + (it.pid === S.me.pid ? ' mine' : '') }, h('div', null, h('div', { class: 't', text: it.name }), h('div', { class: 'a', text: it.title + ', ' + it.artist })), h('span', { class: 'pos display', text: i + 1 }))));
+  ord.slice(0, 20).forEach((it, i) => songs.append(h('div', { class: 'song' + (it.pid === S.me.pid ? ' mine' : '') }, h('div', { class: 'song-main' }, h('div', { class: 't', text: it.name }), h('div', { class: 'a', text: it.title + ', ' + it.artist })), h('span', { class: 'pos display', text: i + 1 }))));
   v.append(songs);
   v.append(h('p', { class: 'hint', text: 'Nadie canta más de ' + S.settings.maxConsecutive + ' seguidas si hay alguien esperando.' }));
 }
@@ -510,7 +512,7 @@ function updateMarcador() {
   const lb = leaderboard(hist, 10);
   if (!lb.length) v.append(h('p', { class: 'hint', text: 'Aún no hay calificaciones.' }));
   const songs = h('div', { class: 'songs' });
-  lb.forEach((e, i) => songs.append(h('div', { class: 'song' + (e.pid === S.me.pid ? ' mine' : '') }, h('div', null, h('div', { class: 't', text: i + 1 + '. ' + e.name }), h('div', { class: 'a', text: e.title + ', ' + e.artist })), h('span', { class: 'pos display', text: e.score }))));
+  lb.forEach((e, i) => songs.append(h('div', { class: 'song' + (e.pid === S.me.pid ? ' mine' : '') }, h('div', { class: 'song-main' }, h('div', { class: 't', text: i + 1 + '. ' + e.name }), h('div', { class: 'a', text: e.title + ', ' + e.artist })), h('span', { class: 'pos display', text: e.score }))));
   v.append(songs);
 
   // Duelos: canciones cantadas por varias personas
@@ -524,7 +526,7 @@ function updateMarcador() {
   if (duels.length) {
     v.append(h('h2', { text: 'Duelos' }));
     const d = h('div', { class: 'songs' });
-    duels.slice(-6).reverse().forEach((a) => d.append(h('div', { class: 'song' }, h('div', null, h('div', { class: 't', text: a[0].title }), h('div', { class: 'a', text: a.map((x) => x.name + ' ' + x.score).join('  ·  ') })), h('span', { class: 'chip mint', text: 'Gana ' + a[0].name }))));
+    duels.slice(-6).reverse().forEach((a) => d.append(h('div', { class: 'song' }, h('div', { class: 'song-main' }, h('div', { class: 't', text: a[0].title }), h('div', { class: 'a', text: a.map((x) => x.name + ' ' + x.score).join('  ·  ') })), h('span', { class: 'chip mint', text: 'Gana ' + a[0].name }))));
     v.append(d);
   }
 }
@@ -607,7 +609,7 @@ let letraSig = '';
 function updateLetra() {
   if (!views.letra || views.letra.hidden) return;
   const ph = phase();
-  const sig = JSON.stringify([ph, S.state.qid, S.state.pid, S.state.score, S.state.deadline, S.me && S.me.pid, !!(S.lyrics && S.lyrics.qid === S.state.qid), !!(S.lyrics && S.lyrics.lines), S.settings.passSpots, S.adjust]);
+  const sig = JSON.stringify([ph, S.state.qid, S.state.pid, S.state.score, S.state.deadline, S.me && S.me.pid, !!(S.lyrics && S.lyrics.qid === S.state.qid), !!(S.lyrics && S.lyrics.lines), !!(S.lyrics && S.lyrics.plain), S.lyrics && S.lyrics.videoReady, S.settings.passSpots, S.adjust]);
   if (sig === letraSig) return;
   letraSig = sig;
   const head = clear($('letraHead'));
@@ -664,7 +666,17 @@ function updateLetra() {
   lyr.hidden = !(hasLyrics && (ph === 'singing' || ph === 'starting' || (ph === 'waiting' && !mine)));
   syncT.hidden = lyr.hidden;
   if (hasLyrics && lyricsView && !lyricsView.timer) applyLyrics();
-  if (S.lyrics && S.lyrics.qid === S.state.qid && !S.lyrics.lines) note.append(h('p', { class: 'status warn', text: 'Esta canción no tiene letra sincronizada. Sigue la letra en la pantalla grande.' }));
+  if (S.lyrics && S.lyrics.qid === S.state.qid && S.lyrics.videoReady === false && ph === 'waiting') {
+    note.append(h('p', { class: 'status warn', text: 'Falta el video de karaoke: el anfitrión debe pegar el enlace de YouTube en la pantalla grande para poder empezar.' }));
+  }
+  if (S.lyrics && S.lyrics.qid === S.state.qid && !S.lyrics.lines) {
+    if (S.lyrics.plain) {
+      note.append(h('p', { class: 'status warn', text: 'Esta canción no tiene letra sincronizada; aquí está la letra completa para seguirla.' }));
+      note.append(h('div', { class: 'plain-lyrics', text: S.lyrics.plain }));
+    } else {
+      note.append(h('p', { class: 'status warn', text: 'Esta canción no tiene letra sincronizada. Sigue la letra en la pantalla grande.' }));
+    }
+  }
   else if (!S.lyrics || S.lyrics.qid !== S.state.qid) note.append(h('p', { class: 'hint', text: 'Preparando la letra…' }));
   if (mine && ph === 'singing') updateLive();
 }
@@ -736,7 +748,7 @@ function updateControl() {
       h('div', { class: 'row' }, row('Letra −0.5 s', 'offset-', 'ghost small'), row('Letra +0.5 s', 'offset+', 'ghost small'))));
   v.append(h('h2', { text: 'Cola' }));
   const q = h('div', { class: 'songs' });
-  order().forEach((it, i) => q.append(h('div', { class: 'song' }, h('div', null, h('div', { class: 't', text: i + 1 + '. ' + it.name }), h('div', { class: 'a', text: it.title })), h('button', { class: 'btn ghost small', type: 'button', onclick: () => sendCommand('remove', it.id), text: 'Quitar' }))));
+  order().forEach((it, i) => q.append(h('div', { class: 'song' }, h('div', { class: 'song-main' }, h('div', { class: 't', text: i + 1 + '. ' + it.name }), h('div', { class: 'a', text: it.title })), h('button', { class: 'btn ghost small', type: 'button', onclick: () => sendCommand('remove', it.id), text: 'Quitar' }))));
   v.append(q);
 }
 

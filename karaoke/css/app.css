@@ -206,3 +206,37 @@ dialog .stack { display: grid; gap: 14px; }
 .live-bar .n { font-size: 2rem; color: var(--mint); }
 .me-score { font-size: 3.4rem; color: var(--mint); line-height: 1; }
 .install ol { margin: 6px 0 0; padding-left: 1.2rem; display: grid; gap: 4px; }
+
+/* ---------- Celular: listado de canciones ---------- */
+.view { display: grid; gap: 12px; min-width: 0; align-content: start; }
+.view > * { min-width: 0; }
+.song { grid-template-columns: minmax(0, 1fr) auto; }
+.song-main { min-width: 0; }
+.song .t, .song .a { overflow-wrap: anywhere; }
+.plain-lyrics {
+  white-space: pre-wrap; overflow-wrap: anywhere; text-align: left; line-height: 1.55;
+  background: var(--ink-2); border: 2px solid var(--line); border-radius: 14px;
+  padding: 14px 16px; max-height: 46vh; overflow-y: auto; font-size: 1.02rem;
+}
+.plain-lyrics.big-screen { max-height: 58vh; font-size: clamp(1.05rem, 2vw, 1.5rem); width: min(880px, 100%); }
+@media (max-width: 640px) {
+  .app { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0)); }
+  .app-top { padding: 10px 12px; gap: 8px; }
+  .app-top .logo { font-size: 1.15rem; }
+  .app-top .chip { max-width: 34vw; overflow: hidden; text-overflow: ellipsis; padding: 4px 10px; }
+  .app-main { padding: 12px; gap: 12px; }
+  .card { padding: 16px; }
+  .song { padding: 12px; gap: 8px; }
+  .song .t { font-size: 1rem; line-height: 1.3; }
+  .song .a { font-size: 0.9rem; }
+  .song .btn { min-height: 44px; padding: 10px 14px; }
+  .song .chip { white-space: normal; text-align: left; }
+  .pos { font-size: 1.5rem; min-width: 1.6ch; }
+  .chips { margin: 0 -12px; padding: 2px 12px 6px; }
+  .chips button { min-height: 40px; }
+  input[type="search"], input[type="text"], input[type="url"] { min-height: 48px; font-size: 16px; }
+  .tabs button { font-size: 0.78rem; padding: 12px 2px 10px; min-height: 52px; }
+  .banner { padding: 14px; }
+  .banner h2 { font-size: 1.25rem; }
+  .phone-lyrics { padding: 14px 2px; }
+}

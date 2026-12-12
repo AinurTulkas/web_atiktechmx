@@ -238,9 +238,14 @@ function renderStage() {
   const active = ['waiting', 'starting', 'singing'].includes(ph);
   $('who').textContent = active || ph === 'result' ? st.name || '' : '';
   $('what').textContent = active || ph === 'result' ? (st.title || '') + (st.artist ? ', ' + st.artist : '') : '';
-  $('lyrics').hidden = ph !== 'singing' && ph !== 'starting' && !(ph === 'waiting' && false);
+  const plainOnly = active && S.prepared && S.prepared.qid === st.qid && !S.prepared.lines && S.prepared.plain;
+  $('lyrics').hidden = plainOnly || (ph !== 'singing' && ph !== 'starting');
   $('toneChip').hidden = !(ph === 'singing' && S.scoring);
-  $('idleMsg').hidden = active;
+  $('idleMsg').hidden = active && !plainOnly;
+  if (plainOnly) {
+    clear($('idleMsg'));
+    $('idleMsg').append(h('div', { class: 'plain-lyrics big-screen', text: S.prepared.plain }));
+  }
 
   if (!active) {
     const ord = order();
@@ -251,7 +256,7 @@ function renderStage() {
   }
 
   // Letra sin sincronizar: se muestra el video grande
-  const noLines = active && S.prepared && S.prepared.qid === st.qid && S.prepared.status === 'lista' && !S.prepared.lines;
+  const noLines = active && S.prepared && S.prepared.qid === st.qid && S.prepared.status === 'lista' && !S.prepared.lines && !S.prepared.plain;
   setVideoBig(S.videoBigManual || noLines);
 
   renderOverlay();
@@ -406,7 +411,7 @@ async function prepareSong(item) {
 async function publishLyrics() {
   const p = S.prepared;
   if (!p || !S.isHost) return;
-  await S.backend.set(rp('lyrics'), { qid: p.qid, lines: p.lines ? packLines(p.lines) : null, offset: p.offset || 0 });
+  await S.backend.set(rp('lyrics'), { qid: p.qid, lines: p.lines ? packLines(p.lines) : null, plain: p.lines ? null : p.plain || null, videoReady: !!p.videoId, offset: p.offset || 0 });
 }
 
 function applyVideo(text) {
@@ -415,6 +420,7 @@ function applyVideo(text) {
   if (!id || !p) return false;
   p.videoId = id;
   S.pickVideo = false;
+  publishLyrics();
   if (S.player) S.player.load(id, false);
   if (!p.songId.startsWith('custom-')) S.backend.update('resueltas/' + p.songId, { videoId: id, offset: p.offset || 0, at: now() });
   toast('Video guardado para la próxima vez.');
@@ -448,6 +454,7 @@ async function startSong() {
   }
   if (!p.videoId) {
     S.pickVideo = true;
+    toast('Falta el video de karaoke: pega el enlace de YouTube para empezar.', 7000);
     renderAll();
     return;
   }
