@@ -2259,11 +2259,7 @@ async function guardarPublicacion({ auto = true } = {}) {
     cambios.reelsNA = Object.fromEntries(REDES_HISTORIA.map(r => [r, document.getElementById("reel-na-" + r).checked]));
   }
   Object.assign(cambios, avanceDeEstado(post, hechas, horarios, cambios.plataformas));
-  // Con fecha y horarios ya quedó programada en las redes: la ficha lo refleja sola.
-  if (!cambios.estado && (post.estado === "por_disenar" || post.estado === "revisada")
-      && fechaProgramada && Object.keys(horarios).length) {
-    cambios.estado = "programada";
-  }
+  // A "Programada" solo se llega manual (mover etapa o aceptar sugerencia): guardar no cambia la etapa.
   // Vigencia: solo se guarda si la persona la cambió (así una detectada del texto no se
   // vuelve "manual" por guardar otra cosa). Si la borra, queda "sin vigencia" a propósito.
   const campoVigencia = document.getElementById("campo-vigencia");
