@@ -120,6 +120,7 @@ export async function searchKaraoke({ key, artist, title, durationHint }) {
   const r2 = await fetch(base + '/videos?' + new URLSearchParams({ part: 'contentDetails,status', id: ids, key }));
   const j2 = await r2.json();
   const det = Object.fromEntries((j2.items || []).map((v) => [v.id, v]));
+  const songTitle = title;
   const out = items
     .map((i) => {
       const d = det[i.id.videoId];
@@ -127,6 +128,10 @@ export async function searchKaraoke({ key, artist, title, durationHint }) {
       const title = i.snippet.title || '';
       let score = 0;
       if (/karaoke|instrumental|pista|sin voz/i.test(title)) score += 3;
+      const norm = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const tw = norm(songTitle).split(/[^a-z0-9]+/).filter((w) => w.length > 2);
+      const vw = new Set(norm(i.snippet.title || '').split(/[^a-z0-9]+/));
+      if (tw.length) score += (tw.filter((w) => vw.has(w)).length / tw.length) * 6 - 3;
       if (/\b(live|en vivo|reaction|cover|tutorial)\b/i.test(title)) score -= 2;
       if (durationHint && dur) score -= Math.min(5, Math.abs(dur - durationHint) / 8);
       return { id: i.id.videoId, title, channel: i.snippet.channelTitle, durationSec: dur, embeddable: d ? d.status.embeddable !== false : true, score };
