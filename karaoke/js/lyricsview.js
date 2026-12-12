@@ -33,6 +33,28 @@ export class LyricsView {
     this.el.appendChild(this.gap);
   }
 
+  /** Parte la línea actual en palabras con su fracción de avance (por caracteres). */
+  buildWords(el, text) {
+    el.textContent = '';
+    this.words = [];
+    const parts = String(text).split(/(\s+)/).filter((x) => x !== '');
+    const total = Math.max(1, parts.join('').length);
+    let pos = 0;
+    for (const part of parts) {
+      if (/^\s+$/.test(part)) {
+        el.appendChild(document.createTextNode(part));
+        pos += part.length;
+        continue;
+      }
+      const span = document.createElement('span');
+      span.className = 'lv-word';
+      span.textContent = part;
+      el.appendChild(span);
+      this.words.push({ el: span, from: pos / total, to: (pos + part.length) / total });
+      pos += part.length;
+    }
+  }
+
   setLines(lines) {
     this.lines = lines || [];
     this.lastIdx = -2;
@@ -56,19 +78,31 @@ export class LyricsView {
       this.lastIdx = idx;
       for (const s of this.slots) {
         const line = this.lines[idx + s.k];
-        s.el.textContent = line ? line.text || '♪' : '';
-        s.el.style.setProperty('--p', '0%');
+        if (s.k === 0) this.buildWords(s.el, line ? line.text || '♪' : '');
+        else s.el.textContent = line ? line.text || '♪' : '';
       }
     }
-    // Avance de color dentro de la línea actual
+    // Avance de color palabra por palabra dentro de la línea actual.
+    // (Un degradado sobre todo el renglón pintaba a la vez la primera y la
+    // segunda fila cuando la línea se partía en dos.)
     const cur = this.lines[idx];
     const nxt = this.lines[idx + 1];
-    const curEl = this.slots.find((s) => s.k === 0).el;
-    if (cur) {
+    if (cur && this.words) {
       const end = nxt ? nxt.t : cur.t + 4;
       const dur = Math.max(0.5, Math.min(end - cur.t, 6));
       const p = Math.max(0, Math.min(1, (t - cur.t) / dur));
-      curEl.style.setProperty('--p', (p * 100).toFixed(1) + '%');
+      for (const w of this.words) {
+        if (p >= w.to) {
+          w.el.className = 'lv-word sung';
+          w.el.style.setProperty('--p', '100%');
+        } else if (p > w.from) {
+          w.el.className = 'lv-word partial';
+          w.el.style.setProperty('--p', (((p - w.from) / (w.to - w.from)) * 100).toFixed(1) + '%');
+        } else {
+          w.el.className = 'lv-word';
+          w.el.style.setProperty('--p', '0%');
+        }
+      }
     }
     // Cuenta regresiva en pausas largas
     const upcoming = idx < 0 ? this.lines[0] : nxt;

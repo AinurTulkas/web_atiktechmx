@@ -240,3 +240,18 @@ dialog .stack { display: grid; gap: 14px; }
   .banner h2 { font-size: 1.25rem; }
   .phone-lyrics { padding: 14px 2px; }
 }
+
+/* ---------- Letra: coloreado por palabra y video más chico ---------- */
+.lv-cur { background: none; color: var(--cream); }
+.lv-word.sung { color: var(--mint); }
+.lv-word.partial {
+  background: linear-gradient(90deg, var(--mint) var(--p, 0%), var(--cream) var(--p, 0%));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.host { grid-template-columns: minmax(0, 1fr) 340px; }
+@media (max-width: 1100px) { .host { grid-template-columns: minmax(0, 1fr) 300px; } }
+.host.video-big .video-box { right: 368px; }
+@media (max-width: 1100px) { .host.video-big .video-box { right: 328px; } }
+.phone-lyrics { font-size: clamp(1.35rem, 5.8vw, 1.9rem); min-height: 38vh; padding: 12px 4px; }
+.phone-lyrics .lv { gap: 0.4em; }
+.phone-lyrics .lv-line { min-height: 0; }

@@ -570,7 +570,7 @@ function buildLetra() {
       h('span', { class: 'hint', id: 'adjVal' }),
       h('button', { class: 'btn ghost small', type: 'button', onclick: () => setAdjust(S.adjust + 0.1), text: 'Letra +0.1 s' })),
     h('div', { id: 'letraNote' }));
-  lyricsView = new LyricsView($('phoneLyrics'), lyricTime, { before: 1, after: 3 });
+  lyricsView = new LyricsView($('phoneLyrics'), lyricTime, { before: 0, after: 2 });
 }
 
 function setAdjust(v) {
@@ -745,7 +745,7 @@ function updateControl() {
       row('Pasar su turno', 'passhost', 'amber', ph === 'waiting'),
       row('Saltar', 'skip', 'ghost', ['waiting', 'starting', 'singing'].includes(ph)),
       row('Terminar canción', 'finish', 'ghost', ['starting', 'singing'].includes(ph)),
-      h('div', { class: 'row' }, row('Letra −0.5 s', 'offset-', 'ghost small'), row('Letra +0.5 s', 'offset+', 'ghost small'))));
+      h('div', { class: 'row' }, row('Atrasar letra 0.5 s', 'offset-', 'ghost small'), row('Adelantar letra 0.5 s', 'offset+', 'ghost small'))));
   v.append(h('h2', { text: 'Cola' }));
   const q = h('div', { class: 'songs' });
   order().forEach((it, i) => q.append(h('div', { class: 'song' }, h('div', { class: 'song-main' }, h('div', { class: 't', text: i + 1 + '. ' + it.name }), h('div', { class: 'a', text: it.title })), h('button', { class: 'btn ghost small', type: 'button', onclick: () => sendCommand('remove', it.id), text: 'Quitar' }))));
