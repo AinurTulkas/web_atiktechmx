@@ -17,6 +17,7 @@
   <header class="host-top">
     <h1 class="display">Karaoke</h1>
     <span id="roomChip" class="chip amber" hidden></span>
+    <span id="hostChip" class="chip mint" hidden></span>
     <span id="peopleChip" class="chip" hidden></span>
     <span id="modeChip" class="chip" hidden></span>
     <span id="micChip" class="chip coral">Micrófono apagado</span>
@@ -81,7 +82,14 @@
   <h2 class="display">Karaoke</h2>
   <div class="stack">
     <p class="hint" id="startInfo"></p>
+    <div class="field"><label for="hostName">Tu nombre de anfitrión</label>
+      <input id="hostName" type="text" maxlength="24" placeholder="Ej. Malthus" autocomplete="nickname"></div>
     <button id="btnCreate" class="btn big" type="button">Crear sala nueva</button>
+    <div id="myRooms" class="my-rooms" hidden>
+      <h3>Mis salas</h3>
+      <div id="myRoomsList" class="stack"></div>
+      <p class="hint">Solo tú puedes reabrir tus salas cerradas. Se conservan 7 días desde el último cierre o reconexión.</p>
+    </div>
     <button id="btnResume" class="btn ghost" type="button" hidden>Reanudar sala</button>
     <p class="hint">Después abre el micrófono desde el botón Micrófono y presiona Pantalla completa.</p>
   </div>

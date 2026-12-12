@@ -79,12 +79,50 @@ async function boot() {
   else showStart();
 }
 
-function showStart() {
+// Perfil de anfitrión local: nombre + salas creadas en este dispositivo.
+function hostName() {
+  return String(store.get('hostName', '') || '').trim().slice(0, 24);
+}
+function hostRooms() {
+  let list = store.get('hostRooms', []);
+  if (!Array.isArray(list)) list = [];
+  list = list.filter((r) => r && r.code && store.get('host.' + r.code, null));
   const last = store.get('lastHostRoom', null);
+  if (last && store.get('host.' + last, null) && !list.some((r) => r.code === last)) list.unshift({ code: last, at: Date.now() });
+  return list;
+}
+function rememberHostRoom(code) {
+  const list = [{ code, at: Date.now() }, ...hostRooms().filter((r) => r.code !== code)].slice(0, 12);
+  store.set('hostRooms', list);
+  store.set('lastHostRoom', code);
+}
+function forgetHostRoom(code) {
+  store.set('hostRooms', hostRooms().filter((r) => r.code !== code));
+  store.del('host.' + code);
+  if (store.get('lastHostRoom', null) === code) store.del('lastHostRoom');
+}
+async function renderMyRooms() {
+  const box = $('myRooms');
+  const listEl = clear($('myRoomsList'));
+  const rooms = hostRooms();
+  if (!rooms.length) { box.hidden = true; return; }
+  box.hidden = false;
+  for (const r of rooms) {
+    const meta = await S.backend.get('rooms/' + r.code + '/meta');
+    if (!meta || (await pruneRoomIfExpired(S.backend, r.code, meta))) { forgetHostRoom(r.code); continue; }
+    const exp = meta.expiresAt || (meta.closedAt || meta.lastSeenAt || meta.createdAt || 0) + ROOM_TTL_MS;
+    const days = Math.max(0, Math.ceil((exp - now()) / 86400000));
+    const label = 'Sala ' + r.code + (meta.closedAt ? ' · cerrada' : ' · abierta') + ' · vence en ' + days + (days === 1 ? ' día' : ' días');
+    listEl.append(h('button', { class: 'btn ghost', type: 'button', text: label, onclick: () => openRoom(r.code) }));
+  }
+  if (!listEl.children.length) box.hidden = true;
+}
+function showStart() {
   $('startInfo').textContent = S.backend.mode === 'firebase' ? 'Crea una sala y deja esta pantalla en la tele o la laptop.' : 'Modo local: sirve para probar en un solo navegador, con varias pestañas.';
-  $('btnResume').hidden = !last;
-  if (last) $('btnResume').textContent = 'Reanudar la sala ' + last;
-  $('dlgStart').showModal();
+  $('hostName').value = hostName();
+  $('btnResume').hidden = true;
+  if (!$('dlgStart').open) $('dlgStart').showModal();
+  renderMyRooms();
 }
 
 async function createRoom() {
@@ -98,9 +136,11 @@ async function createRoom() {
   const hostKey = genKey() + genKey();
   const hostHash = await sha256hex(hostKey);
   const at = now();
-  await S.backend.set('rooms/' + code + '/meta', { createdAt: at, lastSeenAt: at, expiresAt: at + ROOM_TTL_MS, hostHash, settings: DEFAULT_SETTINGS });
+  const name = String($('hostName').value || '').trim().slice(0, 24);
+  if (name) store.set('hostName', name);
+  await S.backend.set('rooms/' + code + '/meta', { createdAt: at, lastSeenAt: at, expiresAt: at + ROOM_TTL_MS, hostHash, hostName: name || hostName() || null, settings: DEFAULT_SETTINGS });
   store.set('host.' + code, hostKey);
-  store.set('lastHostRoom', code);
+  rememberHostRoom(code);
   history.replaceState(null, '', '?sala=' + code);
   $('dlgStart').close();
   await openRoom(code);
@@ -128,7 +168,14 @@ async function openRoom(code) {
   if (meta.closedAt) toast('Sala ' + code + ' reabierta. Ya puedes invitar gente con el mismo código.');
   if ($('dlgStart').open) $('dlgStart').close();
   S.code = code;
-  store.set('lastHostRoom', code);
+  if (S.isHost) {
+    rememberHostRoom(code);
+    const name = hostName();
+    if (name && meta.hostName !== name) S.backend.update('rooms/' + code + '/meta', { hostName: name });
+  }
+  const hn = meta.hostName || (S.isHost ? hostName() : '');
+  $('hostChip').hidden = !hn;
+  $('hostChip').textContent = hn ? 'Anfitrión: ' + hn : '';
   if (!S.isHost) toast('Estás viendo la sala sin control: fue creada en otro dispositivo.', 7000);
 
   $('roomChip').hidden = false;
@@ -1011,6 +1058,7 @@ function leaveRoomToStart(message) {
   S.state = { phase: 'idle' };
   if ($('dlgSettings').open) $('dlgSettings').close();
   $('roomChip').hidden = true;
+  $('hostChip').hidden = true;
   $('peopleChip').hidden = true;
   $('roomCode').textContent = '----';
   $('roomUrl').textContent = '';
@@ -1025,6 +1073,10 @@ function leaveRoomToStart(message) {
 
 function wireUi() {
   $('btnCreate').addEventListener('click', createRoom);
+  $('hostName').addEventListener('change', () => {
+    const name = String($('hostName').value || '').trim().slice(0, 24);
+    if (name) store.set('hostName', name);
+  });
   $('btnResume').addEventListener('click', () => {
     const last = store.get('lastHostRoom', null);
     if (last) {

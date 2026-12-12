@@ -131,6 +131,7 @@ async function enterRoom(code) {
     }
     S.meta = v;
     S.settings = { ...DEFAULT_SETTINGS, ...(v.settings || {}) };
+    $('roomTag').textContent = 'Sala ' + S.code + (v.hostName ? ' · Anfitrión: ' + v.hostName : '');
     refreshAll();
   });
   let peopleSig = '';

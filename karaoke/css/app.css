@@ -255,3 +255,9 @@ dialog .stack { display: grid; gap: 14px; }
 .phone-lyrics { font-size: clamp(1.35rem, 5.8vw, 1.9rem); min-height: 38vh; padding: 12px 4px; }
 .phone-lyrics .lv { gap: 0.4em; }
 .phone-lyrics .lv-line { min-height: 0; }
+
+/* ---------- Perfil de anfitrión y Mis salas ---------- */
+.my-rooms { display: grid; gap: 8px; }
+.my-rooms h3 { font-size: 1rem; color: var(--muted); }
+.my-rooms .stack { display: grid; gap: 8px; }
+.my-rooms .btn { text-align: left; }
