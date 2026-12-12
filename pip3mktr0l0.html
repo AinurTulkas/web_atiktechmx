@@ -1253,7 +1253,9 @@ function pendientesDeHoy(posts, ahora = new Date()) {
 // programó directo en cada app), así que se marcan como hechas. Reglas:
 //  - solo `estado === "programada"` (lo que la persona ya movió a Programada);
 //  - cada red por separado, 5 min después de su hora (autoPublicarDespuesMin);
-//  - lo que la persona haya desmarcado a mano (`hechas[red] === false`) NO se vuelve a marcar solo;
+//  - cuentan solo las redes a programar (PLAN.redes + extras marcados en plataformas):
+//    WhatsApp no bloquea salvo que esté marcado a propósito, y un `hechas[red] === false`
+//    ya no bloquea para siempre (la completitud es por horarios ya vencidos);
 //  - las historias y los reels no se tocan: siguen pendientes para marcarlos a mano.
 // Devuelve [{id, redes: [...nuevas], completa}]; `completa` = ya no queda ninguna red por marcar.
 function autoPublicables(posts, ahora = new Date(), plan = PLAN) {
@@ -1261,11 +1263,13 @@ function autoPublicables(posts, ahora = new Date(), plan = PLAN) {
   const out = [];
   posts.forEach(p => {
     if (p.estado !== "programada") return;
-    const fecha = _aFecha(p.fechaProgramada);
-    if (!fecha) return;
     const hechas = p.hechas || {}, horarios = p.horarios || {};
-    const redes = redesDeAgenda(p);
-    const nuevas = redes.filter(r => hechas[r] === undefined && (_aFecha(horarios[r]) || fecha).getTime() <= limite);
+    // Sin fecha principal se deriva del horario más temprano; sin ninguna de las dos no hay nada que vencer.
+    const hs = Object.values(horarios).map(h => _aFecha(h)).filter(Boolean);
+    const fecha = _aFecha(p.fechaProgramada) || (hs.length ? new Date(Math.min(...hs.map(d => d.getTime()))) : null);
+    if (!fecha) return;
+    const redes = redesAProgramar(p, plan);
+    const nuevas = redes.filter(r => hechas[r] !== true && (_aFecha(horarios[r]) || fecha).getTime() <= limite);
     if (!nuevas.length) return;
     out.push({ id: p.id, redes: nuevas, completa: redes.every(r => hechas[r] === true || nuevas.includes(r)) });
   });
@@ -2062,6 +2066,8 @@ function tarjetaHtml(post, color) {
       <div class="meta">
         <span>${NOMBRE_TIPO[tipoDe(post)]} · ${escapeHtml(plataformasTexto)}${Number(post.laminas) > 1 ? " · Carrusel de " + Number(post.laminas) : ""}</span>
         <span>${escapeHtml(hora)}</span>
+        ${post.carpeta ? `<span>Carpeta: ${escapeHtml(post.carpeta)}</span>` : ""}
+        ${post.asunto ? `<span>Asunto: ${escapeHtml(post.asunto)}</span>` : ""}
       </div>
       ${atrasada ? '<div class="etiqueta-atrasada-mini">⚠ Atrasada</div>' : ""}
       ${sugerenciaDe(post) ? `<div class="etiqueta-sugerida">📅 Sugerida: ${Object.keys(sugerenciaDe(post).horarios).map(r => NOMBRE_RED[r] + " " + _horaCorta(sugerenciaDe(post).horarios[r])).join(" · ")}</div>` : ""}
@@ -2185,7 +2191,7 @@ function leerPlataformasSeleccionadas() {
 document.getElementById("modal-cerrar").addEventListener("click", () => cerrarDialogo(modalPost));
 
 // Guarda el formulario del modal. Devuelve true si quedó guardado (lo usa también «Mover a…»).
-async function guardarPublicacion() {
+async function guardarPublicacion({ auto = true } = {}) {
   const post = estadoApp.postSeleccionado;
   if (!post) return false;
   const msg = document.getElementById("guardar-msg");
@@ -2213,7 +2219,9 @@ async function guardarPublicacion() {
     if (d && !isNaN(d)) horarios[r] = Timestamp.fromDate(d);
   });
   textos.guion = document.getElementById("tx-guion").value;
-  if (!fechaProgramada && Object.keys(horarios).length) {
+  // La tarjeta nunca diverge de las secciones: con horarios por red, la fecha
+  // principal es el horario más temprano.
+  if (Object.keys(horarios).length) {
     fechaProgramada = Timestamp.fromDate(new Date(Math.min(...Object.values(horarios).map(t => t.toDate().getTime()))));
   }
 
@@ -2251,6 +2259,7 @@ async function guardarPublicacion() {
     cambios.reelsNA = Object.fromEntries(REDES_HISTORIA.map(r => [r, document.getElementById("reel-na-" + r).checked]));
   }
   Object.assign(cambios, avanceDeEstado(post, hechas, horarios, cambios.plataformas));
+  // A "Programada" solo se llega manual (mover etapa o aceptar sugerencia): guardar no cambia la etapa.
   // Vigencia: solo se guarda si la persona la cambió (así una detectada del texto no se
   // vuelve "manual" por guardar otra cosa). Si la borra, queda "sin vigencia" a propósito.
   const campoVigencia = document.getElementById("campo-vigencia");
@@ -2277,6 +2286,7 @@ async function guardarPublicacion() {
   msg.textContent = "Guardado ✓";
   msg.hidden = false;
   render();
+  if (auto) await aplicarAutoPublicado();
   return true;
 }
 document.getElementById("btn-guardar").addEventListener("click", async (e) => {
@@ -2318,7 +2328,7 @@ async function moverEtapa(postId, nuevoEstado) {
   // Lo que está en el formulario se guarda primero: así la fecha y los horarios por red que se ven
   // son los que quedan al mover.
   if (estadoApp.postSeleccionado && estadoApp.postSeleccionado.id === postId && !modalPost.hidden) {
-    if (!(await guardarPublicacion())) return;
+    if (!(await guardarPublicacion({ auto: false }))) return; // el automático corre al final de moverEtapa
   }
   const cambios = {
     estado: nuevoEstado,
@@ -2357,6 +2367,7 @@ async function moverEtapa(postId, nuevoEstado) {
   Object.assign(post, cambios, { actualizadoEn: Timestamp.now() });
   cerrarDialogo(modalPost);
   render();
+  await aplicarAutoPublicado();
 }
 
 // ============================================================================
@@ -2503,6 +2514,20 @@ document.getElementById("campo-tipo").addEventListener("change", () => {
   document.getElementById("campo-lleva-reel").checked = t === "video";
   etiquetasPublicado();
 });
+// Al modificar la fecha u hora principal, TODAS las secciones por red se ponen
+// a la misma fecha y hora (sin desfases, como pidió Malthus). El guion no tiene
+// campo de horario y no se toca.
+function sincronizarHorariosConPrincipal() {
+  const fechaVal = document.getElementById("campo-fecha").value;
+  if (!fechaVal) return;
+  const valor = fechaVal + "T" + (document.getElementById("campo-hora").value || "00:00");
+  REDES_PLAN.forEach(r => {
+    const input = document.getElementById("hr-" + r);
+    if (input) input.value = valor;
+  });
+}
+document.getElementById("campo-fecha").addEventListener("change", sincronizarHorariosConPrincipal);
+document.getElementById("campo-hora").addEventListener("change", sincronizarHorariosConPrincipal);
 document.getElementById("campo-lleva-historia").addEventListener("change", etiquetasPublicado);
 document.getElementById("campo-lleva-reel").addEventListener("change", etiquetasPublicado);
 
@@ -2631,8 +2656,14 @@ async function aplicarAutoPublicado() {
       try {
         await updateDoc(doc(db, "posts", post.id), cambios);
       } catch (err) {
+        // Un fallo no bloquea a las demás: se registra, se avisa y se sigue.
         console.error("No se pudo marcar como publicada:", err);
-        break;
+        const elError = document.getElementById("carga-error");
+        if (elError) {
+          elError.textContent = "No se pudo marcar sola como publicada \"" + (post.titulo || "(sin título)") + "\": " + mensajeErrorFirestore(err);
+          elError.hidden = false;
+        }
+        continue;
       }
       Object.assign(post, cambios, { actualizadoEn: Timestamp.now() });
     }
@@ -2651,7 +2682,8 @@ function textoParaAccion(post, red) {
 
 // Cuando todas las redes de una publicación están hechas, pasa a «Publicada».
 function avanceDeEstado(post, hechas, horarios, plataformas) {
-  const redes = redesDeAgenda({ horarios: horarios !== undefined ? horarios : post.horarios, plataformas: plataformas !== undefined ? plataformas : post.plataformas });
+  // Mismas redes que el automático: PLAN.redes + extras marcados (WhatsApp solo si está marcado).
+  const redes = redesAProgramar({ plataformas: plataformas !== undefined ? plataformas : post.plataformas });
   const todas = redes.length > 0 && redes.every(r => hechas[r] === true);
   return todas && post.estado !== "publicada" ? { estado: "publicada" } : {};
 }
