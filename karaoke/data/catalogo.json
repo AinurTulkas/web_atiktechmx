@@ -1,1 +1,5678 @@
-{"version":1,"generos":["Banda","Norteño y regional","Grupero","Ranchera y mariachi","Corridos tumbados y regional actual","Cumbia","Baladas románticas","Pop en español","Rock en español y ska","Urbano y pop latino","Salsa, tropical y bachata","Inglés","Tradicionales y fiestas"],"canciones":[{"id":"banda-ms-de-sergio-lizarraga--el-color-de-tus-ojos","g":"Banda","t":"El color de tus ojos","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--ojos-cerrados","g":"Banda","t":"Ojos cerrados","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--me-vas-a-extranar","g":"Banda","t":"Me vas a extrañar","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--a-lo-mejor","g":"Banda","t":"A lo mejor","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--la-casita","g":"Banda","t":"La casita","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--tu-postura","g":"Banda","t":"Tu postura","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--tengo-que-colgar","g":"Banda","t":"Tengo que colgar","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--hablame-de-ti","g":"Banda","t":"Háblame de ti","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--mi-razon-de-ser","g":"Banda","t":"Mi razón de ser","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--solo-con-verte","g":"Banda","t":"Sólo con verte","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--no-me-pidas-perdon","g":"Banda","t":"No me pidas perdón","a":"Banda MS de Sergio Lizárraga"},{"id":"banda-ms-de-sergio-lizarraga--mi-mayor-anhelo","g":"Banda","t":"Mi mayor anhelo","a":"Banda MS de Sergio Lizárraga"},{"id":"la-arrolladora-banda-el-limo--el-final-de-nuestra-historia","g":"Banda","t":"El final de nuestra historia","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--mi-segunda-vida","g":"Banda","t":"Mi segunda vida","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--ya-es-muy-tarde","g":"Banda","t":"Ya es muy tarde","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--ya-te-perdi-la-fe","g":"Banda","t":"Ya te perdí la fe","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--aqui-hay-para-llevar","g":"Banda","t":"Aquí hay para llevar","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--el-ruido-de-tus-zapatos","g":"Banda","t":"El ruido de tus zapatos","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--entre-beso-y-beso","g":"Banda","t":"Entre beso y beso","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--te-estare-esperando","g":"Banda","t":"Te estaré esperando","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--secretos-de-mi-memoria","g":"Banda","t":"Secretos de mi memoria","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--calidad-y-cantidad","g":"Banda","t":"Calidad y cantidad","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--me-va-a-pesar","g":"Banda","t":"Me va a pesar","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"la-arrolladora-banda-el-limo--llamada-de-mi-ex","g":"Banda","t":"Llamada de mi ex","a":"La Arrolladora Banda El Limón de René Camacho"},{"id":"banda-los-recoditos--me-sobrabas-tu","g":"Banda","t":"Me sobrabas tú","a":"Banda Los Recoditos"},{"id":"banda-los-recoditos--me-esta-gustando","g":"Banda","t":"Me está gustando","a":"Banda Los Recoditos"},{"id":"banda-el-recodo-de-cruz-liza--yo-se-que-te-acordaras","g":"Banda","t":"Yo sé que te acordarás","a":"Banda El Recodo de Cruz Lizárraga"},{"id":"la-adictiva-banda-san-jose-d--despues-de-ti-quien","g":"Banda","t":"Después de ti, ¿quién?","a":"La Adictiva Banda San José de Mesillas"},{"id":"la-adictiva-banda-san-jose-d--jgl","g":"Banda","t":"JGL","a":"La Adictiva Banda San José de Mesillas"},{"id":"la-adictiva-banda-san-jose-d--en-peligro-de-extincion","g":"Banda","t":"En peligro de extinción","a":"La Adictiva Banda San José de Mesillas"},{"id":"la-adictiva-banda-san-jose-d--el-amor-de-mi-vida","g":"Banda","t":"El amor de mi vida","a":"La Adictiva Banda San José de Mesillas"},{"id":"la-adictiva-banda-san-jose-d--disfrute-enganarte","g":"Banda","t":"Disfruté engañarte","a":"La Adictiva Banda San José de Mesillas"},{"id":"la-adictiva-banda-san-jose-d--te-diran","g":"Banda","t":"Te dirán","a":"La Adictiva Banda San José de Mesillas"},{"id":"valentin-elizalde--vete-ya","g":"Banda","t":"Vete ya","a":"Valentín Elizalde"},{"id":"valentin-elizalde--volvere-a-amar","g":"Banda","t":"Volveré a amar","a":"Valentín Elizalde"},{"id":"jenni-rivera--ya-lo-se","g":"Banda","t":"Ya lo sé","a":"Jenni Rivera"},{"id":"jenni-rivera--inolvidable","g":"Banda","t":"Inolvidable","a":"Jenni Rivera"},{"id":"jenni-rivera--la-gran-senora","g":"Banda","t":"La gran señora","a":"Jenni Rivera"},{"id":"banda-machos--al-gato-y-al-raton","g":"Banda","t":"Al gato y al ratón","a":"Banda Machos"},{"id":"banda-maguey--tu-eterno-enamorado","g":"Banda","t":"Tu eterno enamorado","a":"Banda Maguey"},{"id":"banda-clave-nueva--cual-adios","g":"Banda","t":"Cuál adiós","a":"Banda Clave Nueva"},{"id":"banda-tierra-sagrada--la-buena-y-la-mala","g":"Banda","t":"La buena y la mala","a":"Banda Tierra Sagrada"},{"id":"los-del-limit--amor-fugaz","g":"Banda","t":"Amor fugaz","a":"Los Del Limit"},{"id":"mi-banda-el-mexicano--ramito-de-violetas","g":"Banda","t":"Ramito de violetas","a":"Mi Banda El Mexicano"},{"id":"chuy-lizarraga-y-su-banda-ti--partido-en-dos","g":"Banda","t":"Partido en dos","a":"Chuy Lizárraga y su Banda Tierra Sinaloense"},{"id":"julion-alvarez-y-su-norteno---regalo-de-dios","g":"Banda","t":"Regalo de Dios","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---lo-tienes-todo","g":"Banda","t":"Lo tienes todo","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---pongamonos-de-acuerdo","g":"Banda","t":"Pongámonos de acuerdo","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---que-te-vaya-bien","g":"Banda","t":"Que te vaya bien","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---ojos-verdes","g":"Banda","t":"Ojos verdes","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---rey-sin-reina","g":"Banda","t":"Rey sin reina","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---te-hubieras-ido-antes","g":"Banda","t":"Te hubieras ido antes","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---cero-empatia","g":"Banda","t":"Cero empatía","a":"Julión Álvarez y su Norteño Banda","r":"Por confirmar"},{"id":"julion-alvarez-y-su-norteno---casi-completa","g":"Banda","t":"Casi completa","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---terrenal","g":"Banda","t":"Terrenal","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---afuera-esta-lloviendo","g":"Banda","t":"Afuera está lloviendo","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---dime","g":"Banda","t":"Dime","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---y-asi-fue","g":"Banda","t":"Y así fue","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---la-maria","g":"Banda","t":"La María","a":"Julión Álvarez y su Norteño Banda"},{"id":"julion-alvarez-y-su-norteno---vibra-perfecta","g":"Banda","t":"Vibra perfecta","a":"Julión Álvarez y su Norteño Banda"},{"id":"intocable--y-todo-para-que","g":"Norteño y regional","t":"Y todo para qué","a":"Intocable"},{"id":"intocable--fuerte-no-soy","g":"Norteño y regional","t":"Fuerte no soy","a":"Intocable","c":"Pepe Aguilar"},{"id":"intocable--eres-mi-droga","g":"Norteño y regional","t":"Eres mi droga","a":"Intocable"},{"id":"intocable--suena","g":"Norteño y regional","t":"Sueña","a":"Intocable"},{"id":"intocable--ensename-a-olvidarte","g":"Norteño y regional","t":"Enséñame a olvidarte","a":"Intocable"},{"id":"intocable--alguien-te-va-a-hacer-llorar","g":"Norteño y regional","t":"Alguien te va a hacer llorar","a":"Intocable"},{"id":"intocable--aire","g":"Norteño y regional","t":"Aire","a":"Intocable"},{"id":"intocable--te-amo-para-siempre","g":"Norteño y regional","t":"Te amo (para siempre)","a":"Intocable"},{"id":"los-tigres-del-norte--la-puerta-negra","g":"Norteño y regional","t":"La puerta negra","a":"Los Tigres del Norte"},{"id":"los-tigres-del-norte--golpes-en-el-corazon","g":"Norteño y regional","t":"Golpes en el corazón","a":"Los Tigres del Norte"},{"id":"los-tigres-del-norte--ni-parientes-somos","g":"Norteño y regional","t":"Ni parientes somos","a":"Los Tigres del Norte"},{"id":"los-tigres-del-norte--la-mesa-del-rincon","g":"Norteño y regional","t":"La mesa del rincón","a":"Los Tigres del Norte"},{"id":"ramon-ayala-y-sus-bravos-del--tragos-amargos","g":"Norteño y regional","t":"Tragos amargos","a":"Ramón Ayala y sus Bravos del Norte"},{"id":"los-cadetes-de-linares--dos-coronas-a-mi-madre","g":"Norteño y regional","t":"Dos coronas a mi madre","a":"Los Cadetes de Linares"},{"id":"los-cadetes-de-linares--no-hay-novedad","g":"Norteño y regional","t":"No hay novedad","a":"Los Cadetes de Linares"},{"id":"bobby-pulido--desvelado","g":"Norteño y regional","t":"Desvelado","a":"Bobby Pulido"},{"id":"bobby-pulido--se-murio-de-amor","g":"Norteño y regional","t":"Se murió de amor","a":"Bobby Pulido"},{"id":"joan-sebastian--secreto-de-amor","g":"Norteño y regional","t":"Secreto de amor","a":"Joan Sebastian"},{"id":"joan-sebastian--tatuajes","g":"Norteño y regional","t":"Tatuajes","a":"Joan Sebastian"},{"id":"joan-sebastian--veinticinco-rosas","g":"Norteño y regional","t":"Veinticinco rosas","a":"Joan Sebastian"},{"id":"joan-sebastian--rumores","g":"Norteño y regional","t":"Rumores","a":"Joan Sebastian"},{"id":"christian-nodal--no-te-contaron-mal","g":"Norteño y regional","t":"No te contaron mal","a":"Christian Nodal"},{"id":"christian-nodal--de-los-besos-que-te-di","g":"Norteño y regional","t":"De los besos que te di","a":"Christian Nodal"},{"id":"christian-nodal--adios-amor","g":"Norteño y regional","t":"Adiós amor","a":"Christian Nodal"},{"id":"christian-nodal--probablemente","g":"Norteño y regional","t":"Probablemente","a":"Christian Nodal"},{"id":"christian-nodal--ya-no-somos-ni-seremos","g":"Norteño y regional","t":"Ya no somos ni seremos","a":"Christian Nodal"},{"id":"christian-nodal--botella-tras-botella","g":"Norteño y regional","t":"Botella tras botella","a":"Christian Nodal","c":"Gera MX"},{"id":"christian-nodal--dime-como-quieres","g":"Norteño y regional","t":"Dime cómo quieres","a":"Christian Nodal","c":"Ángela Aguilar"},{"id":"christian-nodal--se-me-olvido","g":"Norteño y regional","t":"Se me olvidó","a":"Christian Nodal"},{"id":"christian-nodal--aqui-abajo","g":"Norteño y regional","t":"Aquí abajo","a":"Christian Nodal"},{"id":"christian-nodal--amor-toxico","g":"Norteño y regional","t":"Amor tóxico","a":"Christian Nodal"},{"id":"christian-nodal--la-sinverguenza","g":"Norteño y regional","t":"La sinvergüenza","a":"Christian Nodal"},{"id":"christian-nodal--ayayay","g":"Norteño y regional","t":"AYAYAY!","a":"Christian Nodal"},{"id":"carin-leon--que-vuelvas","g":"Norteño y regional","t":"Que vuelvas","a":"Carín León","c":"Grupo Frontera"},{"id":"carin-leon--primera-cita","g":"Norteño y regional","t":"Primera cita","a":"Carín León"},{"id":"carin-leon--no-es-por-aca","g":"Norteño y regional","t":"No es por acá","a":"Carín León"},{"id":"carin-leon--me-la-avente","g":"Norteño y regional","t":"Me la avente","a":"Carín León"},{"id":"carin-leon--ese-vato-no-te-queda","g":"Norteño y regional","t":"Ese vato no te queda","a":"Carín León"},{"id":"carin-leon--tu","g":"Norteño y regional","t":"Tú","a":"Carín León"},{"id":"carin-leon--el-amor-de-tu-vida","g":"Norteño y regional","t":"El amor de tu vida","a":"Carín León"},{"id":"carin-leon--despidase-bien","g":"Norteño y regional","t":"Despídase bien","a":"Carín León"},{"id":"carin-leon--ni-me-debes-ni-te-debo","g":"Norteño y regional","t":"Ni me debes ni te debo","a":"Carín León"},{"id":"carin-leon--casi-oficial","g":"Norteño y regional","t":"Casi oficial","a":"Carín León"},{"id":"carin-leon--dame-un-beso-y-dime-adios-en-vivo","g":"Norteño y regional","t":"Dame un beso y dime adiós (en vivo)","a":"Carín León"},{"id":"carin-leon--ahi-estabas-tu","g":"Norteño y regional","t":"Ahí estabas tú","a":"Carín León"},{"id":"alfredo-olivas--el-precio-de-la-soledad","g":"Norteño y regional","t":"El precio de la soledad","a":"Alfredo Olivas"},{"id":"alfredo-olivas--el-paciente","g":"Norteño y regional","t":"El paciente","a":"Alfredo Olivas"},{"id":"alfredo-olivas--vete","g":"Norteño y regional","t":"Vete","a":"Alfredo Olivas"},{"id":"alfredo-olivas--en-definitiva","g":"Norteño y regional","t":"En definitiva","a":"Alfredo Olivas"},{"id":"alfredo-olivas--yo-todo-lo-doy","g":"Norteño y regional","t":"Yo todo lo doy","a":"Alfredo Olivas"},{"id":"alfredo-olivas--el-vals-del-olvido","g":"Norteño y regional","t":"El vals del olvido","a":"Alfredo Olivas"},{"id":"cardenales-de-nuevo-leon--belleza-de-cantina","g":"Norteño y regional","t":"Belleza de cantina","a":"Cardenales de Nuevo León"},{"id":"cardenales-de-nuevo-leon--que-nadie-sepa","g":"Norteño y regional","t":"Que nadie sepa","a":"Cardenales de Nuevo León","c":"Los Carnales de Nuevo León"},{"id":"cardenales-de-nuevo-leon--mi-complice","g":"Norteño y regional","t":"Mi cómplice","a":"Cardenales de Nuevo León"},{"id":"duelo--puno-de-diamantes","g":"Norteño y regional","t":"Puño de diamantes","a":"Duelo"},{"id":"duelo--malabares","g":"Norteño y regional","t":"Malabares","a":"Duelo"},{"id":"pesado--a-chillar-a-otra-parte","g":"Norteño y regional","t":"A chillar a otra parte","a":"Pesado"},{"id":"pancho-barraza--mi-enemigo-el-amor","g":"Norteño y regional","t":"Mi enemigo el amor","a":"Pancho Barraza"},{"id":"los-tucanes-de-tijuana--el-amor-sonado","g":"Norteño y regional","t":"El amor soñado","a":"Los Tucanes de Tijuana"},{"id":"los-plebes-del-rancho-de-ari--te-metiste","g":"Norteño y regional","t":"Te metiste","a":"Los Plebes del Rancho de Ariel Camacho"},{"id":"los-plebes-del-rancho-de-ari--haciendo-memoria","g":"Norteño y regional","t":"Haciendo memoria","a":"Los Plebes del Rancho de Ariel Camacho"},{"id":"los-plebes-del-rancho-de-ari--2-veces","g":"Norteño y regional","t":"2 veces","a":"Los Plebes del Rancho de Ariel Camacho"},{"id":"los-plebes-del-rancho-de-ari--no-lo-hice-bien","g":"Norteño y regional","t":"No lo hice bien","a":"Los Plebes del Rancho de Ariel Camacho"},{"id":"calibre-50--si-te-pudiera-mentir","g":"Norteño y regional","t":"Si te pudiera mentir","a":"Calibre 50"},{"id":"calibre-50--a-la-antiguita","g":"Norteño y regional","t":"A la antigüita","a":"Calibre 50"},{"id":"calibre-50--simplemente-gracias","g":"Norteño y regional","t":"Simplemente gracias","a":"Calibre 50"},{"id":"calibre-50--cuidando-el-territorio","g":"Norteño y regional","t":"Cuidando el territorio","a":"Calibre 50"},{"id":"eden-munoz--chale","g":"Norteño y regional","t":"Chale","a":"Eden Muñoz"},{"id":"eden-munoz--como-en-los-viejos-tiempos","g":"Norteño y regional","t":"Como en los viejos tiempos","a":"Eden Muñoz"},{"id":"eden-munoz--abcdario","g":"Norteño y regional","t":"Abcdario","a":"Eden Muñoz"},{"id":"los-bukis--tu-carcel","g":"Grupero","t":"Tu cárcel","a":"Los Bukis"},{"id":"los-bukis--y-ahora-te-vas","g":"Grupero","t":"Y ahora te vas","a":"Los Bukis"},{"id":"los-bukis--me-volvi-a-acordar-de-ti","g":"Grupero","t":"Me volví a acordar de ti","a":"Los Bukis"},{"id":"los-bukis--si-me-recuerdas","g":"Grupero","t":"Si me recuerdas","a":"Los Bukis"},{"id":"los-bukis--te-voy-a-amar","g":"Grupero","t":"Te voy a amar","a":"Los Bukis"},{"id":"los-temerarios--te-hice-mal","g":"Grupero","t":"Te hice mal","a":"Los Temerarios"},{"id":"los-temerarios--una-lagrima-no-basta","g":"Grupero","t":"Una lágrima no basta","a":"Los Temerarios"},{"id":"los-temerarios--por-que-sera","g":"Grupero","t":"Por qué será","a":"Los Temerarios"},{"id":"los-temerarios--ven-porque-te-necesito","g":"Grupero","t":"Ven porque te necesito","a":"Los Temerarios"},{"id":"los-temerarios--ahora-pienso-mas-en-ti","g":"Grupero","t":"Ahora pienso más en ti","a":"Los Temerarios"},{"id":"bronco--que-no-quede-huella","g":"Grupero","t":"Que no quede huella","a":"Bronco"},{"id":"bronco--sergio-el-bailador","g":"Grupero","t":"Sergio el bailador","a":"Bronco"},{"id":"bronco--adios-adios-amor","g":"Grupero","t":"Adiós, adiós amor","a":"Bronco"},{"id":"bronco--que-mi-nombre-te-queme-los-labios","g":"Grupero","t":"Que mi nombre te queme los labios","a":"Bronco"},{"id":"bronco--piedra-y-diamante","g":"Grupero","t":"Piedra y diamante","a":"Bronco"},{"id":"bronco--yo-vivo-mi-vida","g":"Grupero","t":"Yo vivo mi vida","a":"Bronco"},{"id":"grupo-firme--el-beneficio-de-la-duda","g":"Grupero","t":"El beneficio de la duda","a":"Grupo Firme"},{"id":"grupo-firme--el-toxico","g":"Grupero","t":"El tóxico","a":"Grupo Firme"},{"id":"grupo-firme--calidad","g":"Grupero","t":"Calidad","a":"Grupo Firme","c":"Luis Mexia"},{"id":"grupo-firme--ya-superame-en-vivo","g":"Grupero","t":"Ya supérame (en vivo)","a":"Grupo Firme"},{"id":"grupo-firme--se-fue-la-pantera-en-vivo","g":"Grupero","t":"Se fue la pantera (en vivo)","a":"Grupo Firme"},{"id":"grupo-firme--el-guero","g":"Grupero","t":"El güero","a":"Grupo Firme","c":"Marca MP"},{"id":"grupo-firme--cada-vez-te-extrano-mas","g":"Grupero","t":"Cada vez te extraño más","a":"Grupo Firme"},{"id":"grupo-firme--que-onda-perdida","g":"Grupero","t":"Qué onda perdida","a":"Grupo Firme"},{"id":"grupo-firme--el-roto-en-vivo","g":"Grupero","t":"El roto (en vivo)","a":"Grupo Firme"},{"id":"grupo-firme--gracias-en-vivo","g":"Grupero","t":"Gracias (en vivo)","a":"Grupo Firme"},{"id":"grupo-firme--matcha-latte","g":"Grupero","t":"Matcha latte","a":"Grupo Firme"},{"id":"grupo-firme--amor-de-antes","g":"Grupero","t":"Amor de antes","a":"Grupo Firme","c":"Herencia de Grandes"},{"id":"grupo-frontera--el-amor-de-su-vida","g":"Grupero","t":"El amor de su vida","a":"Grupo Frontera","c":"Grupo Firme"},{"id":"grupo-frontera--no-se-va","g":"Grupero","t":"No se va","a":"Grupo Frontera"},{"id":"grupo-frontera--un-x100to","g":"Grupero","t":"Un x100to","a":"Grupo Frontera","c":"Bad Bunny"},{"id":"grupo-frontera--hecha-pa-mi","g":"Grupero","t":"Hecha pa' mí","a":"Grupo Frontera"},{"id":"grupo-frontera--de-lunes-a-lunes","g":"Grupero","t":"De lunes a lunes","a":"Grupo Frontera"},{"id":"grupo-frontera--en-altavoz","g":"Grupero","t":"En altavoz","a":"Grupo Frontera"},{"id":"grupo-frontera--le-va-a-doler","g":"Grupero","t":"Le va a doler","a":"Grupo Frontera"},{"id":"grupo-marca-registrada--el-rescate","g":"Grupero","t":"El rescate","a":"Grupo Marca Registrada"},{"id":"grupo-marca-registrada--si-fuera-facil","g":"Grupero","t":"Si fuera fácil","a":"Grupo Marca Registrada"},{"id":"grupo-marca-registrada--el-doctor","g":"Grupero","t":"El doctor","a":"Grupo Marca Registrada"},{"id":"grupo-marca-registrada--solo-me-dejaste","g":"Grupero","t":"Solo me dejaste","a":"Grupo Marca Registrada"},{"id":"herencia-de-grandes--ya-borracho","g":"Grupero","t":"Ya borracho","a":"Herencia de Grandes"},{"id":"herencia-de-grandes--ya-fue","g":"Grupero","t":"Ya fue","a":"Herencia de Grandes"},{"id":"herencia-de-grandes--como-duele-el-amor","g":"Grupero","t":"Cómo duele el amor","a":"Herencia de Grandes"},{"id":"alta-consigna--culpable-tu","g":"Grupero","t":"Culpable tú","a":"Alta Consigna"},{"id":"alta-consigna--te-deseo-lo-mejor","g":"Grupero","t":"Te deseo lo mejor","a":"Alta Consigna"},{"id":"edicion-especial--si-es-posible","g":"Grupero","t":"Si es posible","a":"Edición Especial"},{"id":"edicion-especial--dejenme-hacer-dinero","g":"Grupero","t":"Déjenme hacer dinero","a":"Edición Especial"},{"id":"lenin-ramirez--todo-lo-fue","g":"Grupero","t":"Todo lo fue","a":"Lenin Ramírez"},{"id":"lenin-ramirez--polvo-rosita","g":"Grupero","t":"Polvo rosita","a":"Lenin Ramírez"},{"id":"lenin-ramirez--yo-ya-no-vuelvo-contigo-en-vivo","g":"Grupero","t":"Yo ya no vuelvo contigo (en vivo)","a":"Lenin Ramírez"},{"id":"los-dos-de-tamaulipas--ayudame","g":"Grupero","t":"Ayúdame","a":"Los Dos de Tamaulipas"},{"id":"los-dos-de-tamaulipas--gastando-verdes","g":"Grupero","t":"Gastando verdes","a":"Los Dos de Tamaulipas"},{"id":"k-paz-de-la-sierra--mi-credo","g":"Grupero","t":"Mi credo","a":"K-Paz de la Sierra"},{"id":"grupo-montez-de-durango--lagrimas-de-cristal","g":"Grupero","t":"Lágrimas de cristal","a":"Grupo Montéz de Durango"},{"id":"ana-barbara--bandido","g":"Grupero","t":"Bandido","a":"Ana Bárbara"},{"id":"conjunto-primavera--actos-de-un-tonto","g":"Grupero","t":"Actos de un tonto","a":"Conjunto Primavera"},{"id":"alejandro-fernandez--me-dedique-a-perderte","g":"Ranchera y mariachi","t":"Me dediqué a perderte","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--caballero","g":"Ranchera y mariachi","t":"Caballero","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--se-que-te-duele","g":"Ranchera y mariachi","t":"Sé que te duele","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--te-olvide","g":"Ranchera y mariachi","t":"Te olvidé","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--quiero-que-vuelvas","g":"Ranchera y mariachi","t":"Quiero que vuelvas","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--contigo-siempre","g":"Ranchera y mariachi","t":"Contigo siempre","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--duele","g":"Ranchera y mariachi","t":"Duele","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--matalas","g":"Ranchera y mariachi","t":"Mátalas","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--como-quien-pierde-una-estrella","g":"Ranchera y mariachi","t":"Como quien pierde una estrella","a":"Alejandro Fernández"},{"id":"alejandro-fernandez--tantita-pena","g":"Ranchera y mariachi","t":"Tantita pena","a":"Alejandro Fernández","r":"Por confirmar"},{"id":"alejandro-fernandez--si-tu-supieras","g":"Ranchera y mariachi","t":"Si tú supieras","a":"Alejandro Fernández","r":"Por confirmar"},{"id":"vicente-fernandez--volver-volver","g":"Ranchera y mariachi","t":"Volver, volver","a":"Vicente Fernández"},{"id":"vicente-fernandez--mujeres-divinas","g":"Ranchera y mariachi","t":"Mujeres divinas","a":"Vicente Fernández"},{"id":"vicente-fernandez--estos-celos","g":"Ranchera y mariachi","t":"Estos celos","a":"Vicente Fernández"},{"id":"vicente-fernandez--por-tu-maldito-amor","g":"Ranchera y mariachi","t":"Por tu maldito amor","a":"Vicente Fernández"},{"id":"vicente-fernandez--tu-camino-y-el-mio","g":"Ranchera y mariachi","t":"Tu camino y el mío","a":"Vicente Fernández"},{"id":"vicente-fernandez--un-millon-de-primaveras","g":"Ranchera y mariachi","t":"Un millón de primaveras","a":"Vicente Fernández"},{"id":"vicente-fernandez--el-rey","g":"Ranchera y mariachi","t":"El rey","a":"Vicente Fernández"},{"id":"vicente-fernandez--hermoso-carino","g":"Ranchera y mariachi","t":"Hermoso cariño","a":"Vicente Fernández"},{"id":"vicente-fernandez--aca-entre-nos","g":"Ranchera y mariachi","t":"Acá entre nos","a":"Vicente Fernández"},{"id":"vicente-fernandez--de-que-manera-te-olvido","g":"Ranchera y mariachi","t":"De qué manera te olvido","a":"Vicente Fernández"},{"id":"vicente-fernandez--lastima-que-seas-ajena","g":"Ranchera y mariachi","t":"Lástima que seas ajena","a":"Vicente Fernández"},{"id":"vicente-fernandez--aunque-me-duela-el-alma","g":"Ranchera y mariachi","t":"Aunque me duela el alma","a":"Vicente Fernández"},{"id":"vicente-fernandez--el-hijo-del-pueblo","g":"Ranchera y mariachi","t":"El hijo del pueblo","a":"Vicente Fernández"},{"id":"jose-alfredo-jimenez--camino-de-guanajuato","g":"Ranchera y mariachi","t":"Camino de Guanajuato","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--la-media-vuelta","g":"Ranchera y mariachi","t":"La media vuelta","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--si-nos-dejan","g":"Ranchera y mariachi","t":"Si nos dejan","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--ella","g":"Ranchera y mariachi","t":"Ella","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--un-mundo-raro","g":"Ranchera y mariachi","t":"Un mundo raro","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--cuando-el-destino","g":"Ranchera y mariachi","t":"Cuando el destino","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--fallaste-corazon","g":"Ranchera y mariachi","t":"Fallaste corazón","a":"José Alfredo Jiménez"},{"id":"jose-alfredo-jimenez--el-jinete","g":"Ranchera y mariachi","t":"El jinete","a":"José Alfredo Jiménez"},{"id":"juan-gabriel--hasta-que-te-conoci","g":"Ranchera y mariachi","t":"Hasta que te conocí","a":"Juan Gabriel"},{"id":"juan-gabriel--se-me-olvido-otra-vez","g":"Ranchera y mariachi","t":"Se me olvidó otra vez","a":"Juan Gabriel"},{"id":"juan-gabriel--por-que-me-haces-llorar","g":"Ranchera y mariachi","t":"¿Por qué me haces llorar?","a":"Juan Gabriel"},{"id":"juan-gabriel--amor-eterno","g":"Ranchera y mariachi","t":"Amor eterno","a":"Juan Gabriel"},{"id":"juan-gabriel--abrazame-muy-fuerte","g":"Ranchera y mariachi","t":"Abrázame muy fuerte","a":"Juan Gabriel"},{"id":"juan-gabriel--querida","g":"Ranchera y mariachi","t":"Querida","a":"Juan Gabriel"},{"id":"juan-gabriel--no-tengo-dinero","g":"Ranchera y mariachi","t":"No tengo dinero","a":"Juan Gabriel"},{"id":"juan-gabriel--te-lo-pido-por-favor","g":"Ranchera y mariachi","t":"Te lo pido por favor","a":"Juan Gabriel"},{"id":"juan-gabriel--asi-fue","g":"Ranchera y mariachi","t":"Así fue","a":"Juan Gabriel"},{"id":"juan-gabriel--yo-no-naci-para-amar","g":"Ranchera y mariachi","t":"Yo no nací para amar","a":"Juan Gabriel"},{"id":"juan-gabriel--debo-hacerlo","g":"Ranchera y mariachi","t":"Debo hacerlo","a":"Juan Gabriel"},{"id":"juan-gabriel--el-noa-noa","g":"Ranchera y mariachi","t":"El Noa Noa","a":"Juan Gabriel"},{"id":"pedro-infante--amorcito-corazon","g":"Ranchera y mariachi","t":"Amorcito corazón","a":"Pedro Infante"},{"id":"pedro-infante--cien-anos","g":"Ranchera y mariachi","t":"Cien años","a":"Pedro Infante"},{"id":"jorge-negrete--mexico-lindo-y-querido","g":"Ranchera y mariachi","t":"México lindo y querido","a":"Jorge Negrete"},{"id":"jorge-negrete--ay-jalisco-no-te-rajes","g":"Ranchera y mariachi","t":"Ay Jalisco, no te rajes","a":"Jorge Negrete"},{"id":"javier-solis--payaso","g":"Ranchera y mariachi","t":"Payaso","a":"Javier Solís"},{"id":"javier-solis--sombras","g":"Ranchera y mariachi","t":"Sombras","a":"Javier Solís"},{"id":"chavela-vargas--paloma-negra","g":"Ranchera y mariachi","t":"Paloma negra","a":"Chavela Vargas"},{"id":"rocio-durcal--la-gata-bajo-la-lluvia","g":"Ranchera y mariachi","t":"La gata bajo la lluvia","a":"Rocío Dúrcal"},{"id":"rocio-durcal--costumbres","g":"Ranchera y mariachi","t":"Costumbres","a":"Rocío Dúrcal"},{"id":"rocio-durcal--fue-un-placer-conocerte","g":"Ranchera y mariachi","t":"Fue un placer conocerte","a":"Rocío Dúrcal"},{"id":"pepe-aguilar--por-mujeres-como-tu","g":"Ranchera y mariachi","t":"Por mujeres como tú","a":"Pepe Aguilar"},{"id":"pepe-aguilar--prometiste-mtv-unplugged","g":"Ranchera y mariachi","t":"Prometiste (MTV Unplugged)","a":"Pepe Aguilar"},{"id":"angela-aguilar--abrazame","g":"Ranchera y mariachi","t":"Abrázame","a":"Ángela Aguilar"},{"id":"luis-miguel--la-bikina","g":"Ranchera y mariachi","t":"La bikina","a":"Luis Miguel"},{"id":"lola-beltran--cucurrucucu-paloma","g":"Ranchera y mariachi","t":"Cucurrucucú paloma","a":"Lola Beltrán"},{"id":"antonio-aguilar--un-puno-de-tierra","g":"Ranchera y mariachi","t":"Un puño de tierra","a":"Antonio Aguilar"},{"id":"peso-pluma--ella-baila-sola","g":"Corridos tumbados y regional actual","t":"Ella baila sola","a":"Peso Pluma","c":"Eslabon Armado","x":1},{"id":"peso-pluma--el-belicon","g":"Corridos tumbados y regional actual","t":"El Belicón","a":"Peso Pluma","x":1},{"id":"peso-pluma--la-bebe","g":"Corridos tumbados y regional actual","t":"La bebé","a":"Peso Pluma","c":"Yng Lvcas","x":1},{"id":"peso-pluma--por-las-noches","g":"Corridos tumbados y regional actual","t":"Por las noches","a":"Peso Pluma","x":1},{"id":"peso-pluma--lady-gaga","g":"Corridos tumbados y regional actual","t":"Lady Gaga","a":"Peso Pluma","c":"Gabito Ballesteros, Junior H","x":1},{"id":"peso-pluma--prc","g":"Corridos tumbados y regional actual","t":"PRC","a":"Peso Pluma","c":"Natanael Cano","x":1},{"id":"peso-pluma--lagunas","g":"Corridos tumbados y regional actual","t":"Lagunas","a":"Peso Pluma","c":"Jasiel Nuñez","x":1},{"id":"fuerza-regida--tu-sancho","g":"Corridos tumbados y regional actual","t":"Tu sancho","a":"Fuerza Regida","x":1},{"id":"fuerza-regida--marlboro-rojo","g":"Corridos tumbados y regional actual","t":"Marlboro Rojo","a":"Fuerza Regida","x":1},{"id":"fuerza-regida--sabor-fresa","g":"Corridos tumbados y regional actual","t":"Sabor fresa","a":"Fuerza Regida","x":1},{"id":"fuerza-regida--tqm","g":"Corridos tumbados y regional actual","t":"TQM","a":"Fuerza Regida","x":1},{"id":"fuerza-regida--bebe-dame","g":"Corridos tumbados y regional actual","t":"Bebé dame","a":"Fuerza Regida","c":"Grupo Frontera","x":1},{"id":"fuerza-regida--chavalitas","g":"Corridos tumbados y regional actual","t":"Chavalitas","a":"Fuerza Regida","x":1},{"id":"fuerza-regida--coqueta","g":"Corridos tumbados y regional actual","t":"Coqueta","a":"Fuerza Regida","c":"Grupo Frontera","x":1},{"id":"fuerza-regida--por-esos-ojos","g":"Corridos tumbados y regional actual","t":"Por esos ojos","a":"Fuerza Regida","x":1},{"id":"junior-h--y-lloro","g":"Corridos tumbados y regional actual","t":"Y lloro","a":"Junior H","x":1},{"id":"junior-h--el-azul","g":"Corridos tumbados y regional actual","t":"El azul","a":"Junior H","c":"Peso Pluma","x":1},{"id":"junior-h--piensalo","g":"Corridos tumbados y regional actual","t":"Piénsalo","a":"Junior H","x":1},{"id":"junior-h--mientras-duermes","g":"Corridos tumbados y regional actual","t":"Mientras duermes","a":"Junior H","x":1},{"id":"junior-h--tres-botellas","g":"Corridos tumbados y regional actual","t":"Tres botellas","a":"Junior H","x":1},{"id":"junior-h--las-noches","g":"Corridos tumbados y regional actual","t":"Las noches","a":"Junior H","x":1},{"id":"junior-h--ella","g":"Corridos tumbados y regional actual","t":"Ella","a":"Junior H","x":1},{"id":"natanael-cano--madonna","g":"Corridos tumbados y regional actual","t":"Madonna","a":"Natanael Cano","c":"Oscar Maydon","x":1},{"id":"natanael-cano--amg","g":"Corridos tumbados y regional actual","t":"AMG","a":"Natanael Cano","c":"Peso Pluma, Gabito Ballesteros","x":1},{"id":"natanael-cano--perlas-negras","g":"Corridos tumbados y regional actual","t":"Perlas negras","a":"Natanael Cano","c":"Gabito Ballesteros","x":1},{"id":"natanael-cano--amor-tumbado","g":"Corridos tumbados y regional actual","t":"Amor tumbado","a":"Natanael Cano","x":1},{"id":"tito-double-p--dos-dias","g":"Corridos tumbados y regional actual","t":"Dos días","a":"Tito Double P","c":"Peso Pluma","x":1},{"id":"tito-double-p--nadie","g":"Corridos tumbados y regional actual","t":"Nadie","a":"Tito Double P","x":1},{"id":"tito-double-p--5-7","g":"Corridos tumbados y regional actual","t":"5-7","a":"Tito Double P","c":"Junior H","x":1},{"id":"tito-double-p--por-sus-besos","g":"Corridos tumbados y regional actual","t":"Por sus besos","a":"Tito Double P","x":1},{"id":"tito-double-p--linda","g":"Corridos tumbados y regional actual","t":"Linda","a":"Tito Double P","c":"Neton Vega","x":1},{"id":"neton-vega--morena","g":"Corridos tumbados y regional actual","t":"Morena","a":"Neton Vega","c":"Peso Pluma","x":1},{"id":"neton-vega--loco","g":"Corridos tumbados y regional actual","t":"Loco","a":"Neton Vega","x":1},{"id":"neton-vega--todo-a-su-tiempo","g":"Corridos tumbados y regional actual","t":"Todo a su tiempo","a":"Neton Vega","x":1},{"id":"neton-vega--chiquita","g":"Corridos tumbados y regional actual","t":"Chiquita","a":"Neton Vega","x":1},{"id":"neton-vega--olimpo","g":"Corridos tumbados y regional actual","t":"Olimpo","a":"Neton Vega","c":"Fuerza Regida","x":1},{"id":"aleman--te-queria-ver","g":"Corridos tumbados y regional actual","t":"Te quería ver","a":"Alemán","c":"Neton Vega","x":1},{"id":"oscar-maydon--tu-boda","g":"Corridos tumbados y regional actual","t":"Tu boda","a":"Oscar Maydon","c":"Fuerza Regida","x":1},{"id":"oscar-maydon--fin-de-semana","g":"Corridos tumbados y regional actual","t":"Fin de semana","a":"Oscar Maydon","x":1},{"id":"oscar-maydon--los-collares","g":"Corridos tumbados y regional actual","t":"Los collares","a":"Oscar Maydon","x":1},{"id":"victor-mendivil--goet","g":"Corridos tumbados y regional actual","t":"GOET","a":"Victor Mendivil","x":1},{"id":"victor-mendivil--gane","g":"Corridos tumbados y regional actual","t":"Gané","a":"Victor Mendivil","c":"Gabito Ballesteros","x":1},{"id":"omar-camacho--2-2","g":"Corridos tumbados y regional actual","t":"2+2","a":"Omar Camacho","c":"Victor Mendivil","x":1},{"id":"omar-camacho--la-ciudad-del-sol","g":"Corridos tumbados y regional actual","t":"La ciudad del sol","a":"Omar Camacho","c":"Oscar Maydon","x":1},{"id":"xavi--la-diabla","g":"Corridos tumbados y regional actual","t":"La diabla","a":"Xavi","x":1},{"id":"xavi--la-victima","g":"Corridos tumbados y regional actual","t":"La víctima","a":"Xavi","x":1},{"id":"eslabon-armado--con-tus-besos","g":"Corridos tumbados y regional actual","t":"Con tus besos","a":"Eslabon Armado","x":1},{"id":"luis-r-conriquez--si-no-quieres-no","g":"Corridos tumbados y regional actual","t":"Si no quieres no","a":"Luis R Conriquez","x":1},{"id":"luis-r-conriquez--chula-vente","g":"Corridos tumbados y regional actual","t":"Chula vente","a":"Luis R Conriquez","c":"Fuerza Regida, Neton Vega","x":1},{"id":"calle-24--que-onda","g":"Corridos tumbados y regional actual","t":"Qué onda","a":"Calle 24","c":"Chino Pacas, Fuerza Regida","x":1},{"id":"calle-24--suiza","g":"Corridos tumbados y regional actual","t":"Suiza","a":"Calle 24","x":1},{"id":"gabito-ballesteros--presidente","g":"Corridos tumbados y regional actual","t":"Presidente","a":"Gabito Ballesteros","c":"Natanael Cano, Luis R Conriquez, Neton Vega","x":1},{"id":"gabito-ballesteros--7-dias","g":"Corridos tumbados y regional actual","t":"7 días","a":"Gabito Ballesteros","c":"Tito Double P","x":1},{"id":"yahritza-y-su-esencia--soy-el-unico","g":"Corridos tumbados y regional actual","t":"Soy el único","a":"Yahritza y Su Esencia","x":1},{"id":"yahritza-y-su-esencia--fragil","g":"Corridos tumbados y regional actual","t":"Frágil","a":"Yahritza y Su Esencia","x":1},{"id":"los-angeles-azules--nunca-es-suficiente","g":"Cumbia","t":"Nunca es suficiente","a":"Los Ángeles Azules","c":"Natalia Lafourcade"},{"id":"los-angeles-azules--mis-sentimientos","g":"Cumbia","t":"Mis sentimientos","a":"Los Ángeles Azules","c":"Ximena Sariñana"},{"id":"los-angeles-azules--el-liston-de-tu-pelo","g":"Cumbia","t":"El listón de tu pelo","a":"Los Ángeles Azules","c":"Denise Gutiérrez","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--dr-psiquiatra","g":"Cumbia","t":"Dr. Psiquiatra","a":"Los Ángeles Azules","c":"Gloria Trevi","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--mi-cantar","g":"Cumbia","t":"Mi cantar","a":"Los Ángeles Azules","c":"Gloria Trevi","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--la-cumbia-del-infinito","g":"Cumbia","t":"La cumbia del infinito","a":"Los Ángeles Azules","c":"Natalia Lafourcade","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--otra-noche","g":"Cumbia","t":"Otra noche","a":"Los Ángeles Azules","c":"Nicki Nicole","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--cumbia-del-corazon","g":"Cumbia","t":"Cumbia del corazón","a":"Los Ángeles Azules","c":"Carlos Vives","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--las-maravillas-de-la-vida","g":"Cumbia","t":"Las maravillas de la vida","a":"Los Ángeles Azules","c":"Lali Espósito","r":"Colaboración por confirmar"},{"id":"los-angeles-azules--amor-a-primera-vista","g":"Cumbia","t":"Amor a primera vista","a":"Los Ángeles Azules","c":"Belinda, Lalo Ebratt, Horacio Palencia"},{"id":"selena--como-la-flor","g":"Cumbia","t":"Como la flor","a":"Selena"},{"id":"selena--bidi-bidi-bom-bom","g":"Cumbia","t":"Bidi bidi bom bom","a":"Selena"},{"id":"selena--amor-prohibido","g":"Cumbia","t":"Amor prohibido","a":"Selena"},{"id":"selena--baila-esta-cumbia","g":"Cumbia","t":"Baila esta cumbia","a":"Selena"},{"id":"selena--no-me-queda-mas","g":"Cumbia","t":"No me queda más","a":"Selena"},{"id":"selena--si-una-vez","g":"Cumbia","t":"Si una vez","a":"Selena"},{"id":"selena--fotos-y-recuerdos","g":"Cumbia","t":"Fotos y recuerdos","a":"Selena"},{"id":"selena--la-carcacha","g":"Cumbia","t":"La carcacha","a":"Selena"},{"id":"selena--tu-solo-tu","g":"Cumbia","t":"Tú solo tú","a":"Selena"},{"id":"selena--techno-cumbia","g":"Cumbia","t":"Techno cumbia","a":"Selena"},{"id":"selena--la-llamada","g":"Cumbia","t":"La llamada","a":"Selena"},{"id":"selena--el-chico-del-apartamento-512","g":"Cumbia","t":"El chico del apartamento 512","a":"Selena"},{"id":"celso-pina--cumbia-sobre-el-rio","g":"Cumbia","t":"Cumbia sobre el río","a":"Celso Piña"},{"id":"celso-pina--barrio-bravo","g":"Cumbia","t":"Barrio bravo","a":"Celso Piña"},{"id":"kumbia-kings--azucar","g":"Cumbia","t":"Azúcar","a":"Kumbia Kings"},{"id":"kumbia-kings--na-na-na-dulce-nina","g":"Cumbia","t":"Na na na (Dulce niña)","a":"Kumbia Kings"},{"id":"kumbia-kings--te-quiero-a-ti","g":"Cumbia","t":"Te quiero a ti","a":"Kumbia Kings"},{"id":"rigo-tovar--mi-matamoros-querido","g":"Cumbia","t":"Mi Matamoros querido","a":"Rigo Tovar"},{"id":"sonora-dinamita--se-me-perdio-la-cadenita","g":"Cumbia","t":"Se me perdió la cadenita","a":"Sonora Dinamita"},{"id":"rodolfo-y-su-tipica-ra7--la-colegiala","g":"Cumbia","t":"La colegiala","a":"Rodolfo y su Típica RA7"},{"id":"mike-laure--yo-me-llamo-cumbia","g":"Cumbia","t":"Yo me llamo cumbia","a":"Mike Laure"},{"id":"grupo-canaveral-de-humberto---tiene-espinas-el-rosal","g":"Cumbia","t":"Tiene espinas el rosal","a":"Grupo Cañaveral de Humberto Pabón"},{"id":"jose-jose--el-triste","g":"Baladas románticas","t":"El triste","a":"José José"},{"id":"jose-jose--lo-pasado-pasado","g":"Baladas románticas","t":"Lo pasado, pasado","a":"José José"},{"id":"jose-jose--sere","g":"Baladas románticas","t":"Seré","a":"José José"},{"id":"jose-jose--vamos-a-darnos-tiempo","g":"Baladas románticas","t":"Vamos a darnos tiempo","a":"José José"},{"id":"jose-jose--almohada","g":"Baladas románticas","t":"Almohada","a":"José José"},{"id":"jose-jose--amar-y-querer","g":"Baladas románticas","t":"Amar y querer","a":"José José"},{"id":"jose-jose--gavilan-o-paloma","g":"Baladas románticas","t":"Gavilán o paloma","a":"José José"},{"id":"luis-miguel--ahora-te-puedes-marchar","g":"Baladas románticas","t":"Ahora te puedes marchar","a":"Luis Miguel"},{"id":"luis-miguel--sabor-a-mi","g":"Baladas románticas","t":"Sabor a mí","a":"Luis Miguel"},{"id":"luis-miguel--la-incondicional","g":"Baladas románticas","t":"La incondicional","a":"Luis Miguel"},{"id":"luis-miguel--culpable-o-no","g":"Baladas románticas","t":"Culpable o no","a":"Luis Miguel"},{"id":"luis-miguel--hasta-que-me-olvides","g":"Baladas románticas","t":"Hasta que me olvides","a":"Luis Miguel"},{"id":"luis-miguel--cuando-calienta-el-sol","g":"Baladas románticas","t":"Cuando calienta el sol","a":"Luis Miguel"},{"id":"luis-miguel--tengo-todo-excepto-a-ti","g":"Baladas románticas","t":"Tengo todo excepto a ti","a":"Luis Miguel"},{"id":"luis-miguel--por-debajo-de-la-mesa","g":"Baladas románticas","t":"Por debajo de la mesa","a":"Luis Miguel"},{"id":"luis-miguel--fria-como-el-viento","g":"Baladas románticas","t":"Fría como el viento","a":"Luis Miguel"},{"id":"marco-antonio-solis--si-no-te-hubieras-ido","g":"Baladas románticas","t":"Si no te hubieras ido","a":"Marco Antonio Solís"},{"id":"marco-antonio-solis--o-me-voy-o-te-vas","g":"Baladas románticas","t":"O me voy o te vas","a":"Marco Antonio Solís"},{"id":"marco-antonio-solis--mas-que-tu-amigo","g":"Baladas románticas","t":"Más que tu amigo","a":"Marco Antonio Solís"},{"id":"cristian-castro--azul","g":"Baladas románticas","t":"Azul","a":"Cristian Castro"},{"id":"cristian-castro--por-amarte-asi","g":"Baladas románticas","t":"Por amarte así","a":"Cristian Castro"},{"id":"camilo-sesto--perdoname","g":"Baladas románticas","t":"Perdóname","a":"Camilo Sesto"},{"id":"camilo-sesto--vivir-asi-es-morir-de-amor","g":"Baladas románticas","t":"Vivir así es morir de amor","a":"Camilo Sesto"},{"id":"yuri--maldita-primavera","g":"Baladas románticas","t":"Maldita primavera","a":"Yuri"},{"id":"ana-gabriel--simplemente-amigos","g":"Baladas románticas","t":"Simplemente amigos","a":"Ana Gabriel"},{"id":"pimpinela--olvidame-y-pega-la-vuelta","g":"Baladas románticas","t":"Olvídame y pega la vuelta","a":"Pimpinela"},{"id":"yuridia--que-agonia","g":"Baladas románticas","t":"Qué agonía","a":"Yuridia","c":"Ángela Aguilar"},{"id":"yuridia--ya-te-olvide","g":"Baladas románticas","t":"Ya te olvidé","a":"Yuridia"},{"id":"yuridia--sin-llorar","g":"Baladas románticas","t":"Sin llorar","a":"Yuridia"},{"id":"yuridia--cobarde","g":"Baladas románticas","t":"Cobarde","a":"Yuridia"},{"id":"gloria-trevi--con-los-ojos-cerrados","g":"Baladas románticas","t":"Con los ojos cerrados","a":"Gloria Trevi"},{"id":"mon-laferte--tu-falta-de-querer","g":"Baladas románticas","t":"Tu falta de querer","a":"Mon Laferte"},{"id":"mon-laferte--mi-buen-amor","g":"Baladas románticas","t":"Mi buen amor","a":"Mon Laferte","c":"Enrique Bunbury"},{"id":"mon-laferte--amarrame","g":"Baladas románticas","t":"Amárrame","a":"Mon Laferte","c":"Juanes"},{"id":"ha-ash--perdon-perdon","g":"Baladas románticas","t":"Perdón, perdón","a":"Ha*Ash"},{"id":"ha-ash--lo-aprendi-de-ti","g":"Baladas románticas","t":"Lo aprendí de ti","a":"Ha*Ash"},{"id":"ha-ash--se-que-te-vas","g":"Baladas románticas","t":"Sé que te vas","a":"Ha*Ash"},{"id":"ha-ash--100-anos","g":"Baladas románticas","t":"100 años","a":"Ha*Ash"},{"id":"jesse-joy--dueles","g":"Baladas románticas","t":"Dueles","a":"Jesse & Joy"},{"id":"jesse-joy--3-a-m","g":"Baladas románticas","t":"3 A.M.","a":"Jesse & Joy"},{"id":"jesse-joy--no-soy-una-de-esas","g":"Baladas románticas","t":"No soy una de esas","a":"Jesse & Joy"},{"id":"natalia-lafourcade--hasta-la-raiz","g":"Baladas románticas","t":"Hasta la raíz","a":"Natalia Lafourcade"},{"id":"natalia-lafourcade--tu-si-sabes-quererme","g":"Baladas románticas","t":"Tú sí sabes quererme","a":"Natalia Lafourcade"},{"id":"reik--me-niego","g":"Baladas románticas","t":"Me niego","a":"Reik"},{"id":"reik--ya-me-entere","g":"Baladas románticas","t":"Ya me enteré","a":"Reik"},{"id":"sin-bandera--que-lloro","g":"Baladas románticas","t":"Que lloro","a":"Sin Bandera"},{"id":"sin-bandera--en-esta-no","g":"Baladas románticas","t":"En ésta no","a":"Sin Bandera"},{"id":"carlos-rivera--que-lo-nuestro-se-quede-nuestro","g":"Baladas románticas","t":"Que lo nuestro se quede nuestro","a":"Carlos Rivera"},{"id":"rio-roma--caminar-de-tu-mano","g":"Baladas románticas","t":"Caminar de tu mano","a":"Río Roma"},{"id":"gianluca-grignani--mi-historia-entre-tus-dedos","g":"Baladas románticas","t":"Mi historia entre tus dedos","a":"Gianluca Grignani"},{"id":"shakira--estoy-aqui","g":"Pop en español","t":"Estoy aquí","a":"Shakira"},{"id":"shakira--ojos-asi","g":"Pop en español","t":"Ojos así","a":"Shakira"},{"id":"shakira--pies-descalzos-sin-zapatos","g":"Pop en español","t":"Pies descalzos, sin zapatos","a":"Shakira"},{"id":"shakira--ciega-sordomuda","g":"Pop en español","t":"Ciega, sordomuda","a":"Shakira"},{"id":"shakira--antologia","g":"Pop en español","t":"Antología","a":"Shakira"},{"id":"shakira--la-tortura","g":"Pop en español","t":"La tortura","a":"Shakira","c":"Alejandro Sanz"},{"id":"shakira--inevitable","g":"Pop en español","t":"Inevitable","a":"Shakira"},{"id":"shakira--chantaje","g":"Pop en español","t":"Chantaje","a":"Shakira","c":"Maluma"},{"id":"shakira--me-enamore","g":"Pop en español","t":"Me enamoré","a":"Shakira"},{"id":"belanova--rosa-pastel","g":"Pop en español","t":"Rosa pastel","a":"Belanova"},{"id":"la-quinta-estacion--el-sol-no-regresa","g":"Pop en español","t":"El sol no regresa","a":"La Quinta Estación"},{"id":"moderatto--muriendo-lento","g":"Pop en español","t":"Muriendo lento","a":"Moderatto","c":"Belinda"},{"id":"flans--las-mil-y-una-noches","g":"Pop en español","t":"Las mil y una noches","a":"Flans"},{"id":"timbiriche--con-todos-menos-conmigo","g":"Pop en español","t":"Con todos menos conmigo","a":"Timbiriche"},{"id":"bacilos--caraluna","g":"Pop en español","t":"Caraluna","a":"Bacilos"},{"id":"jarabe-de-palo--la-flaca","g":"Pop en español","t":"La flaca","a":"Jarabe de Palo"},{"id":"la-oreja-de-van-gogh--rosas","g":"Pop en español","t":"Rosas","a":"La Oreja de Van Gogh"},{"id":"hombres-g--devuelveme-a-mi-chica","g":"Pop en español","t":"Devuélveme a mi chica","a":"Hombres G"},{"id":"hombres-g--te-quiero","g":"Pop en español","t":"Te quiero","a":"Hombres G"},{"id":"raphael--mi-gran-noche","g":"Pop en español","t":"Mi gran noche","a":"Raphael"},{"id":"alejandra-guzman--hacer-el-amor-con-otro","g":"Pop en español","t":"Hacer el amor con otro","a":"Alejandra Guzmán"},{"id":"carlos-baute--colgando-en-tus-manos","g":"Pop en español","t":"Colgando en tus manos","a":"Carlos Baute","c":"Marta Sánchez"},{"id":"dld--mi-vida","g":"Pop en español","t":"Mi vida","a":"DLD"},{"id":"alejandro-sanz--corazon-partio","g":"Pop en español","t":"Corazón partío","a":"Alejandro Sanz"},{"id":"alejandro-sanz--amiga-mia","g":"Pop en español","t":"Amiga mía","a":"Alejandro Sanz"},{"id":"alejandro-sanz--deja-que-te-bese","g":"Pop en español","t":"Deja que te bese","a":"Alejandro Sanz"},{"id":"juanes--a-dios-le-pido","g":"Pop en español","t":"A Dios le pido","a":"Juanes"},{"id":"juanes--me-enamora","g":"Pop en español","t":"Me enamora","a":"Juanes"},{"id":"thalia--amor-a-la-mexicana","g":"Pop en español","t":"Amor a la mexicana","a":"Thalía"},{"id":"thalia--desde-esa-noche","g":"Pop en español","t":"Desde esa noche","a":"Thalía","c":"Maluma"},{"id":"julieta-venegas--me-voy","g":"Pop en español","t":"Me voy","a":"Julieta Venegas"},{"id":"duncan-dhu--en-algun-lugar","g":"Pop en español","t":"En algún lugar","a":"Duncan Dhu"},{"id":"la-union--lobo-hombre-en-paris","g":"Pop en español","t":"Lobo-hombre en París","a":"La Unión"},{"id":"miranda--perfecta","g":"Pop en español","t":"Perfecta","a":"Miranda!"},{"id":"camila--todo-cambio","g":"Pop en español","t":"Todo cambió","a":"Camila"},{"id":"caos--la-planta","g":"Rock en español y ska","t":"La planta","a":"Caos"},{"id":"inspector--amargo-adios","g":"Rock en español y ska","t":"Amargo adiós","a":"Inspector"},{"id":"inspector--amnesia","g":"Rock en español y ska","t":"Amnesia","a":"Inspector","r":"Por confirmar"},{"id":"inspector--cara-de-chango","g":"Rock en español y ska","t":"Cara de chango","a":"Inspector","r":"Por confirmar"},{"id":"inspector--por-ultima-vez","g":"Rock en español y ska","t":"Por última vez","a":"Inspector","r":"Por confirmar"},{"id":"inspector--es-por-ti","g":"Rock en español y ska","t":"Es por ti","a":"Inspector","r":"Por confirmar"},{"id":"inspector--y-que","g":"Rock en español y ska","t":"Y qué","a":"Inspector","r":"Por confirmar"},{"id":"molotov--frijolero","g":"Rock en español y ska","t":"Frijolero","a":"Molotov","x":2},{"id":"molotov--gimme-tha-power","g":"Rock en español y ska","t":"Gimme tha power","a":"Molotov","x":2},{"id":"zoe--labios-rotos","g":"Rock en español y ska","t":"Labios rotos","a":"Zoé"},{"id":"zoe--sone","g":"Rock en español y ska","t":"Soñé","a":"Zoé"},{"id":"zoe--luna","g":"Rock en español y ska","t":"Luna","a":"Zoé"},{"id":"zoe--azul","g":"Rock en español y ska","t":"Azul","a":"Zoé"},{"id":"zoe--arrullo-de-estrellas","g":"Rock en español y ska","t":"Arrullo de estrellas","a":"Zoé"},{"id":"zoe--via-lactea","g":"Rock en español y ska","t":"Vía láctea","a":"Zoé"},{"id":"caifanes--afuera","g":"Rock en español y ska","t":"Afuera","a":"Caifanes"},{"id":"caifanes--la-celula-que-explota","g":"Rock en español y ska","t":"La célula que explota","a":"Caifanes"},{"id":"caifanes--no-dejes-que","g":"Rock en español y ska","t":"No dejes que…","a":"Caifanes"},{"id":"caifanes--viento","g":"Rock en español y ska","t":"Viento","a":"Caifanes"},{"id":"caifanes--matenme-porque-me-muero","g":"Rock en español y ska","t":"Mátenme porque me muero","a":"Caifanes"},{"id":"caifanes--nubes","g":"Rock en español y ska","t":"Nubes","a":"Caifanes"},{"id":"mana--oye-mi-amor","g":"Rock en español y ska","t":"Oye mi amor","a":"Maná"},{"id":"mana--rayando-el-sol","g":"Rock en español y ska","t":"Rayando el sol","a":"Maná"},{"id":"mana--labios-compartidos","g":"Rock en español y ska","t":"Labios compartidos","a":"Maná"},{"id":"mana--clavado-en-un-bar","g":"Rock en español y ska","t":"Clavado en un bar","a":"Maná"},{"id":"mana--en-el-muelle-de-san-blas","g":"Rock en español y ska","t":"En el muelle de San Blas","a":"Maná"},{"id":"mana--corazon-espinado","g":"Rock en español y ska","t":"Corazón espinado","a":"Maná","c":"Santana"},{"id":"soda-stereo--de-musica-ligera","g":"Rock en español y ska","t":"De música ligera","a":"Soda Stereo"},{"id":"soda-stereo--persiana-americana","g":"Rock en español y ska","t":"Persiana americana","a":"Soda Stereo"},{"id":"soda-stereo--cuando-pase-el-temblor","g":"Rock en español y ska","t":"Cuando pase el temblor","a":"Soda Stereo"},{"id":"soda-stereo--tratame-suavemente","g":"Rock en español y ska","t":"Trátame suavemente","a":"Soda Stereo"},{"id":"enanitos-verdes--lamento-boliviano","g":"Rock en español y ska","t":"Lamento boliviano","a":"Enanitos Verdes"},{"id":"enanitos-verdes--la-muralla-verde","g":"Rock en español y ska","t":"La muralla verde","a":"Enanitos Verdes"},{"id":"enanitos-verdes--luz-de-dia","g":"Rock en español y ska","t":"Luz de día","a":"Enanitos Verdes"},{"id":"cafe-tacvba--eres","g":"Rock en español y ska","t":"Eres","a":"Café Tacvba"},{"id":"cafe-tacvba--la-ingrata","g":"Rock en español y ska","t":"La ingrata","a":"Café Tacvba"},{"id":"el-tri--triste-cancion","g":"Rock en español y ska","t":"Triste canción","a":"El Tri"},{"id":"heroes-del-silencio--entre-dos-tierras","g":"Rock en español y ska","t":"Entre dos tierras","a":"Héroes del Silencio"},{"id":"los-fabulosos-cadillacs--matador","g":"Rock en español y ska","t":"Matador","a":"Los Fabulosos Cadillacs"},{"id":"los-fabulosos-cadillacs--vasos-vacios","g":"Rock en español y ska","t":"Vasos vacíos","a":"Los Fabulosos Cadillacs"},{"id":"la-ley--mentira","g":"Rock en español y ska","t":"Mentira","a":"La Ley"},{"id":"los-prisioneros--tren-al-sur","g":"Rock en español y ska","t":"Tren al sur","a":"Los Prisioneros"},{"id":"maldita-vecindad-y-los-hijos--kumbala","g":"Rock en español y ska","t":"Kumbala","a":"Maldita Vecindad y los Hijos del 5to. Patio"},{"id":"panteon-rococo--la-dosis-perfecta","g":"Rock en español y ska","t":"La dosis perfecta","a":"Panteón Rococó"},{"id":"los-autenticos-decadentes--loco-tu-forma-de-ser","g":"Rock en español y ska","t":"Loco (tu forma de ser)","a":"Los Auténticos Decadentes","c":"Rubén Albarrán"},{"id":"kevin-kaarl--san-lucas","g":"Rock en español y ska","t":"San Lucas","a":"Kevin Kaarl"},{"id":"kevin-kaarl--vamonos-a-marte","g":"Rock en español y ska","t":"Vámonos a Marte","a":"Kevin Kaarl"},{"id":"leon-larregui--brillas","g":"Rock en español y ska","t":"Brillas","a":"León Larregui"},{"id":"leon-larregui--locos","g":"Rock en español y ska","t":"Locos","a":"León Larregui"},{"id":"ed-maverick--fuentes-de-ortiz","g":"Rock en español y ska","t":"Fuentes de Ortiz","a":"Ed Maverick"},{"id":"bad-bunny--ojitos-lindos","g":"Urbano y pop latino","t":"Ojitos lindos","a":"Bad Bunny","c":"Bomba Estéreo","x":1},{"id":"bad-bunny--me-porto-bonito","g":"Urbano y pop latino","t":"Me porto bonito","a":"Bad Bunny","c":"Chencho Corleone","x":1},{"id":"bad-bunny--titi-me-pregunto","g":"Urbano y pop latino","t":"Tití me preguntó","a":"Bad Bunny","x":1},{"id":"bad-bunny--baile-inolvidable","g":"Urbano y pop latino","t":"BAILE INoLVIDABLE","a":"Bad Bunny","x":1},{"id":"bad-bunny--dtmf","g":"Urbano y pop latino","t":"DtMF","a":"Bad Bunny","x":1},{"id":"bad-bunny--dakiti","g":"Urbano y pop latino","t":"Dákiti","a":"Bad Bunny","c":"Jhay Cortez","x":1},{"id":"bad-bunny--moscow-mule","g":"Urbano y pop latino","t":"Moscow Mule","a":"Bad Bunny","x":1},{"id":"bad-bunny--yonaguni","g":"Urbano y pop latino","t":"Yonaguni","a":"Bad Bunny","x":1},{"id":"karol-g--provenza","g":"Urbano y pop latino","t":"Provenza","a":"Karol G","x":1},{"id":"karol-g--si-antes-te-hubiera-conocido","g":"Urbano y pop latino","t":"Si antes te hubiera conocido","a":"Karol G","x":1},{"id":"karol-g--tqg","g":"Urbano y pop latino","t":"TQG","a":"Karol G","c":"Shakira","x":1},{"id":"karol-g--tusa","g":"Urbano y pop latino","t":"Tusa","a":"Karol G","c":"Nicki Minaj","x":1},{"id":"karol-g--bby-wow","g":"Urbano y pop latino","t":"BbY WOW","a":"Karol G","c":"Judeline, rusowsky","x":1},{"id":"karol-g--coleccionando-heridas","g":"Urbano y pop latino","t":"Coleccionando heridas","a":"Karol G","c":"Marco Antonio Solís","x":1},{"id":"maluma--hawai","g":"Urbano y pop latino","t":"Hawái","a":"Maluma","x":1},{"id":"maluma--felices-los-4","g":"Urbano y pop latino","t":"Felices los 4","a":"Maluma","x":1},{"id":"maluma--borro-cassette","g":"Urbano y pop latino","t":"Borro cassette","a":"Maluma","x":1},{"id":"maluma--segun-quien","g":"Urbano y pop latino","t":"Según quién","a":"Maluma","c":"Carlos Vives","x":1},{"id":"j-balvin--la-cancion","g":"Urbano y pop latino","t":"La canción","a":"J Balvin","c":"Bad Bunny","x":1},{"id":"j-balvin--mi-gente","g":"Urbano y pop latino","t":"Mi gente","a":"J Balvin","c":"Willy William","x":1},{"id":"j-balvin--ginza","g":"Urbano y pop latino","t":"Ginza","a":"J Balvin","x":1},{"id":"feid--luna","g":"Urbano y pop latino","t":"Luna","a":"Feid"},{"id":"rauw-alejandro--todo-de-ti","g":"Urbano y pop latino","t":"Todo de ti","a":"Rauw Alejandro"},{"id":"danny-ocean--me-rehuso","g":"Urbano y pop latino","t":"Me rehúso","a":"Danny Ocean"},{"id":"manuel-turizo--la-bachata","g":"Urbano y pop latino","t":"La bachata","a":"Manuel Turizo"},{"id":"daddy-yankee--gasolina","g":"Urbano y pop latino","t":"Gasolina","a":"Daddy Yankee","x":1},{"id":"luis-fonsi--despacito","g":"Urbano y pop latino","t":"Despacito","a":"Luis Fonsi","c":"Daddy Yankee"},{"id":"don-omar--dile","g":"Urbano y pop latino","t":"Dile","a":"Don Omar","x":1},{"id":"don-omar--danza-kuduro","g":"Urbano y pop latino","t":"Danza Kuduro","a":"Don Omar","c":"Lucenzo","x":1},{"id":"piso-21--dejala-que-vuelva","g":"Urbano y pop latino","t":"Déjala que vuelva","a":"Piso 21","c":"Manuel Turizo"},{"id":"piso-21--te-vi","g":"Urbano y pop latino","t":"Te vi","a":"Piso 21"},{"id":"sebastian-yatra--tacones-rojos","g":"Urbano y pop latino","t":"Tacones rojos","a":"Sebastián Yatra"},{"id":"sebastian-yatra--traicionera","g":"Urbano y pop latino","t":"Traicionera","a":"Sebastián Yatra"},{"id":"aitana--superestrella","g":"Urbano y pop latino","t":"Superestrella","a":"Aitana"},{"id":"aventura--ella-y-yo","g":"Urbano y pop latino","t":"Ella y yo","a":"Aventura","c":"Don Omar"},{"id":"shakira--bzrp-music-sessions-vol-53","g":"Urbano y pop latino","t":"Bzrp Music Sessions, Vol. 53","a":"Shakira","c":"Bizarrap","x":1},{"id":"shakira--monotonia","g":"Urbano y pop latino","t":"Monotonía","a":"Shakira","x":1},{"id":"shakira--dia-de-enero","g":"Urbano y pop latino","t":"Día de enero","a":"Shakira","x":1},{"id":"shakira--acrostico","g":"Urbano y pop latino","t":"Acróstico","a":"Shakira","x":1},{"id":"shakira--te-felicito","g":"Urbano y pop latino","t":"Te felicito","a":"Shakira","x":1},{"id":"marc-anthony--vivir-mi-vida","g":"Salsa, tropical y bachata","t":"Vivir mi vida","a":"Marc Anthony"},{"id":"marc-anthony--valio-la-pena","g":"Salsa, tropical y bachata","t":"Valió la pena","a":"Marc Anthony"},{"id":"marc-anthony--y-hubo-alguien","g":"Salsa, tropical y bachata","t":"Y hubo alguien","a":"Marc Anthony"},{"id":"luis-enrique--yo-no-se-manana-version-salsa","g":"Salsa, tropical y bachata","t":"Yo no sé mañana (versión salsa)","a":"Luis Enrique"},{"id":"celia-cruz--la-vida-es-un-carnaval","g":"Salsa, tropical y bachata","t":"La vida es un carnaval","a":"Celia Cruz"},{"id":"celia-cruz--quimbara","g":"Salsa, tropical y bachata","t":"Quimbara","a":"Celia Cruz"},{"id":"ruben-blades--pedro-navaja","g":"Salsa, tropical y bachata","t":"Pedro Navaja","a":"Rubén Blades"},{"id":"hector-lavoe--el-cantante","g":"Salsa, tropical y bachata","t":"El cantante","a":"Héctor Lavoe"},{"id":"hector-lavoe--periodico-de-ayer","g":"Salsa, tropical y bachata","t":"Periódico de ayer","a":"Héctor Lavoe"},{"id":"juan-luis-guerra--la-bilirrubina","g":"Salsa, tropical y bachata","t":"La bilirrubina","a":"Juan Luis Guerra"},{"id":"juan-luis-guerra--burbujas-de-amor","g":"Salsa, tropical y bachata","t":"Burbujas de amor","a":"Juan Luis Guerra"},{"id":"carlos-vives--la-gota-fria","g":"Salsa, tropical y bachata","t":"La gota fría","a":"Carlos Vives"},{"id":"carlos-vives--fruta-fresca","g":"Salsa, tropical y bachata","t":"Fruta fresca","a":"Carlos Vives"},{"id":"carlos-vives--la-bicicleta","g":"Salsa, tropical y bachata","t":"La bicicleta","a":"Carlos Vives","c":"Shakira"},{"id":"carlos-vives--robarte-un-beso","g":"Salsa, tropical y bachata","t":"Robarte un beso","a":"Carlos Vives","c":"Sebastián Yatra"},{"id":"joe-arroyo--la-rebelion","g":"Salsa, tropical y bachata","t":"La rebelión","a":"Joe Arroyo"},{"id":"la-sonora-santanera--la-boa","g":"Salsa, tropical y bachata","t":"La boa","a":"La Sonora Santanera"},{"id":"romeo-santos--propuesta-indecente","g":"Salsa, tropical y bachata","t":"Propuesta indecente","a":"Romeo Santos"},{"id":"romeo-santos--imitadora","g":"Salsa, tropical y bachata","t":"Imitadora","a":"Romeo Santos"},{"id":"prince-royce--el-clavo","g":"Salsa, tropical y bachata","t":"El clavo","a":"Prince Royce"},{"id":"prince-royce--deja-vu","g":"Salsa, tropical y bachata","t":"Deja vu","a":"Prince Royce","c":"Shakira"},{"id":"gente-de-zona--la-gozadera","g":"Salsa, tropical y bachata","t":"La gozadera","a":"Gente de Zona"},{"id":"aventura--volvi","g":"Salsa, tropical y bachata","t":"Volví","a":"Aventura","c":"Bad Bunny"},{"id":"queen--bohemian-rhapsody","g":"Inglés","t":"Bohemian Rhapsody","a":"Queen"},{"id":"queen--don-t-stop-me-now","g":"Inglés","t":"Don't Stop Me Now","a":"Queen"},{"id":"queen--another-one-bites-the-dust","g":"Inglés","t":"Another One Bites the Dust","a":"Queen"},{"id":"abba--dancing-queen","g":"Inglés","t":"Dancing Queen","a":"ABBA"},{"id":"neil-diamond--sweet-caroline","g":"Inglés","t":"Sweet Caroline","a":"Neil Diamond"},{"id":"journey--don-t-stop-believin","g":"Inglés","t":"Don't Stop Believin'","a":"Journey"},{"id":"bon-jovi--livin-on-a-prayer","g":"Inglés","t":"Livin' on a Prayer","a":"Bon Jovi"},{"id":"gloria-gaynor--i-will-survive","g":"Inglés","t":"I Will Survive","a":"Gloria Gaynor"},{"id":"michael-jackson--billie-jean","g":"Inglés","t":"Billie Jean","a":"Michael Jackson"},{"id":"michael-jackson--beat-it","g":"Inglés","t":"Beat It","a":"Michael Jackson"},{"id":"a-ha--take-on-me","g":"Inglés","t":"Take On Me","a":"a-ha"},{"id":"guns-n-roses--sweet-child-o-mine","g":"Inglés","t":"Sweet Child o' Mine","a":"Guns N' Roses"},{"id":"the-police--every-breath-you-take","g":"Inglés","t":"Every Breath You Take","a":"The Police"},{"id":"bonnie-tyler--total-eclipse-of-the-heart","g":"Inglés","t":"Total Eclipse of the Heart","a":"Bonnie Tyler"},{"id":"whitney-houston--i-wanna-dance-with-somebody","g":"Inglés","t":"I Wanna Dance with Somebody","a":"Whitney Houston"},{"id":"oasis--wonderwall","g":"Inglés","t":"Wonderwall","a":"Oasis"},{"id":"the-killers--mr-brightside","g":"Inglés","t":"Mr. Brightside","a":"The Killers"},{"id":"radiohead--creep","g":"Inglés","t":"Creep","a":"Radiohead"},{"id":"backstreet-boys--i-want-it-that-way","g":"Inglés","t":"I Want It That Way","a":"Backstreet Boys"},{"id":"britney-spears--baby-one-more-time","g":"Inglés","t":"...Baby One More Time","a":"Britney Spears"},{"id":"ricky-martin--livin-la-vida-loca","g":"Inglés","t":"Livin' la Vida Loca","a":"Ricky Martin"},{"id":"natalie-imbruglia--torn","g":"Inglés","t":"Torn","a":"Natalie Imbruglia"},{"id":"the-cranberries--zombie","g":"Inglés","t":"Zombie","a":"The Cranberries"},{"id":"nirvana--smells-like-teen-spirit","g":"Inglés","t":"Smells Like Teen Spirit","a":"Nirvana"},{"id":"outkast--hey-ya","g":"Inglés","t":"Hey Ya!","a":"OutKast"},{"id":"beyonce--crazy-in-love","g":"Inglés","t":"Crazy in Love","a":"Beyoncé","c":"Jay-Z"},{"id":"avril-lavigne--complicated","g":"Inglés","t":"Complicated","a":"Avril Lavigne"},{"id":"linkin-park--in-the-end","g":"Inglés","t":"In the End","a":"Linkin Park"},{"id":"green-day--boulevard-of-broken-dreams","g":"Inglés","t":"Boulevard of Broken Dreams","a":"Green Day"},{"id":"celine-dion--my-heart-will-go-on","g":"Inglés","t":"My Heart Will Go On","a":"Celine Dion"},{"id":"coldplay--yellow","g":"Inglés","t":"Yellow","a":"Coldplay"},{"id":"coldplay--the-scientist","g":"Inglés","t":"The Scientist","a":"Coldplay"},{"id":"coldplay--viva-la-vida","g":"Inglés","t":"Viva la Vida","a":"Coldplay"},{"id":"shakira--hips-don-t-lie","g":"Inglés","t":"Hips Don't Lie","a":"Shakira","c":"Wyclef Jean"},{"id":"foster-the-people--pumped-up-kicks","g":"Inglés","t":"Pumped Up Kicks","a":"Foster the People"},{"id":"miley-cyrus--flowers","g":"Inglés","t":"Flowers","a":"Miley Cyrus"},{"id":"justin-bieber--baby","g":"Inglés","t":"Baby","a":"Justin Bieber","c":"Ludacris"},{"id":"taylor-swift--shake-it-off","g":"Inglés","t":"Shake It Off","a":"Taylor Swift"},{"id":"taylor-swift--anti-hero","g":"Inglés","t":"Anti-Hero","a":"Taylor Swift"},{"id":"taylor-swift--cruel-summer","g":"Inglés","t":"Cruel Summer","a":"Taylor Swift"},{"id":"mark-ronson--uptown-funk","g":"Inglés","t":"Uptown Funk","a":"Mark Ronson","c":"Bruno Mars"},{"id":"lady-gaga--shallow","g":"Inglés","t":"Shallow","a":"Lady Gaga","c":"Bradley Cooper"},{"id":"lady-gaga--die-with-a-smile","g":"Inglés","t":"Die with a Smile","a":"Lady Gaga","c":"Bruno Mars"},{"id":"adele--someone-like-you","g":"Inglés","t":"Someone Like You","a":"Adele"},{"id":"adele--rolling-in-the-deep","g":"Inglés","t":"Rolling in the Deep","a":"Adele"},{"id":"ed-sheeran--shape-of-you","g":"Inglés","t":"Shape of You","a":"Ed Sheeran"},{"id":"ed-sheeran--perfect","g":"Inglés","t":"Perfect","a":"Ed Sheeran"},{"id":"ed-sheeran--thinking-out-loud","g":"Inglés","t":"Thinking Out Loud","a":"Ed Sheeran"},{"id":"dua-lipa--levitating","g":"Inglés","t":"Levitating","a":"Dua Lipa"},{"id":"dua-lipa--don-t-start-now","g":"Inglés","t":"Don't Start Now","a":"Dua Lipa"},{"id":"the-weeknd--blinding-lights","g":"Inglés","t":"Blinding Lights","a":"The Weeknd"},{"id":"harry-styles--as-it-was","g":"Inglés","t":"As It Was","a":"Harry Styles"},{"id":"rose--apt","g":"Inglés","t":"APT.","a":"ROSÉ","c":"Bruno Mars"},{"id":"sabrina-carpenter--espresso","g":"Inglés","t":"Espresso","a":"Sabrina Carpenter"},{"id":"huntr-x--golden","g":"Inglés","t":"Golden","a":"HUNTR/X"},{"id":"tradicional--las-mananitas","g":"Tradicionales y fiestas","t":"Las mañanitas","a":"Tradicional"},{"id":"tradicional--cielito-lindo","g":"Tradicionales y fiestas","t":"Cielito lindo","a":"Tradicional","r":"Revisar derechos"},{"id":"tradicional--cumpleanos-feliz","g":"Tradicionales y fiestas","t":"Cumpleaños feliz","a":"Tradicional"},{"id":"tradicional--de-colores","g":"Tradicionales y fiestas","t":"De colores","a":"Tradicional"},{"id":"tradicional--la-cucaracha","g":"Tradicionales y fiestas","t":"La cucaracha","a":"Tradicional"},{"id":"tradicional--la-bamba","g":"Tradicionales y fiestas","t":"La bamba","a":"Tradicional"},{"id":"tradicional--noche-de-paz","g":"Tradicionales y fiestas","t":"Noche de paz","a":"Tradicional"},{"id":"tradicional--campana-sobre-campana","g":"Tradicionales y fiestas","t":"Campana sobre campana","a":"Tradicional"},{"id":"tradicional--los-peces-en-el-rio","g":"Tradicionales y fiestas","t":"Los peces en el río","a":"Tradicional"},{"id":"tradicional--jingle-bells","g":"Tradicionales y fiestas","t":"Jingle Bells","a":"Tradicional"},{"id":"jose-feliciano--feliz-navidad","g":"Tradicionales y fiestas","t":"Feliz Navidad","a":"José Feliciano","r":"Revisar derechos"},{"id":"hugo-blanco--mi-burrito-sabanero","g":"Tradicionales y fiestas","t":"Mi burrito sabanero","a":"Hugo Blanco","r":"Revisar derechos"},{"id":"mariah-carey--all-i-want-for-christmas-is-you","g":"Tradicionales y fiestas","t":"All I Want for Christmas Is You","a":"Mariah Carey","r":"Revisar derechos"},{"id":"wham--last-christmas","g":"Tradicionales y fiestas","t":"Last Christmas","a":"Wham!","r":"Revisar derechos"},{"id":"luis-miguel--santa-claus-llego-a-la-ciudad","g":"Tradicionales y fiestas","t":"Santa Claus llegó a la ciudad","a":"Luis Miguel","r":"Revisar derechos"}]}
+{
+ "version": 1,
+ "generos": [
+  "Banda",
+  "Norteño y regional",
+  "Grupero",
+  "Ranchera y mariachi",
+  "Corridos tumbados y regional actual",
+  "Cumbia",
+  "Baladas románticas",
+  "Pop en español",
+  "Rock en español y ska",
+  "Urbano y pop latino",
+  "Salsa, tropical y bachata",
+  "Inglés",
+  "Tradicionales y fiestas"
+ ],
+ "canciones": [
+  {
+   "id": "banda-ms-de-sergio-lizarraga--el-color-de-tus-ojos",
+   "g": "Banda",
+   "t": "El color de tus ojos",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--ojos-cerrados",
+   "g": "Banda",
+   "t": "Ojos cerrados",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--me-vas-a-extranar",
+   "g": "Banda",
+   "t": "Me vas a extrañar",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--a-lo-mejor",
+   "g": "Banda",
+   "t": "A lo mejor",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--la-casita",
+   "g": "Banda",
+   "t": "La casita",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--tu-postura",
+   "g": "Banda",
+   "t": "Tu postura",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--tengo-que-colgar",
+   "g": "Banda",
+   "t": "Tengo que colgar",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--hablame-de-ti",
+   "g": "Banda",
+   "t": "Háblame de ti",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--mi-razon-de-ser",
+   "g": "Banda",
+   "t": "Mi razón de ser",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--solo-con-verte",
+   "g": "Banda",
+   "t": "Sólo con verte",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--no-me-pidas-perdon",
+   "g": "Banda",
+   "t": "No me pidas perdón",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--mi-mayor-anhelo",
+   "g": "Banda",
+   "t": "Mi mayor anhelo",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--el-final-de-nuestra-historia",
+   "g": "Banda",
+   "t": "El final de nuestra historia",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--mi-segunda-vida",
+   "g": "Banda",
+   "t": "Mi segunda vida",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--ya-es-muy-tarde",
+   "g": "Banda",
+   "t": "Ya es muy tarde",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--ya-te-perdi-la-fe",
+   "g": "Banda",
+   "t": "Ya te perdí la fe",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--aqui-hay-para-llevar",
+   "g": "Banda",
+   "t": "Aquí hay para llevar",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--el-ruido-de-tus-zapatos",
+   "g": "Banda",
+   "t": "El ruido de tus zapatos",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--entre-beso-y-beso",
+   "g": "Banda",
+   "t": "Entre beso y beso",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--te-estare-esperando",
+   "g": "Banda",
+   "t": "Te estaré esperando",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--secretos-de-mi-memoria",
+   "g": "Banda",
+   "t": "Secretos de mi memoria",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--calidad-y-cantidad",
+   "g": "Banda",
+   "t": "Calidad y cantidad",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--me-va-a-pesar",
+   "g": "Banda",
+   "t": "Me va a pesar",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limo--llamada-de-mi-ex",
+   "g": "Banda",
+   "t": "Llamada de mi ex",
+   "a": "La Arrolladora Banda El Limón de René Camacho"
+  },
+  {
+   "id": "banda-los-recoditos--me-sobrabas-tu",
+   "g": "Banda",
+   "t": "Me sobrabas tú",
+   "a": "Banda Los Recoditos"
+  },
+  {
+   "id": "banda-los-recoditos--me-esta-gustando",
+   "g": "Banda",
+   "t": "Me está gustando",
+   "a": "Banda Los Recoditos"
+  },
+  {
+   "id": "banda-el-recodo-de-cruz-liza--yo-se-que-te-acordaras",
+   "g": "Banda",
+   "t": "Yo sé que te acordarás",
+   "a": "Banda El Recodo de Cruz Lizárraga"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--despues-de-ti-quien",
+   "g": "Banda",
+   "t": "Después de ti, ¿quién?",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--jgl",
+   "g": "Banda",
+   "t": "JGL",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--en-peligro-de-extincion",
+   "g": "Banda",
+   "t": "En peligro de extinción",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--el-amor-de-mi-vida",
+   "g": "Banda",
+   "t": "El amor de mi vida",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--disfrute-enganarte",
+   "g": "Banda",
+   "t": "Disfruté engañarte",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "la-adictiva-banda-san-jose-d--te-diran",
+   "g": "Banda",
+   "t": "Te dirán",
+   "a": "La Adictiva Banda San José de Mesillas"
+  },
+  {
+   "id": "valentin-elizalde--vete-ya",
+   "g": "Banda",
+   "t": "Vete ya",
+   "a": "Valentín Elizalde"
+  },
+  {
+   "id": "valentin-elizalde--volvere-a-amar",
+   "g": "Banda",
+   "t": "Volveré a amar",
+   "a": "Valentín Elizalde"
+  },
+  {
+   "id": "jenni-rivera--ya-lo-se",
+   "g": "Banda",
+   "t": "Ya lo sé",
+   "a": "Jenni Rivera"
+  },
+  {
+   "id": "jenni-rivera--inolvidable",
+   "g": "Banda",
+   "t": "Inolvidable",
+   "a": "Jenni Rivera"
+  },
+  {
+   "id": "jenni-rivera--la-gran-senora",
+   "g": "Banda",
+   "t": "La gran señora",
+   "a": "Jenni Rivera"
+  },
+  {
+   "id": "banda-machos--al-gato-y-al-raton",
+   "g": "Banda",
+   "t": "Al gato y al ratón",
+   "a": "Banda Machos"
+  },
+  {
+   "id": "banda-maguey--tu-eterno-enamorado",
+   "g": "Banda",
+   "t": "Tu eterno enamorado",
+   "a": "Banda Maguey"
+  },
+  {
+   "id": "banda-clave-nueva--cual-adios",
+   "g": "Banda",
+   "t": "Cuál adiós",
+   "a": "Banda Clave Nueva"
+  },
+  {
+   "id": "banda-tierra-sagrada--la-buena-y-la-mala",
+   "g": "Banda",
+   "t": "La buena y la mala",
+   "a": "Banda Tierra Sagrada"
+  },
+  {
+   "id": "los-del-limit--amor-fugaz",
+   "g": "Banda",
+   "t": "Amor fugaz",
+   "a": "Los Del Limit"
+  },
+  {
+   "id": "mi-banda-el-mexicano--ramito-de-violetas",
+   "g": "Banda",
+   "t": "Ramito de violetas",
+   "a": "Mi Banda El Mexicano"
+  },
+  {
+   "id": "chuy-lizarraga-y-su-banda-ti--partido-en-dos",
+   "g": "Banda",
+   "t": "Partido en dos",
+   "a": "Chuy Lizárraga y su Banda Tierra Sinaloense"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---regalo-de-dios",
+   "g": "Banda",
+   "t": "Regalo de Dios",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---lo-tienes-todo",
+   "g": "Banda",
+   "t": "Lo tienes todo",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---pongamonos-de-acuerdo",
+   "g": "Banda",
+   "t": "Pongámonos de acuerdo",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---que-te-vaya-bien",
+   "g": "Banda",
+   "t": "Que te vaya bien",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---ojos-verdes",
+   "g": "Banda",
+   "t": "Ojos verdes",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---rey-sin-reina",
+   "g": "Banda",
+   "t": "Rey sin reina",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---te-hubieras-ido-antes",
+   "g": "Banda",
+   "t": "Te hubieras ido antes",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---cero-empatia",
+   "g": "Banda",
+   "t": "Cero empatía",
+   "a": "Julión Álvarez y su Norteño Banda",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---casi-completa",
+   "g": "Banda",
+   "t": "Casi completa",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---terrenal",
+   "g": "Banda",
+   "t": "Terrenal",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---afuera-esta-lloviendo",
+   "g": "Banda",
+   "t": "Afuera está lloviendo",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---dime",
+   "g": "Banda",
+   "t": "Dime",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---y-asi-fue",
+   "g": "Banda",
+   "t": "Y así fue",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---la-maria",
+   "g": "Banda",
+   "t": "La María",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno---vibra-perfecta",
+   "g": "Banda",
+   "t": "Vibra perfecta",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "intocable--y-todo-para-que",
+   "g": "Norteño y regional",
+   "t": "Y todo para qué",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--fuerte-no-soy",
+   "g": "Norteño y regional",
+   "t": "Fuerte no soy",
+   "a": "Intocable",
+   "c": "Pepe Aguilar"
+  },
+  {
+   "id": "intocable--eres-mi-droga",
+   "g": "Norteño y regional",
+   "t": "Eres mi droga",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--suena",
+   "g": "Norteño y regional",
+   "t": "Sueña",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--ensename-a-olvidarte",
+   "g": "Norteño y regional",
+   "t": "Enséñame a olvidarte",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--alguien-te-va-a-hacer-llorar",
+   "g": "Norteño y regional",
+   "t": "Alguien te va a hacer llorar",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--aire",
+   "g": "Norteño y regional",
+   "t": "Aire",
+   "a": "Intocable"
+  },
+  {
+   "id": "intocable--te-amo-para-siempre",
+   "g": "Norteño y regional",
+   "t": "Te amo (para siempre)",
+   "a": "Intocable"
+  },
+  {
+   "id": "los-tigres-del-norte--la-puerta-negra",
+   "g": "Norteño y regional",
+   "t": "La puerta negra",
+   "a": "Los Tigres del Norte"
+  },
+  {
+   "id": "los-tigres-del-norte--golpes-en-el-corazon",
+   "g": "Norteño y regional",
+   "t": "Golpes en el corazón",
+   "a": "Los Tigres del Norte"
+  },
+  {
+   "id": "los-tigres-del-norte--ni-parientes-somos",
+   "g": "Norteño y regional",
+   "t": "Ni parientes somos",
+   "a": "Los Tigres del Norte"
+  },
+  {
+   "id": "los-tigres-del-norte--la-mesa-del-rincon",
+   "g": "Norteño y regional",
+   "t": "La mesa del rincón",
+   "a": "Los Tigres del Norte"
+  },
+  {
+   "id": "ramon-ayala-y-sus-bravos-del--tragos-amargos",
+   "g": "Norteño y regional",
+   "t": "Tragos amargos",
+   "a": "Ramón Ayala y sus Bravos del Norte"
+  },
+  {
+   "id": "los-cadetes-de-linares--dos-coronas-a-mi-madre",
+   "g": "Norteño y regional",
+   "t": "Dos coronas a mi madre",
+   "a": "Los Cadetes de Linares"
+  },
+  {
+   "id": "los-cadetes-de-linares--no-hay-novedad",
+   "g": "Norteño y regional",
+   "t": "No hay novedad",
+   "a": "Los Cadetes de Linares"
+  },
+  {
+   "id": "bobby-pulido--desvelado",
+   "g": "Norteño y regional",
+   "t": "Desvelado",
+   "a": "Bobby Pulido"
+  },
+  {
+   "id": "bobby-pulido--se-murio-de-amor",
+   "g": "Norteño y regional",
+   "t": "Se murió de amor",
+   "a": "Bobby Pulido"
+  },
+  {
+   "id": "joan-sebastian--secreto-de-amor",
+   "g": "Norteño y regional",
+   "t": "Secreto de amor",
+   "a": "Joan Sebastian"
+  },
+  {
+   "id": "joan-sebastian--tatuajes",
+   "g": "Norteño y regional",
+   "t": "Tatuajes",
+   "a": "Joan Sebastian"
+  },
+  {
+   "id": "joan-sebastian--veinticinco-rosas",
+   "g": "Norteño y regional",
+   "t": "Veinticinco rosas",
+   "a": "Joan Sebastian"
+  },
+  {
+   "id": "joan-sebastian--rumores",
+   "g": "Norteño y regional",
+   "t": "Rumores",
+   "a": "Joan Sebastian"
+  },
+  {
+   "id": "christian-nodal--no-te-contaron-mal",
+   "g": "Norteño y regional",
+   "t": "No te contaron mal",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--de-los-besos-que-te-di",
+   "g": "Norteño y regional",
+   "t": "De los besos que te di",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--adios-amor",
+   "g": "Norteño y regional",
+   "t": "Adiós amor",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--probablemente",
+   "g": "Norteño y regional",
+   "t": "Probablemente",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--ya-no-somos-ni-seremos",
+   "g": "Norteño y regional",
+   "t": "Ya no somos ni seremos",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--botella-tras-botella",
+   "g": "Norteño y regional",
+   "t": "Botella tras botella",
+   "a": "Christian Nodal",
+   "c": "Gera MX"
+  },
+  {
+   "id": "christian-nodal--dime-como-quieres",
+   "g": "Norteño y regional",
+   "t": "Dime cómo quieres",
+   "a": "Christian Nodal",
+   "c": "Ángela Aguilar"
+  },
+  {
+   "id": "christian-nodal--se-me-olvido",
+   "g": "Norteño y regional",
+   "t": "Se me olvidó",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--aqui-abajo",
+   "g": "Norteño y regional",
+   "t": "Aquí abajo",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--amor-toxico",
+   "g": "Norteño y regional",
+   "t": "Amor tóxico",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--la-sinverguenza",
+   "g": "Norteño y regional",
+   "t": "La sinvergüenza",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--ayayay",
+   "g": "Norteño y regional",
+   "t": "AYAYAY!",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "carin-leon--que-vuelvas",
+   "g": "Norteño y regional",
+   "t": "Que vuelvas",
+   "a": "Carín León",
+   "c": "Grupo Frontera"
+  },
+  {
+   "id": "carin-leon--primera-cita",
+   "g": "Norteño y regional",
+   "t": "Primera cita",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--no-es-por-aca",
+   "g": "Norteño y regional",
+   "t": "No es por acá",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--me-la-avente",
+   "g": "Norteño y regional",
+   "t": "Me la avente",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--ese-vato-no-te-queda",
+   "g": "Norteño y regional",
+   "t": "Ese vato no te queda",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--tu",
+   "g": "Norteño y regional",
+   "t": "Tú",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--el-amor-de-tu-vida",
+   "g": "Norteño y regional",
+   "t": "El amor de tu vida",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--despidase-bien",
+   "g": "Norteño y regional",
+   "t": "Despídase bien",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--ni-me-debes-ni-te-debo",
+   "g": "Norteño y regional",
+   "t": "Ni me debes ni te debo",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--casi-oficial",
+   "g": "Norteño y regional",
+   "t": "Casi oficial",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--dame-un-beso-y-dime-adios-en-vivo",
+   "g": "Norteño y regional",
+   "t": "Dame un beso y dime adiós (en vivo)",
+   "a": "Carín León"
+  },
+  {
+   "id": "carin-leon--ahi-estabas-tu",
+   "g": "Norteño y regional",
+   "t": "Ahí estabas tú",
+   "a": "Carín León"
+  },
+  {
+   "id": "alfredo-olivas--el-precio-de-la-soledad",
+   "g": "Norteño y regional",
+   "t": "El precio de la soledad",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "alfredo-olivas--el-paciente",
+   "g": "Norteño y regional",
+   "t": "El paciente",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "alfredo-olivas--vete",
+   "g": "Norteño y regional",
+   "t": "Vete",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "alfredo-olivas--en-definitiva",
+   "g": "Norteño y regional",
+   "t": "En definitiva",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "alfredo-olivas--yo-todo-lo-doy",
+   "g": "Norteño y regional",
+   "t": "Yo todo lo doy",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "alfredo-olivas--el-vals-del-olvido",
+   "g": "Norteño y regional",
+   "t": "El vals del olvido",
+   "a": "Alfredo Olivas"
+  },
+  {
+   "id": "cardenales-de-nuevo-leon--belleza-de-cantina",
+   "g": "Norteño y regional",
+   "t": "Belleza de cantina",
+   "a": "Cardenales de Nuevo León"
+  },
+  {
+   "id": "cardenales-de-nuevo-leon--que-nadie-sepa",
+   "g": "Norteño y regional",
+   "t": "Que nadie sepa",
+   "a": "Cardenales de Nuevo León",
+   "c": "Los Carnales de Nuevo León"
+  },
+  {
+   "id": "cardenales-de-nuevo-leon--mi-complice",
+   "g": "Norteño y regional",
+   "t": "Mi cómplice",
+   "a": "Cardenales de Nuevo León"
+  },
+  {
+   "id": "duelo--puno-de-diamantes",
+   "g": "Norteño y regional",
+   "t": "Puño de diamantes",
+   "a": "Duelo"
+  },
+  {
+   "id": "duelo--malabares",
+   "g": "Norteño y regional",
+   "t": "Malabares",
+   "a": "Duelo"
+  },
+  {
+   "id": "pesado--a-chillar-a-otra-parte",
+   "g": "Norteño y regional",
+   "t": "A chillar a otra parte",
+   "a": "Pesado"
+  },
+  {
+   "id": "pancho-barraza--mi-enemigo-el-amor",
+   "g": "Norteño y regional",
+   "t": "Mi enemigo el amor",
+   "a": "Pancho Barraza"
+  },
+  {
+   "id": "los-tucanes-de-tijuana--el-amor-sonado",
+   "g": "Norteño y regional",
+   "t": "El amor soñado",
+   "a": "Los Tucanes de Tijuana"
+  },
+  {
+   "id": "los-plebes-del-rancho-de-ari--te-metiste",
+   "g": "Norteño y regional",
+   "t": "Te metiste",
+   "a": "Los Plebes del Rancho de Ariel Camacho"
+  },
+  {
+   "id": "los-plebes-del-rancho-de-ari--haciendo-memoria",
+   "g": "Norteño y regional",
+   "t": "Haciendo memoria",
+   "a": "Los Plebes del Rancho de Ariel Camacho"
+  },
+  {
+   "id": "los-plebes-del-rancho-de-ari--2-veces",
+   "g": "Norteño y regional",
+   "t": "2 veces",
+   "a": "Los Plebes del Rancho de Ariel Camacho"
+  },
+  {
+   "id": "los-plebes-del-rancho-de-ari--no-lo-hice-bien",
+   "g": "Norteño y regional",
+   "t": "No lo hice bien",
+   "a": "Los Plebes del Rancho de Ariel Camacho"
+  },
+  {
+   "id": "calibre-50--si-te-pudiera-mentir",
+   "g": "Norteño y regional",
+   "t": "Si te pudiera mentir",
+   "a": "Calibre 50"
+  },
+  {
+   "id": "calibre-50--a-la-antiguita",
+   "g": "Norteño y regional",
+   "t": "A la antigüita",
+   "a": "Calibre 50"
+  },
+  {
+   "id": "calibre-50--simplemente-gracias",
+   "g": "Norteño y regional",
+   "t": "Simplemente gracias",
+   "a": "Calibre 50"
+  },
+  {
+   "id": "calibre-50--cuidando-el-territorio",
+   "g": "Norteño y regional",
+   "t": "Cuidando el territorio",
+   "a": "Calibre 50"
+  },
+  {
+   "id": "eden-munoz--chale",
+   "g": "Norteño y regional",
+   "t": "Chale",
+   "a": "Eden Muñoz"
+  },
+  {
+   "id": "eden-munoz--como-en-los-viejos-tiempos",
+   "g": "Norteño y regional",
+   "t": "Como en los viejos tiempos",
+   "a": "Eden Muñoz"
+  },
+  {
+   "id": "eden-munoz--abcdario",
+   "g": "Norteño y regional",
+   "t": "Abcdario",
+   "a": "Eden Muñoz"
+  },
+  {
+   "id": "los-bukis--tu-carcel",
+   "g": "Grupero",
+   "t": "Tu cárcel",
+   "a": "Los Bukis"
+  },
+  {
+   "id": "los-bukis--y-ahora-te-vas",
+   "g": "Grupero",
+   "t": "Y ahora te vas",
+   "a": "Los Bukis"
+  },
+  {
+   "id": "los-bukis--me-volvi-a-acordar-de-ti",
+   "g": "Grupero",
+   "t": "Me volví a acordar de ti",
+   "a": "Los Bukis"
+  },
+  {
+   "id": "los-bukis--si-me-recuerdas",
+   "g": "Grupero",
+   "t": "Si me recuerdas",
+   "a": "Los Bukis"
+  },
+  {
+   "id": "los-bukis--te-voy-a-amar",
+   "g": "Grupero",
+   "t": "Te voy a amar",
+   "a": "Los Bukis"
+  },
+  {
+   "id": "los-temerarios--te-hice-mal",
+   "g": "Grupero",
+   "t": "Te hice mal",
+   "a": "Los Temerarios"
+  },
+  {
+   "id": "los-temerarios--una-lagrima-no-basta",
+   "g": "Grupero",
+   "t": "Una lágrima no basta",
+   "a": "Los Temerarios"
+  },
+  {
+   "id": "los-temerarios--por-que-sera",
+   "g": "Grupero",
+   "t": "Por qué será",
+   "a": "Los Temerarios"
+  },
+  {
+   "id": "los-temerarios--ven-porque-te-necesito",
+   "g": "Grupero",
+   "t": "Ven porque te necesito",
+   "a": "Los Temerarios"
+  },
+  {
+   "id": "los-temerarios--ahora-pienso-mas-en-ti",
+   "g": "Grupero",
+   "t": "Ahora pienso más en ti",
+   "a": "Los Temerarios"
+  },
+  {
+   "id": "bronco--que-no-quede-huella",
+   "g": "Grupero",
+   "t": "Que no quede huella",
+   "a": "Bronco"
+  },
+  {
+   "id": "bronco--sergio-el-bailador",
+   "g": "Grupero",
+   "t": "Sergio el bailador",
+   "a": "Bronco"
+  },
+  {
+   "id": "bronco--adios-adios-amor",
+   "g": "Grupero",
+   "t": "Adiós, adiós amor",
+   "a": "Bronco"
+  },
+  {
+   "id": "bronco--que-mi-nombre-te-queme-los-labios",
+   "g": "Grupero",
+   "t": "Que mi nombre te queme los labios",
+   "a": "Bronco"
+  },
+  {
+   "id": "bronco--piedra-y-diamante",
+   "g": "Grupero",
+   "t": "Piedra y diamante",
+   "a": "Bronco"
+  },
+  {
+   "id": "bronco--yo-vivo-mi-vida",
+   "g": "Grupero",
+   "t": "Yo vivo mi vida",
+   "a": "Bronco"
+  },
+  {
+   "id": "grupo-firme--el-beneficio-de-la-duda",
+   "g": "Grupero",
+   "t": "El beneficio de la duda",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--el-toxico",
+   "g": "Grupero",
+   "t": "El tóxico",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--calidad",
+   "g": "Grupero",
+   "t": "Calidad",
+   "a": "Grupo Firme",
+   "c": "Luis Mexia"
+  },
+  {
+   "id": "grupo-firme--ya-superame-en-vivo",
+   "g": "Grupero",
+   "t": "Ya supérame (en vivo)",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--se-fue-la-pantera-en-vivo",
+   "g": "Grupero",
+   "t": "Se fue la pantera (en vivo)",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--el-guero",
+   "g": "Grupero",
+   "t": "El güero",
+   "a": "Grupo Firme",
+   "c": "Marca MP"
+  },
+  {
+   "id": "grupo-firme--cada-vez-te-extrano-mas",
+   "g": "Grupero",
+   "t": "Cada vez te extraño más",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--que-onda-perdida",
+   "g": "Grupero",
+   "t": "Qué onda perdida",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--el-roto-en-vivo",
+   "g": "Grupero",
+   "t": "El roto (en vivo)",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--gracias-en-vivo",
+   "g": "Grupero",
+   "t": "Gracias (en vivo)",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--matcha-latte",
+   "g": "Grupero",
+   "t": "Matcha latte",
+   "a": "Grupo Firme"
+  },
+  {
+   "id": "grupo-firme--amor-de-antes",
+   "g": "Grupero",
+   "t": "Amor de antes",
+   "a": "Grupo Firme",
+   "c": "Herencia de Grandes"
+  },
+  {
+   "id": "grupo-frontera--el-amor-de-su-vida",
+   "g": "Grupero",
+   "t": "El amor de su vida",
+   "a": "Grupo Frontera",
+   "c": "Grupo Firme"
+  },
+  {
+   "id": "grupo-frontera--no-se-va",
+   "g": "Grupero",
+   "t": "No se va",
+   "a": "Grupo Frontera"
+  },
+  {
+   "id": "grupo-frontera--un-x100to",
+   "g": "Grupero",
+   "t": "Un x100to",
+   "a": "Grupo Frontera",
+   "c": "Bad Bunny"
+  },
+  {
+   "id": "grupo-frontera--hecha-pa-mi",
+   "g": "Grupero",
+   "t": "Hecha pa' mí",
+   "a": "Grupo Frontera"
+  },
+  {
+   "id": "grupo-frontera--de-lunes-a-lunes",
+   "g": "Grupero",
+   "t": "De lunes a lunes",
+   "a": "Grupo Frontera"
+  },
+  {
+   "id": "grupo-frontera--en-altavoz",
+   "g": "Grupero",
+   "t": "En altavoz",
+   "a": "Grupo Frontera"
+  },
+  {
+   "id": "grupo-frontera--le-va-a-doler",
+   "g": "Grupero",
+   "t": "Le va a doler",
+   "a": "Grupo Frontera"
+  },
+  {
+   "id": "grupo-marca-registrada--el-rescate",
+   "g": "Grupero",
+   "t": "El rescate",
+   "a": "Grupo Marca Registrada"
+  },
+  {
+   "id": "grupo-marca-registrada--si-fuera-facil",
+   "g": "Grupero",
+   "t": "Si fuera fácil",
+   "a": "Grupo Marca Registrada"
+  },
+  {
+   "id": "grupo-marca-registrada--el-doctor",
+   "g": "Grupero",
+   "t": "El doctor",
+   "a": "Grupo Marca Registrada"
+  },
+  {
+   "id": "grupo-marca-registrada--solo-me-dejaste",
+   "g": "Grupero",
+   "t": "Solo me dejaste",
+   "a": "Grupo Marca Registrada"
+  },
+  {
+   "id": "herencia-de-grandes--ya-borracho",
+   "g": "Grupero",
+   "t": "Ya borracho",
+   "a": "Herencia de Grandes"
+  },
+  {
+   "id": "herencia-de-grandes--ya-fue",
+   "g": "Grupero",
+   "t": "Ya fue",
+   "a": "Herencia de Grandes"
+  },
+  {
+   "id": "herencia-de-grandes--como-duele-el-amor",
+   "g": "Grupero",
+   "t": "Cómo duele el amor",
+   "a": "Herencia de Grandes"
+  },
+  {
+   "id": "alta-consigna--culpable-tu",
+   "g": "Grupero",
+   "t": "Culpable tú",
+   "a": "Alta Consigna"
+  },
+  {
+   "id": "alta-consigna--te-deseo-lo-mejor",
+   "g": "Grupero",
+   "t": "Te deseo lo mejor",
+   "a": "Alta Consigna"
+  },
+  {
+   "id": "edicion-especial--si-es-posible",
+   "g": "Grupero",
+   "t": "Si es posible",
+   "a": "Edición Especial"
+  },
+  {
+   "id": "edicion-especial--dejenme-hacer-dinero",
+   "g": "Grupero",
+   "t": "Déjenme hacer dinero",
+   "a": "Edición Especial"
+  },
+  {
+   "id": "lenin-ramirez--todo-lo-fue",
+   "g": "Grupero",
+   "t": "Todo lo fue",
+   "a": "Lenin Ramírez"
+  },
+  {
+   "id": "lenin-ramirez--polvo-rosita",
+   "g": "Grupero",
+   "t": "Polvo rosita",
+   "a": "Lenin Ramírez"
+  },
+  {
+   "id": "lenin-ramirez--yo-ya-no-vuelvo-contigo-en-vivo",
+   "g": "Grupero",
+   "t": "Yo ya no vuelvo contigo (en vivo)",
+   "a": "Lenin Ramírez"
+  },
+  {
+   "id": "los-dos-de-tamaulipas--ayudame",
+   "g": "Grupero",
+   "t": "Ayúdame",
+   "a": "Los Dos de Tamaulipas"
+  },
+  {
+   "id": "los-dos-de-tamaulipas--gastando-verdes",
+   "g": "Grupero",
+   "t": "Gastando verdes",
+   "a": "Los Dos de Tamaulipas"
+  },
+  {
+   "id": "k-paz-de-la-sierra--mi-credo",
+   "g": "Grupero",
+   "t": "Mi credo",
+   "a": "K-Paz de la Sierra"
+  },
+  {
+   "id": "grupo-montez-de-durango--lagrimas-de-cristal",
+   "g": "Grupero",
+   "t": "Lágrimas de cristal",
+   "a": "Grupo Montéz de Durango"
+  },
+  {
+   "id": "ana-barbara--bandido",
+   "g": "Grupero",
+   "t": "Bandido",
+   "a": "Ana Bárbara"
+  },
+  {
+   "id": "conjunto-primavera--actos-de-un-tonto",
+   "g": "Grupero",
+   "t": "Actos de un tonto",
+   "a": "Conjunto Primavera"
+  },
+  {
+   "id": "alejandro-fernandez--me-dedique-a-perderte",
+   "g": "Ranchera y mariachi",
+   "t": "Me dediqué a perderte",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--caballero",
+   "g": "Ranchera y mariachi",
+   "t": "Caballero",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--se-que-te-duele",
+   "g": "Ranchera y mariachi",
+   "t": "Sé que te duele",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--te-olvide",
+   "g": "Ranchera y mariachi",
+   "t": "Te olvidé",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--quiero-que-vuelvas",
+   "g": "Ranchera y mariachi",
+   "t": "Quiero que vuelvas",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--contigo-siempre",
+   "g": "Ranchera y mariachi",
+   "t": "Contigo siempre",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--duele",
+   "g": "Ranchera y mariachi",
+   "t": "Duele",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--matalas",
+   "g": "Ranchera y mariachi",
+   "t": "Mátalas",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--como-quien-pierde-una-estrella",
+   "g": "Ranchera y mariachi",
+   "t": "Como quien pierde una estrella",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "alejandro-fernandez--tantita-pena",
+   "g": "Ranchera y mariachi",
+   "t": "Tantita pena",
+   "a": "Alejandro Fernández",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "alejandro-fernandez--si-tu-supieras",
+   "g": "Ranchera y mariachi",
+   "t": "Si tú supieras",
+   "a": "Alejandro Fernández",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "vicente-fernandez--volver-volver",
+   "g": "Ranchera y mariachi",
+   "t": "Volver, volver",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--mujeres-divinas",
+   "g": "Ranchera y mariachi",
+   "t": "Mujeres divinas",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--estos-celos",
+   "g": "Ranchera y mariachi",
+   "t": "Estos celos",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--por-tu-maldito-amor",
+   "g": "Ranchera y mariachi",
+   "t": "Por tu maldito amor",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--tu-camino-y-el-mio",
+   "g": "Ranchera y mariachi",
+   "t": "Tu camino y el mío",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--un-millon-de-primaveras",
+   "g": "Ranchera y mariachi",
+   "t": "Un millón de primaveras",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--el-rey",
+   "g": "Ranchera y mariachi",
+   "t": "El rey",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--hermoso-carino",
+   "g": "Ranchera y mariachi",
+   "t": "Hermoso cariño",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--aca-entre-nos",
+   "g": "Ranchera y mariachi",
+   "t": "Acá entre nos",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--de-que-manera-te-olvido",
+   "g": "Ranchera y mariachi",
+   "t": "De qué manera te olvido",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--lastima-que-seas-ajena",
+   "g": "Ranchera y mariachi",
+   "t": "Lástima que seas ajena",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--aunque-me-duela-el-alma",
+   "g": "Ranchera y mariachi",
+   "t": "Aunque me duela el alma",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "vicente-fernandez--el-hijo-del-pueblo",
+   "g": "Ranchera y mariachi",
+   "t": "El hijo del pueblo",
+   "a": "Vicente Fernández"
+  },
+  {
+   "id": "jose-alfredo-jimenez--camino-de-guanajuato",
+   "g": "Ranchera y mariachi",
+   "t": "Camino de Guanajuato",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--la-media-vuelta",
+   "g": "Ranchera y mariachi",
+   "t": "La media vuelta",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--si-nos-dejan",
+   "g": "Ranchera y mariachi",
+   "t": "Si nos dejan",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--ella",
+   "g": "Ranchera y mariachi",
+   "t": "Ella",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--un-mundo-raro",
+   "g": "Ranchera y mariachi",
+   "t": "Un mundo raro",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--cuando-el-destino",
+   "g": "Ranchera y mariachi",
+   "t": "Cuando el destino",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--fallaste-corazon",
+   "g": "Ranchera y mariachi",
+   "t": "Fallaste corazón",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "jose-alfredo-jimenez--el-jinete",
+   "g": "Ranchera y mariachi",
+   "t": "El jinete",
+   "a": "José Alfredo Jiménez"
+  },
+  {
+   "id": "juan-gabriel--hasta-que-te-conoci",
+   "g": "Ranchera y mariachi",
+   "t": "Hasta que te conocí",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--se-me-olvido-otra-vez",
+   "g": "Ranchera y mariachi",
+   "t": "Se me olvidó otra vez",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--por-que-me-haces-llorar",
+   "g": "Ranchera y mariachi",
+   "t": "¿Por qué me haces llorar?",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--amor-eterno",
+   "g": "Ranchera y mariachi",
+   "t": "Amor eterno",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--abrazame-muy-fuerte",
+   "g": "Ranchera y mariachi",
+   "t": "Abrázame muy fuerte",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--querida",
+   "g": "Ranchera y mariachi",
+   "t": "Querida",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--no-tengo-dinero",
+   "g": "Ranchera y mariachi",
+   "t": "No tengo dinero",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--te-lo-pido-por-favor",
+   "g": "Ranchera y mariachi",
+   "t": "Te lo pido por favor",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--asi-fue",
+   "g": "Ranchera y mariachi",
+   "t": "Así fue",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--yo-no-naci-para-amar",
+   "g": "Ranchera y mariachi",
+   "t": "Yo no nací para amar",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--debo-hacerlo",
+   "g": "Ranchera y mariachi",
+   "t": "Debo hacerlo",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "juan-gabriel--el-noa-noa",
+   "g": "Ranchera y mariachi",
+   "t": "El Noa Noa",
+   "a": "Juan Gabriel"
+  },
+  {
+   "id": "pedro-infante--amorcito-corazon",
+   "g": "Ranchera y mariachi",
+   "t": "Amorcito corazón",
+   "a": "Pedro Infante"
+  },
+  {
+   "id": "pedro-infante--cien-anos",
+   "g": "Ranchera y mariachi",
+   "t": "Cien años",
+   "a": "Pedro Infante"
+  },
+  {
+   "id": "jorge-negrete--mexico-lindo-y-querido",
+   "g": "Ranchera y mariachi",
+   "t": "México lindo y querido",
+   "a": "Jorge Negrete"
+  },
+  {
+   "id": "jorge-negrete--ay-jalisco-no-te-rajes",
+   "g": "Ranchera y mariachi",
+   "t": "Ay Jalisco, no te rajes",
+   "a": "Jorge Negrete"
+  },
+  {
+   "id": "javier-solis--payaso",
+   "g": "Ranchera y mariachi",
+   "t": "Payaso",
+   "a": "Javier Solís"
+  },
+  {
+   "id": "javier-solis--sombras",
+   "g": "Ranchera y mariachi",
+   "t": "Sombras",
+   "a": "Javier Solís"
+  },
+  {
+   "id": "chavela-vargas--paloma-negra",
+   "g": "Ranchera y mariachi",
+   "t": "Paloma negra",
+   "a": "Chavela Vargas"
+  },
+  {
+   "id": "rocio-durcal--la-gata-bajo-la-lluvia",
+   "g": "Ranchera y mariachi",
+   "t": "La gata bajo la lluvia",
+   "a": "Rocío Dúrcal"
+  },
+  {
+   "id": "rocio-durcal--costumbres",
+   "g": "Ranchera y mariachi",
+   "t": "Costumbres",
+   "a": "Rocío Dúrcal"
+  },
+  {
+   "id": "rocio-durcal--fue-un-placer-conocerte",
+   "g": "Ranchera y mariachi",
+   "t": "Fue un placer conocerte",
+   "a": "Rocío Dúrcal"
+  },
+  {
+   "id": "pepe-aguilar--por-mujeres-como-tu",
+   "g": "Ranchera y mariachi",
+   "t": "Por mujeres como tú",
+   "a": "Pepe Aguilar"
+  },
+  {
+   "id": "pepe-aguilar--prometiste-mtv-unplugged",
+   "g": "Ranchera y mariachi",
+   "t": "Prometiste (MTV Unplugged)",
+   "a": "Pepe Aguilar"
+  },
+  {
+   "id": "angela-aguilar--abrazame",
+   "g": "Ranchera y mariachi",
+   "t": "Abrázame",
+   "a": "Ángela Aguilar"
+  },
+  {
+   "id": "luis-miguel--la-bikina",
+   "g": "Ranchera y mariachi",
+   "t": "La bikina",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "lola-beltran--cucurrucucu-paloma",
+   "g": "Ranchera y mariachi",
+   "t": "Cucurrucucú paloma",
+   "a": "Lola Beltrán"
+  },
+  {
+   "id": "antonio-aguilar--un-puno-de-tierra",
+   "g": "Ranchera y mariachi",
+   "t": "Un puño de tierra",
+   "a": "Antonio Aguilar"
+  },
+  {
+   "id": "peso-pluma--ella-baila-sola",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Ella baila sola",
+   "a": "Peso Pluma",
+   "c": "Eslabon Armado",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--el-belicon",
+   "g": "Corridos tumbados y regional actual",
+   "t": "El Belicón",
+   "a": "Peso Pluma",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--la-bebe",
+   "g": "Corridos tumbados y regional actual",
+   "t": "La bebé",
+   "a": "Peso Pluma",
+   "c": "Yng Lvcas",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--por-las-noches",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Por las noches",
+   "a": "Peso Pluma",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--lady-gaga",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Lady Gaga",
+   "a": "Peso Pluma",
+   "c": "Gabito Ballesteros, Junior H",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--prc",
+   "g": "Corridos tumbados y regional actual",
+   "t": "PRC",
+   "a": "Peso Pluma",
+   "c": "Natanael Cano",
+   "x": 1
+  },
+  {
+   "id": "peso-pluma--lagunas",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Lagunas",
+   "a": "Peso Pluma",
+   "c": "Jasiel Nuñez",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--tu-sancho",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Tu sancho",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--marlboro-rojo",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Marlboro Rojo",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--sabor-fresa",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Sabor fresa",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--tqm",
+   "g": "Corridos tumbados y regional actual",
+   "t": "TQM",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--bebe-dame",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Bebé dame",
+   "a": "Fuerza Regida",
+   "c": "Grupo Frontera",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--chavalitas",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Chavalitas",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--coqueta",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Coqueta",
+   "a": "Fuerza Regida",
+   "c": "Grupo Frontera",
+   "x": 1
+  },
+  {
+   "id": "fuerza-regida--por-esos-ojos",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Por esos ojos",
+   "a": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "junior-h--y-lloro",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Y lloro",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "junior-h--el-azul",
+   "g": "Corridos tumbados y regional actual",
+   "t": "El azul",
+   "a": "Junior H",
+   "c": "Peso Pluma",
+   "x": 1
+  },
+  {
+   "id": "junior-h--piensalo",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Piénsalo",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "junior-h--mientras-duermes",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Mientras duermes",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "junior-h--tres-botellas",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Tres botellas",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "junior-h--las-noches",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Las noches",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "junior-h--ella",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Ella",
+   "a": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "natanael-cano--madonna",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Madonna",
+   "a": "Natanael Cano",
+   "c": "Oscar Maydon",
+   "x": 1
+  },
+  {
+   "id": "natanael-cano--amg",
+   "g": "Corridos tumbados y regional actual",
+   "t": "AMG",
+   "a": "Natanael Cano",
+   "c": "Peso Pluma, Gabito Ballesteros",
+   "x": 1
+  },
+  {
+   "id": "natanael-cano--perlas-negras",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Perlas negras",
+   "a": "Natanael Cano",
+   "c": "Gabito Ballesteros",
+   "x": 1
+  },
+  {
+   "id": "natanael-cano--amor-tumbado",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Amor tumbado",
+   "a": "Natanael Cano",
+   "x": 1
+  },
+  {
+   "id": "tito-double-p--dos-dias",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Dos días",
+   "a": "Tito Double P",
+   "c": "Peso Pluma",
+   "x": 1
+  },
+  {
+   "id": "tito-double-p--nadie",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Nadie",
+   "a": "Tito Double P",
+   "x": 1
+  },
+  {
+   "id": "tito-double-p--5-7",
+   "g": "Corridos tumbados y regional actual",
+   "t": "5-7",
+   "a": "Tito Double P",
+   "c": "Junior H",
+   "x": 1
+  },
+  {
+   "id": "tito-double-p--por-sus-besos",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Por sus besos",
+   "a": "Tito Double P",
+   "x": 1
+  },
+  {
+   "id": "tito-double-p--linda",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Linda",
+   "a": "Tito Double P",
+   "c": "Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "neton-vega--morena",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Morena",
+   "a": "Neton Vega",
+   "c": "Peso Pluma",
+   "x": 1
+  },
+  {
+   "id": "neton-vega--loco",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Loco",
+   "a": "Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "neton-vega--todo-a-su-tiempo",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Todo a su tiempo",
+   "a": "Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "neton-vega--chiquita",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Chiquita",
+   "a": "Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "neton-vega--olimpo",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Olimpo",
+   "a": "Neton Vega",
+   "c": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "aleman--te-queria-ver",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Te quería ver",
+   "a": "Alemán",
+   "c": "Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "oscar-maydon--tu-boda",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Tu boda",
+   "a": "Oscar Maydon",
+   "c": "Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "oscar-maydon--fin-de-semana",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Fin de semana",
+   "a": "Oscar Maydon",
+   "x": 1
+  },
+  {
+   "id": "oscar-maydon--los-collares",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Los collares",
+   "a": "Oscar Maydon",
+   "x": 1
+  },
+  {
+   "id": "victor-mendivil--goet",
+   "g": "Corridos tumbados y regional actual",
+   "t": "GOET",
+   "a": "Victor Mendivil",
+   "x": 1
+  },
+  {
+   "id": "victor-mendivil--gane",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Gané",
+   "a": "Victor Mendivil",
+   "c": "Gabito Ballesteros",
+   "x": 1
+  },
+  {
+   "id": "omar-camacho--2-2",
+   "g": "Corridos tumbados y regional actual",
+   "t": "2+2",
+   "a": "Omar Camacho",
+   "c": "Victor Mendivil",
+   "x": 1
+  },
+  {
+   "id": "omar-camacho--la-ciudad-del-sol",
+   "g": "Corridos tumbados y regional actual",
+   "t": "La ciudad del sol",
+   "a": "Omar Camacho",
+   "c": "Oscar Maydon",
+   "x": 1
+  },
+  {
+   "id": "xavi--la-diabla",
+   "g": "Corridos tumbados y regional actual",
+   "t": "La diabla",
+   "a": "Xavi",
+   "x": 1
+  },
+  {
+   "id": "xavi--la-victima",
+   "g": "Corridos tumbados y regional actual",
+   "t": "La víctima",
+   "a": "Xavi",
+   "x": 1
+  },
+  {
+   "id": "eslabon-armado--con-tus-besos",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Con tus besos",
+   "a": "Eslabon Armado",
+   "x": 1
+  },
+  {
+   "id": "luis-r-conriquez--si-no-quieres-no",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Si no quieres no",
+   "a": "Luis R Conriquez",
+   "x": 1
+  },
+  {
+   "id": "luis-r-conriquez--chula-vente",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Chula vente",
+   "a": "Luis R Conriquez",
+   "c": "Fuerza Regida, Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "calle-24--que-onda",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Qué onda",
+   "a": "Calle 24",
+   "c": "Chino Pacas, Fuerza Regida",
+   "x": 1
+  },
+  {
+   "id": "calle-24--suiza",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Suiza",
+   "a": "Calle 24",
+   "x": 1
+  },
+  {
+   "id": "gabito-ballesteros--presidente",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Presidente",
+   "a": "Gabito Ballesteros",
+   "c": "Natanael Cano, Luis R Conriquez, Neton Vega",
+   "x": 1
+  },
+  {
+   "id": "gabito-ballesteros--7-dias",
+   "g": "Corridos tumbados y regional actual",
+   "t": "7 días",
+   "a": "Gabito Ballesteros",
+   "c": "Tito Double P",
+   "x": 1
+  },
+  {
+   "id": "yahritza-y-su-esencia--soy-el-unico",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Soy el único",
+   "a": "Yahritza y Su Esencia",
+   "x": 1
+  },
+  {
+   "id": "yahritza-y-su-esencia--fragil",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Frágil",
+   "a": "Yahritza y Su Esencia",
+   "x": 1
+  },
+  {
+   "id": "los-angeles-azules--nunca-es-suficiente",
+   "g": "Cumbia",
+   "t": "Nunca es suficiente",
+   "a": "Los Ángeles Azules",
+   "c": "Natalia Lafourcade"
+  },
+  {
+   "id": "los-angeles-azules--mis-sentimientos",
+   "g": "Cumbia",
+   "t": "Mis sentimientos",
+   "a": "Los Ángeles Azules",
+   "c": "Ximena Sariñana"
+  },
+  {
+   "id": "los-angeles-azules--el-liston-de-tu-pelo",
+   "g": "Cumbia",
+   "t": "El listón de tu pelo",
+   "a": "Los Ángeles Azules",
+   "c": "Denise Gutiérrez",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--dr-psiquiatra",
+   "g": "Cumbia",
+   "t": "Dr. Psiquiatra",
+   "a": "Los Ángeles Azules",
+   "c": "Gloria Trevi",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--mi-cantar",
+   "g": "Cumbia",
+   "t": "Mi cantar",
+   "a": "Los Ángeles Azules",
+   "c": "Gloria Trevi",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--la-cumbia-del-infinito",
+   "g": "Cumbia",
+   "t": "La cumbia del infinito",
+   "a": "Los Ángeles Azules",
+   "c": "Natalia Lafourcade",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--otra-noche",
+   "g": "Cumbia",
+   "t": "Otra noche",
+   "a": "Los Ángeles Azules",
+   "c": "Nicki Nicole",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--cumbia-del-corazon",
+   "g": "Cumbia",
+   "t": "Cumbia del corazón",
+   "a": "Los Ángeles Azules",
+   "c": "Carlos Vives",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--las-maravillas-de-la-vida",
+   "g": "Cumbia",
+   "t": "Las maravillas de la vida",
+   "a": "Los Ángeles Azules",
+   "c": "Lali Espósito",
+   "r": "Colaboración por confirmar"
+  },
+  {
+   "id": "los-angeles-azules--amor-a-primera-vista",
+   "g": "Cumbia",
+   "t": "Amor a primera vista",
+   "a": "Los Ángeles Azules",
+   "c": "Belinda, Lalo Ebratt, Horacio Palencia"
+  },
+  {
+   "id": "selena--como-la-flor",
+   "g": "Cumbia",
+   "t": "Como la flor",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--bidi-bidi-bom-bom",
+   "g": "Cumbia",
+   "t": "Bidi bidi bom bom",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--amor-prohibido",
+   "g": "Cumbia",
+   "t": "Amor prohibido",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--baila-esta-cumbia",
+   "g": "Cumbia",
+   "t": "Baila esta cumbia",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--no-me-queda-mas",
+   "g": "Cumbia",
+   "t": "No me queda más",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--si-una-vez",
+   "g": "Cumbia",
+   "t": "Si una vez",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--fotos-y-recuerdos",
+   "g": "Cumbia",
+   "t": "Fotos y recuerdos",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--la-carcacha",
+   "g": "Cumbia",
+   "t": "La carcacha",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--tu-solo-tu",
+   "g": "Cumbia",
+   "t": "Tú solo tú",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--techno-cumbia",
+   "g": "Cumbia",
+   "t": "Techno cumbia",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--la-llamada",
+   "g": "Cumbia",
+   "t": "La llamada",
+   "a": "Selena"
+  },
+  {
+   "id": "selena--el-chico-del-apartamento-512",
+   "g": "Cumbia",
+   "t": "El chico del apartamento 512",
+   "a": "Selena"
+  },
+  {
+   "id": "celso-pina--cumbia-sobre-el-rio",
+   "g": "Cumbia",
+   "t": "Cumbia sobre el río",
+   "a": "Celso Piña"
+  },
+  {
+   "id": "celso-pina--barrio-bravo",
+   "g": "Cumbia",
+   "t": "Barrio bravo",
+   "a": "Celso Piña"
+  },
+  {
+   "id": "kumbia-kings--azucar",
+   "g": "Cumbia",
+   "t": "Azúcar",
+   "a": "Kumbia Kings"
+  },
+  {
+   "id": "kumbia-kings--na-na-na-dulce-nina",
+   "g": "Cumbia",
+   "t": "Na na na (Dulce niña)",
+   "a": "Kumbia Kings"
+  },
+  {
+   "id": "kumbia-kings--te-quiero-a-ti",
+   "g": "Cumbia",
+   "t": "Te quiero a ti",
+   "a": "Kumbia Kings"
+  },
+  {
+   "id": "rigo-tovar--mi-matamoros-querido",
+   "g": "Cumbia",
+   "t": "Mi Matamoros querido",
+   "a": "Rigo Tovar"
+  },
+  {
+   "id": "sonora-dinamita--se-me-perdio-la-cadenita",
+   "g": "Cumbia",
+   "t": "Se me perdió la cadenita",
+   "a": "Sonora Dinamita"
+  },
+  {
+   "id": "rodolfo-y-su-tipica-ra7--la-colegiala",
+   "g": "Cumbia",
+   "t": "La colegiala",
+   "a": "Rodolfo y su Típica RA7"
+  },
+  {
+   "id": "mike-laure--yo-me-llamo-cumbia",
+   "g": "Cumbia",
+   "t": "Yo me llamo cumbia",
+   "a": "Mike Laure"
+  },
+  {
+   "id": "grupo-canaveral-de-humberto---tiene-espinas-el-rosal",
+   "g": "Cumbia",
+   "t": "Tiene espinas el rosal",
+   "a": "Grupo Cañaveral de Humberto Pabón"
+  },
+  {
+   "id": "jose-jose--el-triste",
+   "g": "Baladas románticas",
+   "t": "El triste",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--lo-pasado-pasado",
+   "g": "Baladas románticas",
+   "t": "Lo pasado, pasado",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--sere",
+   "g": "Baladas románticas",
+   "t": "Seré",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--vamos-a-darnos-tiempo",
+   "g": "Baladas románticas",
+   "t": "Vamos a darnos tiempo",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--almohada",
+   "g": "Baladas románticas",
+   "t": "Almohada",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--amar-y-querer",
+   "g": "Baladas románticas",
+   "t": "Amar y querer",
+   "a": "José José"
+  },
+  {
+   "id": "jose-jose--gavilan-o-paloma",
+   "g": "Baladas románticas",
+   "t": "Gavilán o paloma",
+   "a": "José José"
+  },
+  {
+   "id": "luis-miguel--ahora-te-puedes-marchar",
+   "g": "Baladas románticas",
+   "t": "Ahora te puedes marchar",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--sabor-a-mi",
+   "g": "Baladas románticas",
+   "t": "Sabor a mí",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--la-incondicional",
+   "g": "Baladas románticas",
+   "t": "La incondicional",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--culpable-o-no",
+   "g": "Baladas románticas",
+   "t": "Culpable o no",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--hasta-que-me-olvides",
+   "g": "Baladas románticas",
+   "t": "Hasta que me olvides",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--cuando-calienta-el-sol",
+   "g": "Baladas románticas",
+   "t": "Cuando calienta el sol",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--tengo-todo-excepto-a-ti",
+   "g": "Baladas románticas",
+   "t": "Tengo todo excepto a ti",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--por-debajo-de-la-mesa",
+   "g": "Baladas románticas",
+   "t": "Por debajo de la mesa",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "luis-miguel--fria-como-el-viento",
+   "g": "Baladas románticas",
+   "t": "Fría como el viento",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "marco-antonio-solis--si-no-te-hubieras-ido",
+   "g": "Baladas románticas",
+   "t": "Si no te hubieras ido",
+   "a": "Marco Antonio Solís"
+  },
+  {
+   "id": "marco-antonio-solis--o-me-voy-o-te-vas",
+   "g": "Baladas románticas",
+   "t": "O me voy o te vas",
+   "a": "Marco Antonio Solís"
+  },
+  {
+   "id": "marco-antonio-solis--mas-que-tu-amigo",
+   "g": "Baladas románticas",
+   "t": "Más que tu amigo",
+   "a": "Marco Antonio Solís"
+  },
+  {
+   "id": "cristian-castro--azul",
+   "g": "Baladas románticas",
+   "t": "Azul",
+   "a": "Cristian Castro"
+  },
+  {
+   "id": "cristian-castro--por-amarte-asi",
+   "g": "Baladas románticas",
+   "t": "Por amarte así",
+   "a": "Cristian Castro"
+  },
+  {
+   "id": "camilo-sesto--perdoname",
+   "g": "Baladas románticas",
+   "t": "Perdóname",
+   "a": "Camilo Sesto"
+  },
+  {
+   "id": "camilo-sesto--vivir-asi-es-morir-de-amor",
+   "g": "Baladas románticas",
+   "t": "Vivir así es morir de amor",
+   "a": "Camilo Sesto"
+  },
+  {
+   "id": "yuri--maldita-primavera",
+   "g": "Baladas románticas",
+   "t": "Maldita primavera",
+   "a": "Yuri"
+  },
+  {
+   "id": "ana-gabriel--simplemente-amigos",
+   "g": "Baladas románticas",
+   "t": "Simplemente amigos",
+   "a": "Ana Gabriel"
+  },
+  {
+   "id": "pimpinela--olvidame-y-pega-la-vuelta",
+   "g": "Baladas románticas",
+   "t": "Olvídame y pega la vuelta",
+   "a": "Pimpinela"
+  },
+  {
+   "id": "yuridia--que-agonia",
+   "g": "Baladas románticas",
+   "t": "Qué agonía",
+   "a": "Yuridia",
+   "c": "Ángela Aguilar"
+  },
+  {
+   "id": "yuridia--ya-te-olvide",
+   "g": "Baladas románticas",
+   "t": "Ya te olvidé",
+   "a": "Yuridia"
+  },
+  {
+   "id": "yuridia--sin-llorar",
+   "g": "Baladas románticas",
+   "t": "Sin llorar",
+   "a": "Yuridia"
+  },
+  {
+   "id": "yuridia--cobarde",
+   "g": "Baladas románticas",
+   "t": "Cobarde",
+   "a": "Yuridia"
+  },
+  {
+   "id": "gloria-trevi--con-los-ojos-cerrados",
+   "g": "Baladas románticas",
+   "t": "Con los ojos cerrados",
+   "a": "Gloria Trevi"
+  },
+  {
+   "id": "mon-laferte--tu-falta-de-querer",
+   "g": "Baladas románticas",
+   "t": "Tu falta de querer",
+   "a": "Mon Laferte"
+  },
+  {
+   "id": "mon-laferte--mi-buen-amor",
+   "g": "Baladas románticas",
+   "t": "Mi buen amor",
+   "a": "Mon Laferte",
+   "c": "Enrique Bunbury"
+  },
+  {
+   "id": "mon-laferte--amarrame",
+   "g": "Baladas románticas",
+   "t": "Amárrame",
+   "a": "Mon Laferte",
+   "c": "Juanes"
+  },
+  {
+   "id": "ha-ash--perdon-perdon",
+   "g": "Baladas románticas",
+   "t": "Perdón, perdón",
+   "a": "Ha*Ash"
+  },
+  {
+   "id": "ha-ash--lo-aprendi-de-ti",
+   "g": "Baladas románticas",
+   "t": "Lo aprendí de ti",
+   "a": "Ha*Ash"
+  },
+  {
+   "id": "ha-ash--se-que-te-vas",
+   "g": "Baladas románticas",
+   "t": "Sé que te vas",
+   "a": "Ha*Ash"
+  },
+  {
+   "id": "ha-ash--100-anos",
+   "g": "Baladas románticas",
+   "t": "100 años",
+   "a": "Ha*Ash"
+  },
+  {
+   "id": "jesse-joy--dueles",
+   "g": "Baladas románticas",
+   "t": "Dueles",
+   "a": "Jesse & Joy"
+  },
+  {
+   "id": "jesse-joy--3-a-m",
+   "g": "Baladas románticas",
+   "t": "3 A.M.",
+   "a": "Jesse & Joy"
+  },
+  {
+   "id": "jesse-joy--no-soy-una-de-esas",
+   "g": "Baladas románticas",
+   "t": "No soy una de esas",
+   "a": "Jesse & Joy"
+  },
+  {
+   "id": "natalia-lafourcade--hasta-la-raiz",
+   "g": "Baladas románticas",
+   "t": "Hasta la raíz",
+   "a": "Natalia Lafourcade"
+  },
+  {
+   "id": "natalia-lafourcade--tu-si-sabes-quererme",
+   "g": "Baladas románticas",
+   "t": "Tú sí sabes quererme",
+   "a": "Natalia Lafourcade"
+  },
+  {
+   "id": "reik--me-niego",
+   "g": "Baladas románticas",
+   "t": "Me niego",
+   "a": "Reik"
+  },
+  {
+   "id": "reik--ya-me-entere",
+   "g": "Baladas románticas",
+   "t": "Ya me enteré",
+   "a": "Reik"
+  },
+  {
+   "id": "sin-bandera--que-lloro",
+   "g": "Baladas románticas",
+   "t": "Que lloro",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "sin-bandera--en-esta-no",
+   "g": "Baladas románticas",
+   "t": "En ésta no",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "carlos-rivera--que-lo-nuestro-se-quede-nuestro",
+   "g": "Baladas románticas",
+   "t": "Que lo nuestro se quede nuestro",
+   "a": "Carlos Rivera"
+  },
+  {
+   "id": "rio-roma--caminar-de-tu-mano",
+   "g": "Baladas románticas",
+   "t": "Caminar de tu mano",
+   "a": "Río Roma"
+  },
+  {
+   "id": "gianluca-grignani--mi-historia-entre-tus-dedos",
+   "g": "Baladas románticas",
+   "t": "Mi historia entre tus dedos",
+   "a": "Gianluca Grignani"
+  },
+  {
+   "id": "shakira--estoy-aqui",
+   "g": "Pop en español",
+   "t": "Estoy aquí",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--ojos-asi",
+   "g": "Pop en español",
+   "t": "Ojos así",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--pies-descalzos-sin-zapatos",
+   "g": "Pop en español",
+   "t": "Pies descalzos, sin zapatos",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--ciega-sordomuda",
+   "g": "Pop en español",
+   "t": "Ciega, sordomuda",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--antologia",
+   "g": "Pop en español",
+   "t": "Antología",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--la-tortura",
+   "g": "Pop en español",
+   "t": "La tortura",
+   "a": "Shakira",
+   "c": "Alejandro Sanz"
+  },
+  {
+   "id": "shakira--inevitable",
+   "g": "Pop en español",
+   "t": "Inevitable",
+   "a": "Shakira"
+  },
+  {
+   "id": "shakira--chantaje",
+   "g": "Pop en español",
+   "t": "Chantaje",
+   "a": "Shakira",
+   "c": "Maluma"
+  },
+  {
+   "id": "shakira--me-enamore",
+   "g": "Pop en español",
+   "t": "Me enamoré",
+   "a": "Shakira"
+  },
+  {
+   "id": "belanova--rosa-pastel",
+   "g": "Pop en español",
+   "t": "Rosa pastel",
+   "a": "Belanova"
+  },
+  {
+   "id": "la-quinta-estacion--el-sol-no-regresa",
+   "g": "Pop en español",
+   "t": "El sol no regresa",
+   "a": "La Quinta Estación"
+  },
+  {
+   "id": "moderatto--muriendo-lento",
+   "g": "Pop en español",
+   "t": "Muriendo lento",
+   "a": "Moderatto",
+   "c": "Belinda"
+  },
+  {
+   "id": "flans--las-mil-y-una-noches",
+   "g": "Pop en español",
+   "t": "Las mil y una noches",
+   "a": "Flans"
+  },
+  {
+   "id": "timbiriche--con-todos-menos-conmigo",
+   "g": "Pop en español",
+   "t": "Con todos menos conmigo",
+   "a": "Timbiriche"
+  },
+  {
+   "id": "bacilos--caraluna",
+   "g": "Pop en español",
+   "t": "Caraluna",
+   "a": "Bacilos"
+  },
+  {
+   "id": "jarabe-de-palo--la-flaca",
+   "g": "Pop en español",
+   "t": "La flaca",
+   "a": "Jarabe de Palo"
+  },
+  {
+   "id": "la-oreja-de-van-gogh--rosas",
+   "g": "Pop en español",
+   "t": "Rosas",
+   "a": "La Oreja de Van Gogh"
+  },
+  {
+   "id": "hombres-g--devuelveme-a-mi-chica",
+   "g": "Pop en español",
+   "t": "Devuélveme a mi chica",
+   "a": "Hombres G"
+  },
+  {
+   "id": "hombres-g--te-quiero",
+   "g": "Pop en español",
+   "t": "Te quiero",
+   "a": "Hombres G"
+  },
+  {
+   "id": "raphael--mi-gran-noche",
+   "g": "Pop en español",
+   "t": "Mi gran noche",
+   "a": "Raphael"
+  },
+  {
+   "id": "alejandra-guzman--hacer-el-amor-con-otro",
+   "g": "Pop en español",
+   "t": "Hacer el amor con otro",
+   "a": "Alejandra Guzmán"
+  },
+  {
+   "id": "carlos-baute--colgando-en-tus-manos",
+   "g": "Pop en español",
+   "t": "Colgando en tus manos",
+   "a": "Carlos Baute",
+   "c": "Marta Sánchez"
+  },
+  {
+   "id": "dld--mi-vida",
+   "g": "Pop en español",
+   "t": "Mi vida",
+   "a": "DLD"
+  },
+  {
+   "id": "alejandro-sanz--corazon-partio",
+   "g": "Pop en español",
+   "t": "Corazón partío",
+   "a": "Alejandro Sanz"
+  },
+  {
+   "id": "alejandro-sanz--amiga-mia",
+   "g": "Pop en español",
+   "t": "Amiga mía",
+   "a": "Alejandro Sanz"
+  },
+  {
+   "id": "alejandro-sanz--deja-que-te-bese",
+   "g": "Pop en español",
+   "t": "Deja que te bese",
+   "a": "Alejandro Sanz"
+  },
+  {
+   "id": "juanes--a-dios-le-pido",
+   "g": "Pop en español",
+   "t": "A Dios le pido",
+   "a": "Juanes"
+  },
+  {
+   "id": "juanes--me-enamora",
+   "g": "Pop en español",
+   "t": "Me enamora",
+   "a": "Juanes"
+  },
+  {
+   "id": "thalia--amor-a-la-mexicana",
+   "g": "Pop en español",
+   "t": "Amor a la mexicana",
+   "a": "Thalía"
+  },
+  {
+   "id": "thalia--desde-esa-noche",
+   "g": "Pop en español",
+   "t": "Desde esa noche",
+   "a": "Thalía",
+   "c": "Maluma"
+  },
+  {
+   "id": "julieta-venegas--me-voy",
+   "g": "Pop en español",
+   "t": "Me voy",
+   "a": "Julieta Venegas"
+  },
+  {
+   "id": "duncan-dhu--en-algun-lugar",
+   "g": "Pop en español",
+   "t": "En algún lugar",
+   "a": "Duncan Dhu"
+  },
+  {
+   "id": "la-union--lobo-hombre-en-paris",
+   "g": "Pop en español",
+   "t": "Lobo-hombre en París",
+   "a": "La Unión"
+  },
+  {
+   "id": "miranda--perfecta",
+   "g": "Pop en español",
+   "t": "Perfecta",
+   "a": "Miranda!"
+  },
+  {
+   "id": "camila--todo-cambio",
+   "g": "Pop en español",
+   "t": "Todo cambió",
+   "a": "Camila"
+  },
+  {
+   "id": "caos--la-planta",
+   "g": "Rock en español y ska",
+   "t": "La planta",
+   "a": "Caos"
+  },
+  {
+   "id": "inspector--amargo-adios",
+   "g": "Rock en español y ska",
+   "t": "Amargo adiós",
+   "a": "Inspector"
+  },
+  {
+   "id": "inspector--amnesia",
+   "g": "Rock en español y ska",
+   "t": "Amnesia",
+   "a": "Inspector",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "inspector--cara-de-chango",
+   "g": "Rock en español y ska",
+   "t": "Cara de chango",
+   "a": "Inspector",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "inspector--por-ultima-vez",
+   "g": "Rock en español y ska",
+   "t": "Por última vez",
+   "a": "Inspector",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "inspector--es-por-ti",
+   "g": "Rock en español y ska",
+   "t": "Es por ti",
+   "a": "Inspector",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "inspector--y-que",
+   "g": "Rock en español y ska",
+   "t": "Y qué",
+   "a": "Inspector",
+   "r": "Por confirmar"
+  },
+  {
+   "id": "molotov--frijolero",
+   "g": "Rock en español y ska",
+   "t": "Frijolero",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--gimme-tha-power",
+   "g": "Rock en español y ska",
+   "t": "Gimme tha power",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "zoe--labios-rotos",
+   "g": "Rock en español y ska",
+   "t": "Labios rotos",
+   "a": "Zoé"
+  },
+  {
+   "id": "zoe--sone",
+   "g": "Rock en español y ska",
+   "t": "Soñé",
+   "a": "Zoé"
+  },
+  {
+   "id": "zoe--luna",
+   "g": "Rock en español y ska",
+   "t": "Luna",
+   "a": "Zoé"
+  },
+  {
+   "id": "zoe--azul",
+   "g": "Rock en español y ska",
+   "t": "Azul",
+   "a": "Zoé"
+  },
+  {
+   "id": "zoe--arrullo-de-estrellas",
+   "g": "Rock en español y ska",
+   "t": "Arrullo de estrellas",
+   "a": "Zoé"
+  },
+  {
+   "id": "zoe--via-lactea",
+   "g": "Rock en español y ska",
+   "t": "Vía láctea",
+   "a": "Zoé"
+  },
+  {
+   "id": "caifanes--afuera",
+   "g": "Rock en español y ska",
+   "t": "Afuera",
+   "a": "Caifanes"
+  },
+  {
+   "id": "caifanes--la-celula-que-explota",
+   "g": "Rock en español y ska",
+   "t": "La célula que explota",
+   "a": "Caifanes"
+  },
+  {
+   "id": "caifanes--no-dejes-que",
+   "g": "Rock en español y ska",
+   "t": "No dejes que…",
+   "a": "Caifanes"
+  },
+  {
+   "id": "caifanes--viento",
+   "g": "Rock en español y ska",
+   "t": "Viento",
+   "a": "Caifanes"
+  },
+  {
+   "id": "caifanes--matenme-porque-me-muero",
+   "g": "Rock en español y ska",
+   "t": "Mátenme porque me muero",
+   "a": "Caifanes"
+  },
+  {
+   "id": "caifanes--nubes",
+   "g": "Rock en español y ska",
+   "t": "Nubes",
+   "a": "Caifanes"
+  },
+  {
+   "id": "mana--oye-mi-amor",
+   "g": "Rock en español y ska",
+   "t": "Oye mi amor",
+   "a": "Maná"
+  },
+  {
+   "id": "mana--rayando-el-sol",
+   "g": "Rock en español y ska",
+   "t": "Rayando el sol",
+   "a": "Maná"
+  },
+  {
+   "id": "mana--labios-compartidos",
+   "g": "Rock en español y ska",
+   "t": "Labios compartidos",
+   "a": "Maná"
+  },
+  {
+   "id": "mana--clavado-en-un-bar",
+   "g": "Rock en español y ska",
+   "t": "Clavado en un bar",
+   "a": "Maná"
+  },
+  {
+   "id": "mana--en-el-muelle-de-san-blas",
+   "g": "Rock en español y ska",
+   "t": "En el muelle de San Blas",
+   "a": "Maná"
+  },
+  {
+   "id": "mana--corazon-espinado",
+   "g": "Rock en español y ska",
+   "t": "Corazón espinado",
+   "a": "Maná",
+   "c": "Santana"
+  },
+  {
+   "id": "soda-stereo--de-musica-ligera",
+   "g": "Rock en español y ska",
+   "t": "De música ligera",
+   "a": "Soda Stereo"
+  },
+  {
+   "id": "soda-stereo--persiana-americana",
+   "g": "Rock en español y ska",
+   "t": "Persiana americana",
+   "a": "Soda Stereo"
+  },
+  {
+   "id": "soda-stereo--cuando-pase-el-temblor",
+   "g": "Rock en español y ska",
+   "t": "Cuando pase el temblor",
+   "a": "Soda Stereo"
+  },
+  {
+   "id": "soda-stereo--tratame-suavemente",
+   "g": "Rock en español y ska",
+   "t": "Trátame suavemente",
+   "a": "Soda Stereo"
+  },
+  {
+   "id": "enanitos-verdes--lamento-boliviano",
+   "g": "Rock en español y ska",
+   "t": "Lamento boliviano",
+   "a": "Enanitos Verdes"
+  },
+  {
+   "id": "enanitos-verdes--la-muralla-verde",
+   "g": "Rock en español y ska",
+   "t": "La muralla verde",
+   "a": "Enanitos Verdes"
+  },
+  {
+   "id": "enanitos-verdes--luz-de-dia",
+   "g": "Rock en español y ska",
+   "t": "Luz de día",
+   "a": "Enanitos Verdes"
+  },
+  {
+   "id": "cafe-tacvba--eres",
+   "g": "Rock en español y ska",
+   "t": "Eres",
+   "a": "Café Tacvba"
+  },
+  {
+   "id": "cafe-tacvba--la-ingrata",
+   "g": "Rock en español y ska",
+   "t": "La ingrata",
+   "a": "Café Tacvba"
+  },
+  {
+   "id": "el-tri--triste-cancion",
+   "g": "Rock en español y ska",
+   "t": "Triste canción",
+   "a": "El Tri"
+  },
+  {
+   "id": "heroes-del-silencio--entre-dos-tierras",
+   "g": "Rock en español y ska",
+   "t": "Entre dos tierras",
+   "a": "Héroes del Silencio"
+  },
+  {
+   "id": "los-fabulosos-cadillacs--matador",
+   "g": "Rock en español y ska",
+   "t": "Matador",
+   "a": "Los Fabulosos Cadillacs"
+  },
+  {
+   "id": "los-fabulosos-cadillacs--vasos-vacios",
+   "g": "Rock en español y ska",
+   "t": "Vasos vacíos",
+   "a": "Los Fabulosos Cadillacs"
+  },
+  {
+   "id": "la-ley--mentira",
+   "g": "Rock en español y ska",
+   "t": "Mentira",
+   "a": "La Ley"
+  },
+  {
+   "id": "los-prisioneros--tren-al-sur",
+   "g": "Rock en español y ska",
+   "t": "Tren al sur",
+   "a": "Los Prisioneros"
+  },
+  {
+   "id": "maldita-vecindad-y-los-hijos--kumbala",
+   "g": "Rock en español y ska",
+   "t": "Kumbala",
+   "a": "Maldita Vecindad y los Hijos del 5to. Patio"
+  },
+  {
+   "id": "panteon-rococo--la-dosis-perfecta",
+   "g": "Rock en español y ska",
+   "t": "La dosis perfecta",
+   "a": "Panteón Rococó"
+  },
+  {
+   "id": "los-autenticos-decadentes--loco-tu-forma-de-ser",
+   "g": "Rock en español y ska",
+   "t": "Loco (tu forma de ser)",
+   "a": "Los Auténticos Decadentes",
+   "c": "Rubén Albarrán"
+  },
+  {
+   "id": "kevin-kaarl--san-lucas",
+   "g": "Rock en español y ska",
+   "t": "San Lucas",
+   "a": "Kevin Kaarl"
+  },
+  {
+   "id": "kevin-kaarl--vamonos-a-marte",
+   "g": "Rock en español y ska",
+   "t": "Vámonos a Marte",
+   "a": "Kevin Kaarl"
+  },
+  {
+   "id": "leon-larregui--brillas",
+   "g": "Rock en español y ska",
+   "t": "Brillas",
+   "a": "León Larregui"
+  },
+  {
+   "id": "leon-larregui--locos",
+   "g": "Rock en español y ska",
+   "t": "Locos",
+   "a": "León Larregui"
+  },
+  {
+   "id": "ed-maverick--fuentes-de-ortiz",
+   "g": "Rock en español y ska",
+   "t": "Fuentes de Ortiz",
+   "a": "Ed Maverick"
+  },
+  {
+   "id": "bad-bunny--ojitos-lindos",
+   "g": "Urbano y pop latino",
+   "t": "Ojitos lindos",
+   "a": "Bad Bunny",
+   "c": "Bomba Estéreo",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--me-porto-bonito",
+   "g": "Urbano y pop latino",
+   "t": "Me porto bonito",
+   "a": "Bad Bunny",
+   "c": "Chencho Corleone",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--titi-me-pregunto",
+   "g": "Urbano y pop latino",
+   "t": "Tití me preguntó",
+   "a": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--baile-inolvidable",
+   "g": "Urbano y pop latino",
+   "t": "BAILE INoLVIDABLE",
+   "a": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--dtmf",
+   "g": "Urbano y pop latino",
+   "t": "DtMF",
+   "a": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--dakiti",
+   "g": "Urbano y pop latino",
+   "t": "Dákiti",
+   "a": "Bad Bunny",
+   "c": "Jhay Cortez",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--moscow-mule",
+   "g": "Urbano y pop latino",
+   "t": "Moscow Mule",
+   "a": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "bad-bunny--yonaguni",
+   "g": "Urbano y pop latino",
+   "t": "Yonaguni",
+   "a": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "karol-g--provenza",
+   "g": "Urbano y pop latino",
+   "t": "Provenza",
+   "a": "Karol G",
+   "x": 1
+  },
+  {
+   "id": "karol-g--si-antes-te-hubiera-conocido",
+   "g": "Urbano y pop latino",
+   "t": "Si antes te hubiera conocido",
+   "a": "Karol G",
+   "x": 1
+  },
+  {
+   "id": "karol-g--tqg",
+   "g": "Urbano y pop latino",
+   "t": "TQG",
+   "a": "Karol G",
+   "c": "Shakira",
+   "x": 1
+  },
+  {
+   "id": "karol-g--tusa",
+   "g": "Urbano y pop latino",
+   "t": "Tusa",
+   "a": "Karol G",
+   "c": "Nicki Minaj",
+   "x": 1
+  },
+  {
+   "id": "karol-g--bby-wow",
+   "g": "Urbano y pop latino",
+   "t": "BbY WOW",
+   "a": "Karol G",
+   "c": "Judeline, rusowsky",
+   "x": 1
+  },
+  {
+   "id": "karol-g--coleccionando-heridas",
+   "g": "Urbano y pop latino",
+   "t": "Coleccionando heridas",
+   "a": "Karol G",
+   "c": "Marco Antonio Solís",
+   "x": 1
+  },
+  {
+   "id": "maluma--hawai",
+   "g": "Urbano y pop latino",
+   "t": "Hawái",
+   "a": "Maluma",
+   "x": 1
+  },
+  {
+   "id": "maluma--felices-los-4",
+   "g": "Urbano y pop latino",
+   "t": "Felices los 4",
+   "a": "Maluma",
+   "x": 1
+  },
+  {
+   "id": "maluma--borro-cassette",
+   "g": "Urbano y pop latino",
+   "t": "Borro cassette",
+   "a": "Maluma",
+   "x": 1
+  },
+  {
+   "id": "maluma--segun-quien",
+   "g": "Urbano y pop latino",
+   "t": "Según quién",
+   "a": "Maluma",
+   "c": "Carlos Vives",
+   "x": 1
+  },
+  {
+   "id": "j-balvin--la-cancion",
+   "g": "Urbano y pop latino",
+   "t": "La canción",
+   "a": "J Balvin",
+   "c": "Bad Bunny",
+   "x": 1
+  },
+  {
+   "id": "j-balvin--mi-gente",
+   "g": "Urbano y pop latino",
+   "t": "Mi gente",
+   "a": "J Balvin",
+   "c": "Willy William",
+   "x": 1
+  },
+  {
+   "id": "j-balvin--ginza",
+   "g": "Urbano y pop latino",
+   "t": "Ginza",
+   "a": "J Balvin",
+   "x": 1
+  },
+  {
+   "id": "feid--luna",
+   "g": "Urbano y pop latino",
+   "t": "Luna",
+   "a": "Feid"
+  },
+  {
+   "id": "rauw-alejandro--todo-de-ti",
+   "g": "Urbano y pop latino",
+   "t": "Todo de ti",
+   "a": "Rauw Alejandro"
+  },
+  {
+   "id": "danny-ocean--me-rehuso",
+   "g": "Urbano y pop latino",
+   "t": "Me rehúso",
+   "a": "Danny Ocean"
+  },
+  {
+   "id": "manuel-turizo--la-bachata",
+   "g": "Urbano y pop latino",
+   "t": "La bachata",
+   "a": "Manuel Turizo"
+  },
+  {
+   "id": "daddy-yankee--gasolina",
+   "g": "Urbano y pop latino",
+   "t": "Gasolina",
+   "a": "Daddy Yankee",
+   "x": 1
+  },
+  {
+   "id": "luis-fonsi--despacito",
+   "g": "Urbano y pop latino",
+   "t": "Despacito",
+   "a": "Luis Fonsi",
+   "c": "Daddy Yankee"
+  },
+  {
+   "id": "don-omar--dile",
+   "g": "Urbano y pop latino",
+   "t": "Dile",
+   "a": "Don Omar",
+   "x": 1
+  },
+  {
+   "id": "don-omar--danza-kuduro",
+   "g": "Urbano y pop latino",
+   "t": "Danza Kuduro",
+   "a": "Don Omar",
+   "c": "Lucenzo",
+   "x": 1
+  },
+  {
+   "id": "piso-21--dejala-que-vuelva",
+   "g": "Urbano y pop latino",
+   "t": "Déjala que vuelva",
+   "a": "Piso 21",
+   "c": "Manuel Turizo"
+  },
+  {
+   "id": "piso-21--te-vi",
+   "g": "Urbano y pop latino",
+   "t": "Te vi",
+   "a": "Piso 21"
+  },
+  {
+   "id": "sebastian-yatra--tacones-rojos",
+   "g": "Urbano y pop latino",
+   "t": "Tacones rojos",
+   "a": "Sebastián Yatra"
+  },
+  {
+   "id": "sebastian-yatra--traicionera",
+   "g": "Urbano y pop latino",
+   "t": "Traicionera",
+   "a": "Sebastián Yatra"
+  },
+  {
+   "id": "aitana--superestrella",
+   "g": "Urbano y pop latino",
+   "t": "Superestrella",
+   "a": "Aitana"
+  },
+  {
+   "id": "aventura--ella-y-yo",
+   "g": "Urbano y pop latino",
+   "t": "Ella y yo",
+   "a": "Aventura",
+   "c": "Don Omar"
+  },
+  {
+   "id": "shakira--bzrp-music-sessions-vol-53",
+   "g": "Urbano y pop latino",
+   "t": "Bzrp Music Sessions, Vol. 53",
+   "a": "Shakira",
+   "c": "Bizarrap",
+   "x": 1
+  },
+  {
+   "id": "shakira--monotonia",
+   "g": "Urbano y pop latino",
+   "t": "Monotonía",
+   "a": "Shakira",
+   "x": 1
+  },
+  {
+   "id": "shakira--dia-de-enero",
+   "g": "Urbano y pop latino",
+   "t": "Día de enero",
+   "a": "Shakira",
+   "x": 1
+  },
+  {
+   "id": "shakira--acrostico",
+   "g": "Urbano y pop latino",
+   "t": "Acróstico",
+   "a": "Shakira",
+   "x": 1
+  },
+  {
+   "id": "shakira--te-felicito",
+   "g": "Urbano y pop latino",
+   "t": "Te felicito",
+   "a": "Shakira",
+   "x": 1
+  },
+  {
+   "id": "marc-anthony--vivir-mi-vida",
+   "g": "Salsa, tropical y bachata",
+   "t": "Vivir mi vida",
+   "a": "Marc Anthony"
+  },
+  {
+   "id": "marc-anthony--valio-la-pena",
+   "g": "Salsa, tropical y bachata",
+   "t": "Valió la pena",
+   "a": "Marc Anthony"
+  },
+  {
+   "id": "marc-anthony--y-hubo-alguien",
+   "g": "Salsa, tropical y bachata",
+   "t": "Y hubo alguien",
+   "a": "Marc Anthony"
+  },
+  {
+   "id": "luis-enrique--yo-no-se-manana-version-salsa",
+   "g": "Salsa, tropical y bachata",
+   "t": "Yo no sé mañana (versión salsa)",
+   "a": "Luis Enrique"
+  },
+  {
+   "id": "celia-cruz--la-vida-es-un-carnaval",
+   "g": "Salsa, tropical y bachata",
+   "t": "La vida es un carnaval",
+   "a": "Celia Cruz"
+  },
+  {
+   "id": "celia-cruz--quimbara",
+   "g": "Salsa, tropical y bachata",
+   "t": "Quimbara",
+   "a": "Celia Cruz"
+  },
+  {
+   "id": "ruben-blades--pedro-navaja",
+   "g": "Salsa, tropical y bachata",
+   "t": "Pedro Navaja",
+   "a": "Rubén Blades"
+  },
+  {
+   "id": "hector-lavoe--el-cantante",
+   "g": "Salsa, tropical y bachata",
+   "t": "El cantante",
+   "a": "Héctor Lavoe"
+  },
+  {
+   "id": "hector-lavoe--periodico-de-ayer",
+   "g": "Salsa, tropical y bachata",
+   "t": "Periódico de ayer",
+   "a": "Héctor Lavoe"
+  },
+  {
+   "id": "juan-luis-guerra--la-bilirrubina",
+   "g": "Salsa, tropical y bachata",
+   "t": "La bilirrubina",
+   "a": "Juan Luis Guerra"
+  },
+  {
+   "id": "juan-luis-guerra--burbujas-de-amor",
+   "g": "Salsa, tropical y bachata",
+   "t": "Burbujas de amor",
+   "a": "Juan Luis Guerra"
+  },
+  {
+   "id": "carlos-vives--la-gota-fria",
+   "g": "Salsa, tropical y bachata",
+   "t": "La gota fría",
+   "a": "Carlos Vives"
+  },
+  {
+   "id": "carlos-vives--fruta-fresca",
+   "g": "Salsa, tropical y bachata",
+   "t": "Fruta fresca",
+   "a": "Carlos Vives"
+  },
+  {
+   "id": "carlos-vives--la-bicicleta",
+   "g": "Salsa, tropical y bachata",
+   "t": "La bicicleta",
+   "a": "Carlos Vives",
+   "c": "Shakira"
+  },
+  {
+   "id": "carlos-vives--robarte-un-beso",
+   "g": "Salsa, tropical y bachata",
+   "t": "Robarte un beso",
+   "a": "Carlos Vives",
+   "c": "Sebastián Yatra"
+  },
+  {
+   "id": "joe-arroyo--la-rebelion",
+   "g": "Salsa, tropical y bachata",
+   "t": "La rebelión",
+   "a": "Joe Arroyo"
+  },
+  {
+   "id": "la-sonora-santanera--la-boa",
+   "g": "Salsa, tropical y bachata",
+   "t": "La boa",
+   "a": "La Sonora Santanera"
+  },
+  {
+   "id": "romeo-santos--propuesta-indecente",
+   "g": "Salsa, tropical y bachata",
+   "t": "Propuesta indecente",
+   "a": "Romeo Santos"
+  },
+  {
+   "id": "romeo-santos--imitadora",
+   "g": "Salsa, tropical y bachata",
+   "t": "Imitadora",
+   "a": "Romeo Santos"
+  },
+  {
+   "id": "prince-royce--el-clavo",
+   "g": "Salsa, tropical y bachata",
+   "t": "El clavo",
+   "a": "Prince Royce"
+  },
+  {
+   "id": "prince-royce--deja-vu",
+   "g": "Salsa, tropical y bachata",
+   "t": "Deja vu",
+   "a": "Prince Royce",
+   "c": "Shakira"
+  },
+  {
+   "id": "gente-de-zona--la-gozadera",
+   "g": "Salsa, tropical y bachata",
+   "t": "La gozadera",
+   "a": "Gente de Zona"
+  },
+  {
+   "id": "aventura--volvi",
+   "g": "Salsa, tropical y bachata",
+   "t": "Volví",
+   "a": "Aventura",
+   "c": "Bad Bunny"
+  },
+  {
+   "id": "queen--bohemian-rhapsody",
+   "g": "Inglés",
+   "t": "Bohemian Rhapsody",
+   "a": "Queen"
+  },
+  {
+   "id": "queen--don-t-stop-me-now",
+   "g": "Inglés",
+   "t": "Don't Stop Me Now",
+   "a": "Queen"
+  },
+  {
+   "id": "queen--another-one-bites-the-dust",
+   "g": "Inglés",
+   "t": "Another One Bites the Dust",
+   "a": "Queen"
+  },
+  {
+   "id": "abba--dancing-queen",
+   "g": "Inglés",
+   "t": "Dancing Queen",
+   "a": "ABBA"
+  },
+  {
+   "id": "neil-diamond--sweet-caroline",
+   "g": "Inglés",
+   "t": "Sweet Caroline",
+   "a": "Neil Diamond"
+  },
+  {
+   "id": "journey--don-t-stop-believin",
+   "g": "Inglés",
+   "t": "Don't Stop Believin'",
+   "a": "Journey"
+  },
+  {
+   "id": "bon-jovi--livin-on-a-prayer",
+   "g": "Inglés",
+   "t": "Livin' on a Prayer",
+   "a": "Bon Jovi"
+  },
+  {
+   "id": "gloria-gaynor--i-will-survive",
+   "g": "Inglés",
+   "t": "I Will Survive",
+   "a": "Gloria Gaynor"
+  },
+  {
+   "id": "michael-jackson--billie-jean",
+   "g": "Inglés",
+   "t": "Billie Jean",
+   "a": "Michael Jackson"
+  },
+  {
+   "id": "michael-jackson--beat-it",
+   "g": "Inglés",
+   "t": "Beat It",
+   "a": "Michael Jackson"
+  },
+  {
+   "id": "a-ha--take-on-me",
+   "g": "Inglés",
+   "t": "Take On Me",
+   "a": "a-ha"
+  },
+  {
+   "id": "guns-n-roses--sweet-child-o-mine",
+   "g": "Inglés",
+   "t": "Sweet Child o' Mine",
+   "a": "Guns N' Roses"
+  },
+  {
+   "id": "the-police--every-breath-you-take",
+   "g": "Inglés",
+   "t": "Every Breath You Take",
+   "a": "The Police"
+  },
+  {
+   "id": "bonnie-tyler--total-eclipse-of-the-heart",
+   "g": "Inglés",
+   "t": "Total Eclipse of the Heart",
+   "a": "Bonnie Tyler"
+  },
+  {
+   "id": "whitney-houston--i-wanna-dance-with-somebody",
+   "g": "Inglés",
+   "t": "I Wanna Dance with Somebody",
+   "a": "Whitney Houston"
+  },
+  {
+   "id": "oasis--wonderwall",
+   "g": "Inglés",
+   "t": "Wonderwall",
+   "a": "Oasis"
+  },
+  {
+   "id": "the-killers--mr-brightside",
+   "g": "Inglés",
+   "t": "Mr. Brightside",
+   "a": "The Killers"
+  },
+  {
+   "id": "radiohead--creep",
+   "g": "Inglés",
+   "t": "Creep",
+   "a": "Radiohead"
+  },
+  {
+   "id": "backstreet-boys--i-want-it-that-way",
+   "g": "Inglés",
+   "t": "I Want It That Way",
+   "a": "Backstreet Boys"
+  },
+  {
+   "id": "britney-spears--baby-one-more-time",
+   "g": "Inglés",
+   "t": "...Baby One More Time",
+   "a": "Britney Spears"
+  },
+  {
+   "id": "ricky-martin--livin-la-vida-loca",
+   "g": "Inglés",
+   "t": "Livin' la Vida Loca",
+   "a": "Ricky Martin"
+  },
+  {
+   "id": "natalie-imbruglia--torn",
+   "g": "Inglés",
+   "t": "Torn",
+   "a": "Natalie Imbruglia"
+  },
+  {
+   "id": "the-cranberries--zombie",
+   "g": "Inglés",
+   "t": "Zombie",
+   "a": "The Cranberries"
+  },
+  {
+   "id": "nirvana--smells-like-teen-spirit",
+   "g": "Inglés",
+   "t": "Smells Like Teen Spirit",
+   "a": "Nirvana"
+  },
+  {
+   "id": "outkast--hey-ya",
+   "g": "Inglés",
+   "t": "Hey Ya!",
+   "a": "OutKast"
+  },
+  {
+   "id": "beyonce--crazy-in-love",
+   "g": "Inglés",
+   "t": "Crazy in Love",
+   "a": "Beyoncé",
+   "c": "Jay-Z"
+  },
+  {
+   "id": "avril-lavigne--complicated",
+   "g": "Inglés",
+   "t": "Complicated",
+   "a": "Avril Lavigne"
+  },
+  {
+   "id": "linkin-park--in-the-end",
+   "g": "Inglés",
+   "t": "In the End",
+   "a": "Linkin Park"
+  },
+  {
+   "id": "green-day--boulevard-of-broken-dreams",
+   "g": "Inglés",
+   "t": "Boulevard of Broken Dreams",
+   "a": "Green Day"
+  },
+  {
+   "id": "celine-dion--my-heart-will-go-on",
+   "g": "Inglés",
+   "t": "My Heart Will Go On",
+   "a": "Celine Dion"
+  },
+  {
+   "id": "coldplay--yellow",
+   "g": "Inglés",
+   "t": "Yellow",
+   "a": "Coldplay"
+  },
+  {
+   "id": "coldplay--the-scientist",
+   "g": "Inglés",
+   "t": "The Scientist",
+   "a": "Coldplay"
+  },
+  {
+   "id": "coldplay--viva-la-vida",
+   "g": "Inglés",
+   "t": "Viva la Vida",
+   "a": "Coldplay"
+  },
+  {
+   "id": "shakira--hips-don-t-lie",
+   "g": "Inglés",
+   "t": "Hips Don't Lie",
+   "a": "Shakira",
+   "c": "Wyclef Jean"
+  },
+  {
+   "id": "foster-the-people--pumped-up-kicks",
+   "g": "Inglés",
+   "t": "Pumped Up Kicks",
+   "a": "Foster the People"
+  },
+  {
+   "id": "miley-cyrus--flowers",
+   "g": "Inglés",
+   "t": "Flowers",
+   "a": "Miley Cyrus"
+  },
+  {
+   "id": "justin-bieber--baby",
+   "g": "Inglés",
+   "t": "Baby",
+   "a": "Justin Bieber",
+   "c": "Ludacris"
+  },
+  {
+   "id": "taylor-swift--shake-it-off",
+   "g": "Inglés",
+   "t": "Shake It Off",
+   "a": "Taylor Swift"
+  },
+  {
+   "id": "taylor-swift--anti-hero",
+   "g": "Inglés",
+   "t": "Anti-Hero",
+   "a": "Taylor Swift"
+  },
+  {
+   "id": "taylor-swift--cruel-summer",
+   "g": "Inglés",
+   "t": "Cruel Summer",
+   "a": "Taylor Swift"
+  },
+  {
+   "id": "mark-ronson--uptown-funk",
+   "g": "Inglés",
+   "t": "Uptown Funk",
+   "a": "Mark Ronson",
+   "c": "Bruno Mars"
+  },
+  {
+   "id": "lady-gaga--shallow",
+   "g": "Inglés",
+   "t": "Shallow",
+   "a": "Lady Gaga",
+   "c": "Bradley Cooper"
+  },
+  {
+   "id": "lady-gaga--die-with-a-smile",
+   "g": "Inglés",
+   "t": "Die with a Smile",
+   "a": "Lady Gaga",
+   "c": "Bruno Mars"
+  },
+  {
+   "id": "adele--someone-like-you",
+   "g": "Inglés",
+   "t": "Someone Like You",
+   "a": "Adele"
+  },
+  {
+   "id": "adele--rolling-in-the-deep",
+   "g": "Inglés",
+   "t": "Rolling in the Deep",
+   "a": "Adele"
+  },
+  {
+   "id": "ed-sheeran--shape-of-you",
+   "g": "Inglés",
+   "t": "Shape of You",
+   "a": "Ed Sheeran"
+  },
+  {
+   "id": "ed-sheeran--perfect",
+   "g": "Inglés",
+   "t": "Perfect",
+   "a": "Ed Sheeran"
+  },
+  {
+   "id": "ed-sheeran--thinking-out-loud",
+   "g": "Inglés",
+   "t": "Thinking Out Loud",
+   "a": "Ed Sheeran"
+  },
+  {
+   "id": "dua-lipa--levitating",
+   "g": "Inglés",
+   "t": "Levitating",
+   "a": "Dua Lipa"
+  },
+  {
+   "id": "dua-lipa--don-t-start-now",
+   "g": "Inglés",
+   "t": "Don't Start Now",
+   "a": "Dua Lipa"
+  },
+  {
+   "id": "the-weeknd--blinding-lights",
+   "g": "Inglés",
+   "t": "Blinding Lights",
+   "a": "The Weeknd"
+  },
+  {
+   "id": "harry-styles--as-it-was",
+   "g": "Inglés",
+   "t": "As It Was",
+   "a": "Harry Styles"
+  },
+  {
+   "id": "rose--apt",
+   "g": "Inglés",
+   "t": "APT.",
+   "a": "ROSÉ",
+   "c": "Bruno Mars"
+  },
+  {
+   "id": "sabrina-carpenter--espresso",
+   "g": "Inglés",
+   "t": "Espresso",
+   "a": "Sabrina Carpenter"
+  },
+  {
+   "id": "huntr-x--golden",
+   "g": "Inglés",
+   "t": "Golden",
+   "a": "HUNTR/X"
+  },
+  {
+   "id": "tradicional--las-mananitas",
+   "g": "Tradicionales y fiestas",
+   "t": "Las mañanitas",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--cielito-lindo",
+   "g": "Tradicionales y fiestas",
+   "t": "Cielito lindo",
+   "a": "Tradicional",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "tradicional--cumpleanos-feliz",
+   "g": "Tradicionales y fiestas",
+   "t": "Cumpleaños feliz",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--de-colores",
+   "g": "Tradicionales y fiestas",
+   "t": "De colores",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--la-cucaracha",
+   "g": "Tradicionales y fiestas",
+   "t": "La cucaracha",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--la-bamba",
+   "g": "Tradicionales y fiestas",
+   "t": "La bamba",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--noche-de-paz",
+   "g": "Tradicionales y fiestas",
+   "t": "Noche de paz",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--campana-sobre-campana",
+   "g": "Tradicionales y fiestas",
+   "t": "Campana sobre campana",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--los-peces-en-el-rio",
+   "g": "Tradicionales y fiestas",
+   "t": "Los peces en el río",
+   "a": "Tradicional"
+  },
+  {
+   "id": "tradicional--jingle-bells",
+   "g": "Tradicionales y fiestas",
+   "t": "Jingle Bells",
+   "a": "Tradicional"
+  },
+  {
+   "id": "jose-feliciano--feliz-navidad",
+   "g": "Tradicionales y fiestas",
+   "t": "Feliz Navidad",
+   "a": "José Feliciano",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "hugo-blanco--mi-burrito-sabanero",
+   "g": "Tradicionales y fiestas",
+   "t": "Mi burrito sabanero",
+   "a": "Hugo Blanco",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "mariah-carey--all-i-want-for-christmas-is-you",
+   "g": "Tradicionales y fiestas",
+   "t": "All I Want for Christmas Is You",
+   "a": "Mariah Carey",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "wham--last-christmas",
+   "g": "Tradicionales y fiestas",
+   "t": "Last Christmas",
+   "a": "Wham!",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "luis-miguel--santa-claus-llego-a-la-ciudad",
+   "g": "Tradicionales y fiestas",
+   "t": "Santa Claus llegó a la ciudad",
+   "a": "Luis Miguel",
+   "r": "Revisar derechos"
+  },
+  {
+   "id": "elefante--asi-es-la-vida",
+   "g": "Rock en español y ska",
+   "t": "Así Es la Vida",
+   "a": "Elefante"
+  },
+  {
+   "id": "cafe-tacvba--como-te-extrano-mi-amor",
+   "g": "Rock en español y ska",
+   "t": "Como te extraño mi amor",
+   "a": "Café Tacvba"
+  },
+  {
+   "id": "alejandro-fernandez--me-hace-tanto-bien",
+   "g": "Ranchera y mariachi",
+   "t": "Me Hace Tanto Bien",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "julieta-venegas--lento",
+   "g": "Pop en español",
+   "t": "Lento",
+   "a": "Julieta Venegas"
+  },
+  {
+   "id": "alejandro-fernandez--que-voy-a-hacer-con-mi-amor",
+   "g": "Ranchera y mariachi",
+   "t": "Qué Voy a Hacer Con Mi Amor",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "elefante--durmiendo-con-la-luna",
+   "g": "Rock en español y ska",
+   "t": "Durmiendo con la Luna",
+   "a": "Elefante"
+  },
+  {
+   "id": "costumbre--fantasia",
+   "g": "Norteño y regional",
+   "t": "Fantasia",
+   "a": "Costumbre"
+  },
+  {
+   "id": "banda-los-recoditos--mi-ultimo-deseo",
+   "g": "Banda",
+   "t": "Mi Último Deseo",
+   "a": "Banda Los Recoditos"
+  },
+  {
+   "id": "camila--mientes",
+   "g": "Pop en español",
+   "t": "Mientes",
+   "a": "Camila"
+  },
+  {
+   "id": "sin-bandera--mientes-tan-bien",
+   "g": "Baladas románticas",
+   "t": "Mientes Tan Bien",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "elefante--de-la-noche-a-la-manana",
+   "g": "Rock en español y ska",
+   "t": "De la Noche a la Mañana",
+   "a": "Elefante"
+  },
+  {
+   "id": "carin-leon--lado-fragil",
+   "g": "Norteño y regional",
+   "t": "Lado Frágil",
+   "a": "Carín León",
+   "x": 2
+  },
+  {
+   "id": "el-chapo-de-sinaloa--le-hace-falta-un-beso",
+   "g": "Banda",
+   "t": "Le Hace Falta Un Beso",
+   "a": "El Chapo De Sinaloa"
+  },
+  {
+   "id": "el-bebeto--seremos",
+   "g": "Banda",
+   "t": "Seremos",
+   "a": "El Bebeto"
+  },
+  {
+   "id": "alejandro-sanz--y-solo-se-me-ocurre-amarte",
+   "g": "Pop en español",
+   "t": "Y sólo se me ocurre amarte",
+   "a": "Alejandro Sanz"
+  },
+  {
+   "id": "elefante--sabor-a-chocolate",
+   "g": "Rock en español y ska",
+   "t": "Sabor a Chocolate",
+   "a": "Elefante"
+  },
+  {
+   "id": "camila--coleccionista-de-canciones",
+   "g": "Pop en español",
+   "t": "Coleccionista de Canciones",
+   "a": "Camila"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno-banda--cuando-te-ame",
+   "g": "Banda",
+   "t": "Cuando Te Ame",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "carin-leon--me-esta-doliendo",
+   "g": "Norteño y regional",
+   "t": "Me Está Doliendo",
+   "a": "Carín León",
+   "c": "Alejandro Fernández"
+  },
+  {
+   "id": "cartel-de-santa--culon-culito",
+   "g": "Urbano y pop latino",
+   "t": "Culón Culito",
+   "a": "Cartel De Santa",
+   "x": 2
+  },
+  {
+   "id": "carin-leon--lamentablemente",
+   "g": "Norteño y regional",
+   "t": "Lamentablemente",
+   "a": "Carín León",
+   "c": "Pepe Aguilar"
+  },
+  {
+   "id": "pepe-aguilar--miedo",
+   "g": "Ranchera y mariachi",
+   "t": "Miedo",
+   "a": "Pepe Aguilar"
+  },
+  {
+   "id": "los-amigos-invisibles--la-que-me-gusta",
+   "g": "Rock en español y ska",
+   "t": "La Que Me Gusta",
+   "a": "Los Amigos Invisibles"
+  },
+  {
+   "id": "cafe-tacvba--las-flores",
+   "g": "Rock en español y ska",
+   "t": "Las flores",
+   "a": "Café Tacvba"
+  },
+  {
+   "id": "cartel-de-santa--desde-cuando",
+   "g": "Urbano y pop latino",
+   "t": "Desde Cuándo",
+   "a": "Cartel De Santa",
+   "x": 2
+  },
+  {
+   "id": "mana--mariposa-traicionera",
+   "g": "Rock en español y ska",
+   "t": "Mariposa Traicionera",
+   "a": "Maná"
+  },
+  {
+   "id": "alejandro-fernandez--no-lo-beses",
+   "g": "Ranchera y mariachi",
+   "t": "No Lo Beses",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "kalimba--tocando-fondo",
+   "g": "Pop en español",
+   "t": "Tocando Fondo",
+   "a": "Kalimba"
+  },
+  {
+   "id": "maldita-vecindad-y-los-hijos-del-5to-patio--pachuco",
+   "g": "Rock en español y ska",
+   "t": "Pachuco",
+   "a": "Maldita Vecindad Y Los Hijos Del 5to. Patio"
+  },
+  {
+   "id": "bunbury--aunque-no-sea-conmigo",
+   "g": "Rock en español y ska",
+   "t": "Aunque no sea conmigo",
+   "a": "Bunbury",
+   "c": "Andrés Calamaro"
+  },
+  {
+   "id": "alejandro-fernandez--te-voy-a-perder",
+   "g": "Ranchera y mariachi",
+   "t": "Te Voy a Perder",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "molotov--rastaman-dita",
+   "g": "Rock en español y ska",
+   "t": "Rastaman- Dita",
+   "a": "Molotov"
+  },
+  {
+   "id": "el-gran-silencio--dormir-sonando",
+   "g": "Rock en español y ska",
+   "t": "Dormir Soñando",
+   "a": "El Gran Silencio"
+  },
+  {
+   "id": "intocable--dejame-amarte",
+   "g": "Norteño y regional",
+   "t": "Déjame Amarte",
+   "a": "Intocable"
+  },
+  {
+   "id": "fobia--el-microbito",
+   "g": "Rock en español y ska",
+   "t": "El Microbito",
+   "a": "Fobia"
+  },
+  {
+   "id": "cuca--el-son-del-dolor",
+   "g": "Rock en español y ska",
+   "t": "El Son del Dolor",
+   "a": "Cuca"
+  },
+  {
+   "id": "solido--hasta-la-cima-del-cielo",
+   "g": "Norteño y regional",
+   "t": "Hasta La Cima Del Cielo",
+   "a": "Solido"
+  },
+  {
+   "id": "la-gusana-ciega--tornasol-vuelves-a-ser",
+   "g": "Rock en español y ska",
+   "t": "Tornasol (Vuelves a Ser)",
+   "a": "La Gusana Ciega"
+  },
+  {
+   "id": "luis-angel-el-flaco--mi-eterno-amor-secreto",
+   "g": "Banda",
+   "t": "Mi Eterno Amor Secreto",
+   "a": "Luis Angel \"El Flaco\""
+  },
+  {
+   "id": "la-firma--lo-mejor-de-mi-vida",
+   "g": "Grupero",
+   "t": "Lo Mejor de Mi Vida",
+   "a": "La Firma"
+  },
+  {
+   "id": "el-plan--para-ti-con-amor",
+   "g": "Grupero",
+   "t": "Para Ti Con Amor",
+   "a": "El Plan"
+  },
+  {
+   "id": "aterciopelados--florecita-rockera",
+   "g": "Rock en español y ska",
+   "t": "Florecita Rockera",
+   "a": "Aterciopelados"
+  },
+  {
+   "id": "jumbo--siento-que",
+   "g": "Rock en español y ska",
+   "t": "Siento Que...",
+   "a": "Jumbo"
+  },
+  {
+   "id": "pepe-aguilar--cuidamela-bien",
+   "g": "Ranchera y mariachi",
+   "t": "Cuídamela Bien",
+   "a": "Pepe Aguilar",
+   "x": 2
+  },
+  {
+   "id": "la-leyenda--mas-fuerte-que-hercules",
+   "g": "Norteño y regional",
+   "t": "Mas fuerte que Hercules",
+   "a": "La Leyenda"
+  },
+  {
+   "id": "conjunto-oro--vete-a-buscar-aquel",
+   "g": "Norteño y regional",
+   "t": "Vete a Buscar Aquel",
+   "a": "Conjunto Oro"
+  },
+  {
+   "id": "genitallica--ya-nada-es-igual",
+   "g": "Rock en español y ska",
+   "t": "Ya Nada Es Igual",
+   "a": "Genitallica"
+  },
+  {
+   "id": "maria-jose--cosas-del-amor",
+   "g": "Pop en español",
+   "t": "Cosas del Amor",
+   "a": "María José",
+   "c": "Edith Márquez"
+  },
+  {
+   "id": "big-circo--yo-no-fui",
+   "g": "Norteño y regional",
+   "t": "Yo No Fui",
+   "a": "Big Circo"
+  },
+  {
+   "id": "jumbo--cada-vez-que-me-voy",
+   "g": "Rock en español y ska",
+   "t": "Cada Vez Que Me Voy",
+   "a": "Jumbo"
+  },
+  {
+   "id": "genitallica--borracho",
+   "g": "Rock en español y ska",
+   "t": "Borracho",
+   "a": "Genitallica"
+  },
+  {
+   "id": "genitallica--no-tengo-amigos",
+   "g": "Rock en español y ska",
+   "t": "No Tengo Amigos",
+   "a": "Genitallica"
+  },
+  {
+   "id": "alejandro-fernandez--que-lastima",
+   "g": "Ranchera y mariachi",
+   "t": "Qué Lástima",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "nacha-pop--lucha-de-gigantes",
+   "g": "Rock en español y ska",
+   "t": "Lucha De Gigantes",
+   "a": "Nacha Pop"
+  },
+  {
+   "id": "alejandro-fernandez--si-tu-no-vuelves",
+   "g": "Ranchera y mariachi",
+   "t": "Si Tú No Vuelves",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "luis-alfonso-partida-el-yaki--dile-a-tu-orgullo-en-vivo",
+   "g": "Banda",
+   "t": "Dile A Tu Orgullo - En Vivo",
+   "a": "Luis Alfonso Partida El Yaki",
+   "c": "Grupo Firme"
+  },
+  {
+   "id": "eden-munoz--cosas-del-amor-en-vivo",
+   "g": "Norteño y regional",
+   "t": "Cosas del Amor - En Vivo",
+   "a": "Eden Muñoz"
+  },
+  {
+   "id": "franz-ferdinand--take-me-out",
+   "g": "Inglés",
+   "t": "Take Me Out",
+   "a": "Franz Ferdinand"
+  },
+  {
+   "id": "andres-calamaro--flaca",
+   "g": "Rock en español y ska",
+   "t": "Flaca",
+   "a": "Andrés Calamaro"
+  },
+  {
+   "id": "reyli-barba--amor-del-bueno",
+   "g": "Pop en español",
+   "t": "Amor del Bueno",
+   "a": "Reyli Barba"
+  },
+  {
+   "id": "mikel-erentxun--a-un-minuto-de-ti",
+   "g": "Rock en español y ska",
+   "t": "A un minuto de ti",
+   "a": "Mikel Erentxun"
+  },
+  {
+   "id": "remmy-valenzuela--mi-princesa",
+   "g": "Banda",
+   "t": "Mi Princesa",
+   "a": "Remmy Valenzuela"
+  },
+  {
+   "id": "camilo--la-mitad",
+   "g": "Pop en español",
+   "t": "La Mitad",
+   "a": "Camilo",
+   "c": "Christian Nodal"
+  },
+  {
+   "id": "frankie-valli--can-t-take-my-eyes-off-you",
+   "g": "Inglés",
+   "t": "Can't Take My Eyes off You",
+   "a": "Frankie Valli"
+  },
+  {
+   "id": "caifanes--aqui-no-es-asi",
+   "g": "Rock en español y ska",
+   "t": "Aquí No Es Así",
+   "a": "Caifanes"
+  },
+  {
+   "id": "valentin-elizalde--te-quiero-asi",
+   "g": "Banda",
+   "t": "Te Quiero Así",
+   "a": "Valentín Elizalde"
+  },
+  {
+   "id": "reik--creo-en-ti",
+   "g": "Baladas románticas",
+   "t": "Creo en Ti",
+   "a": "Reik"
+  },
+  {
+   "id": "enrique-iglesias--experiencia-religiosa",
+   "g": "Pop en español",
+   "t": "Experiencia Religiosa",
+   "a": "Enrique Iglesias"
+  },
+  {
+   "id": "camila--besame",
+   "g": "Pop en español",
+   "t": "Bésame",
+   "a": "Camila"
+  },
+  {
+   "id": "los-caligaris--razon",
+   "g": "Rock en español y ska",
+   "t": "Razón",
+   "a": "Los Caligaris"
+  },
+  {
+   "id": "yami-safdie--en-otra-vida-con-carin-leon",
+   "g": "Banda",
+   "t": "En Otra Vida - Con Carin Leon",
+   "a": "Yami Safdie",
+   "c": "Lasso, Carín León"
+  },
+  {
+   "id": "reik--que-vida-la-mia",
+   "g": "Baladas románticas",
+   "t": "Qué Vida la Mía",
+   "a": "Reik"
+  },
+  {
+   "id": "panteon-rococo--la-carencia",
+   "g": "Rock en español y ska",
+   "t": "La Carencia",
+   "a": "Panteon Rococo"
+  },
+  {
+   "id": "elefante--mentirosa",
+   "g": "Rock en español y ska",
+   "t": "Mentirosa",
+   "a": "Elefante"
+  },
+  {
+   "id": "mana--te-llore-un-rio",
+   "g": "Rock en español y ska",
+   "t": "Te Lloré Un Río",
+   "a": "Maná"
+  },
+  {
+   "id": "motel--dime-ven",
+   "g": "Rock en español y ska",
+   "t": "Dime Ven",
+   "a": "Motel"
+  },
+  {
+   "id": "enjambre--mania-cardiaca",
+   "g": "Rock en español y ska",
+   "t": "Manía Cardiaca",
+   "a": "Enjambre"
+  },
+  {
+   "id": "m-nia--manto-estelar",
+   "g": "Rock en español y ska",
+   "t": "Manto Estelar",
+   "a": "Mœnia"
+  },
+  {
+   "id": "pesado--te-quiero-te-amo",
+   "g": "Norteño y regional",
+   "t": "Te quiero, te amo",
+   "a": "Pesado"
+  },
+  {
+   "id": "fito-paez--el-amor-despues-del-amor",
+   "g": "Rock en español y ska",
+   "t": "El amor después del amor",
+   "a": "Fito Paez"
+  },
+  {
+   "id": "celso-pina--aunque-no-sea-conmigo-feat-cafe-tacvba",
+   "g": "Cumbia",
+   "t": "Aunque no sea conmigo (feat. Café Tacvba)",
+   "a": "Celso Piña",
+   "c": "Café Tacvba"
+  },
+  {
+   "id": "panteon-rococo--esta-noche",
+   "g": "Rock en español y ska",
+   "t": "Esta Noche",
+   "a": "Panteon Rococo"
+  },
+  {
+   "id": "molotov--puto",
+   "g": "Rock en español y ska",
+   "t": "Puto",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "motel--lejos-estamos-mejor",
+   "g": "Rock en español y ska",
+   "t": "Lejos Estamos Mejor",
+   "a": "Motel"
+  },
+  {
+   "id": "molotov--hit-me",
+   "g": "Rock en español y ska",
+   "t": "Hit Me",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "salon-victoria--sol-de-medianoche",
+   "g": "Rock en español y ska",
+   "t": "Sol de Medianoche",
+   "a": "Salon Victoria"
+  },
+  {
+   "id": "molotov--yofo",
+   "g": "Rock en español y ska",
+   "t": "Yofo",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "inspector--sin-rencor",
+   "g": "Rock en español y ska",
+   "t": "Sin Rencor",
+   "a": "Inspector"
+  },
+  {
+   "id": "molotov--here-we-kum",
+   "g": "Rock en español y ska",
+   "t": "Here We Kum",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "los-rabanes--senorita-a-mi-me-gusta-su-style",
+   "g": "Rock en español y ska",
+   "t": "Señorita a Mi Me Gusta Su Style",
+   "a": "Los Rabanes"
+  },
+  {
+   "id": "los-pericos--complicado-y-aturdido",
+   "g": "Rock en español y ska",
+   "t": "Complicado Y Aturdido",
+   "a": "Los Pericos"
+  },
+  {
+   "id": "genitallica--imagina",
+   "g": "Rock en español y ska",
+   "t": "Imagina",
+   "a": "Genitallica",
+   "x": 2
+  },
+  {
+   "id": "inspector--brindo-por-ti",
+   "g": "Rock en español y ska",
+   "t": "Brindo por ti",
+   "a": "Inspector"
+  },
+  {
+   "id": "renato-carosone--tu-vuo-fa-l-americano",
+   "g": "Tradicionales y fiestas",
+   "t": "Tu vuo' fa l'americano",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "fobia--2-corazones",
+   "g": "Rock en español y ska",
+   "t": "2 Corazones",
+   "a": "Fobia"
+  },
+  {
+   "id": "la-firma--cosas-del-amor",
+   "g": "Grupero",
+   "t": "Cosas del Amor",
+   "a": "La Firma"
+  },
+  {
+   "id": "plastilina-mosh--pinche-stereo-band",
+   "g": "Rock en español y ska",
+   "t": "Pinche Stereo Band",
+   "a": "Plastilina Mosh"
+  },
+  {
+   "id": "molotov--quitate-que-ma-sturbas-perra-arrabalera",
+   "g": "Rock en español y ska",
+   "t": "Quitate Que Ma'sturbas ( Perra Arrabalera)",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--guacala-que-rico",
+   "g": "Rock en español y ska",
+   "t": "Guacala Que Rico",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--quien-se-enoja-pierde",
+   "g": "Rock en español y ska",
+   "t": "Quién Se Enoja Pierde",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "zurdok--azul-oscuro",
+   "g": "Rock en español y ska",
+   "t": "Azul Oscuro",
+   "a": "Zurdok"
+  },
+  {
+   "id": "los-autenticos-decadentes--enciendan-los-parlantes",
+   "g": "Rock en español y ska",
+   "t": "Enciendan los Parlantes",
+   "a": "Los Auténticos Decadentes"
+  },
+  {
+   "id": "molotov--animo-delincuencia",
+   "g": "Rock en español y ska",
+   "t": "Ánimo Delincuencia",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "maskatesta--tu-que-pediras",
+   "g": "Rock en español y ska",
+   "t": "Tu Que Pediras",
+   "a": "Maskatesta"
+  },
+  {
+   "id": "cafe-tacvba--un-par-de-lugares",
+   "g": "Rock en español y ska",
+   "t": "Un Par de Lugares",
+   "a": "Café Tacvba"
+  },
+  {
+   "id": "molotov--sentido-comun",
+   "g": "Rock en español y ska",
+   "t": "Sentido Comun",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--no-deje-que",
+   "g": "Rock en español y ska",
+   "t": "No Deje Que",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--huidos-needs-no-education",
+   "g": "Rock en español y ska",
+   "t": "Huidos Needs No Education",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--girls-singing",
+   "g": "Rock en español y ska",
+   "t": "Girls Singing",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "inspector--me-estoy-enamorando",
+   "g": "Rock en español y ska",
+   "t": "Me Estoy Enamorando",
+   "a": "Inspector"
+  },
+  {
+   "id": "inspector--osito-dormilon-feat-tony-hernandez-el-gran-silencio",
+   "g": "Rock en español y ska",
+   "t": "Osito Dormilón (feat. Tony Hernandez El Gran Silencio)",
+   "a": "Inspector",
+   "c": "Tony Hernández El Gran Silencio"
+  },
+  {
+   "id": "cartel-de-santa--los-mensajes-del-whatsapp",
+   "g": "Urbano y pop latino",
+   "t": "Los Mensajes del Whatsapp",
+   "a": "Cartel De Santa",
+   "x": 2
+  },
+  {
+   "id": "grupo-marrano--lesbian-show",
+   "g": "Grupero",
+   "t": "Lesbian Show",
+   "a": "Grupo Marrano",
+   "x": 2
+  },
+  {
+   "id": "akwid--como-cuando-y-donde",
+   "g": "Urbano y pop latino",
+   "t": "Como, Cuando y Donde",
+   "a": "Akwid"
+  },
+  {
+   "id": "nana-pancha--nada-que-perder",
+   "g": "Rock en español y ska",
+   "t": "Nada Que Perder",
+   "a": "Nana Pancha"
+  },
+  {
+   "id": "los-estramboticos--la-cerveza-y-dolor",
+   "g": "Rock en español y ska",
+   "t": "La Cerveza Y Dolor",
+   "a": "Los Estramboticos"
+  },
+  {
+   "id": "cartel-de-santa--es-de-ley-feat-draw",
+   "g": "Urbano y pop latino",
+   "t": "Es de Ley (feat. Draw)",
+   "a": "Cartel De Santa",
+   "c": "Draw",
+   "x": 2
+  },
+  {
+   "id": "duelo--sonrie",
+   "g": "Norteño y regional",
+   "t": "Sonrie",
+   "a": "Duelo"
+  },
+  {
+   "id": "a-band-of-bitches--noreste-caliente",
+   "g": "Rock en español y ska",
+   "t": "Noreste Caliente",
+   "a": "A Band of Bitches",
+   "x": 2
+  },
+  {
+   "id": "los-impacientes--tu-olvido",
+   "g": "Rock en español y ska",
+   "t": "Tu Olvido",
+   "a": "Los Impacientes"
+  },
+  {
+   "id": "costera--me-quitas-el-aire",
+   "g": "Rock en español y ska",
+   "t": "Me Quitas El Aire",
+   "a": "Costera"
+  },
+  {
+   "id": "la-gusana-ciega--ella-estrella",
+   "g": "Rock en español y ska",
+   "t": "Ella Estrella",
+   "a": "La Gusana Ciega"
+  },
+  {
+   "id": "mano-negra--senor-matanza",
+   "g": "Rock en español y ska",
+   "t": "Senor Matanza",
+   "a": "Mano Negra"
+  },
+  {
+   "id": "pxndx--cita-en-el-quirofano",
+   "g": "Rock en español y ska",
+   "t": "Cita en el Quirófano",
+   "a": "PXNDX"
+  },
+  {
+   "id": "hombres-g--lo-noto-remaster-2015",
+   "g": "Pop en español",
+   "t": "Lo noto - Remaster 2015",
+   "a": "Hombres G"
+  },
+  {
+   "id": "bunbury--la-chispa-adecuada-feat-leon-larregui-mtv-unplugged",
+   "g": "Rock en español y ska",
+   "t": "La chispa adecuada (feat. León Larregui) - MTV Unplugged",
+   "a": "Bunbury",
+   "c": "León Larregui"
+  },
+  {
+   "id": "molotov--rap-soda-y-bohemia-en-vivo-desde-rusia-2010",
+   "g": "Rock en español y ska",
+   "t": "Rap, Soda Y Bohemia - En Vivo Desde Rusia/2010",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--chinga-tu-madre-en-vivo-desde-rusia-2010",
+   "g": "Rock en español y ska",
+   "t": "Chinga Tu Madre - En Vivo Desde Rusia/2010",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--mas-vale-cholo-en-vivo-desde-rusia-2010",
+   "g": "Rock en español y ska",
+   "t": "Mas Vale Cholo - En Vivo Desde Rusia/2010",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "gorillaz--feel-good-inc",
+   "g": "Inglés",
+   "t": "Feel Good Inc.",
+   "a": "Gorillaz",
+   "c": "De La Soul"
+  },
+  {
+   "id": "system-of-a-down--chop-suey",
+   "g": "Rock en español y ska",
+   "t": "Chop Suey!",
+   "a": "System Of A Down"
+  },
+  {
+   "id": "system-of-a-down--toxicity",
+   "g": "Rock en español y ska",
+   "t": "Toxicity",
+   "a": "System Of A Down"
+  },
+  {
+   "id": "skillet--monster",
+   "g": "Rock en español y ska",
+   "t": "Monster",
+   "a": "Skillet"
+  },
+  {
+   "id": "carin-leon--desde-que-te-tengo",
+   "g": "Norteño y regional",
+   "t": "Desde Que Te Tengo",
+   "a": "Carín León"
+  },
+  {
+   "id": "grupo-firme--en-tu-perra-vida",
+   "g": "Grupero",
+   "t": "En Tu Perra Vida",
+   "a": "Grupo Firme",
+   "c": "Lenin Ramírez",
+   "x": 2
+  },
+  {
+   "id": "starset--my-demons",
+   "g": "Inglés",
+   "t": "My Demons",
+   "a": "STARSET"
+  },
+  {
+   "id": "kany-garcia--te-lo-agradezco",
+   "g": "Pop en español",
+   "t": "Te Lo Agradezco",
+   "a": "Kany García",
+   "c": "Carín León"
+  },
+  {
+   "id": "carin-leon--alch-si",
+   "g": "Norteño y regional",
+   "t": "Alch Si",
+   "a": "Carín León",
+   "c": "Grupo Frontera"
+  },
+  {
+   "id": "luis-miguel--echame-a-mi-la-culpa",
+   "g": "Baladas románticas",
+   "t": "Échame a Mi La Culpa",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "alejandro-fernandez--hoy-tengo-ganas-de-ti",
+   "g": "Ranchera y mariachi",
+   "t": "Hoy Tengo Ganas De Ti",
+   "a": "Alejandro Fernández",
+   "c": "Christina Aguilera"
+  },
+  {
+   "id": "miguel-bose--si-tu-no-vuelves",
+   "g": "Pop en español",
+   "t": "Si tú no vuelves",
+   "a": "Miguel Bosé"
+  },
+  {
+   "id": "carin-leon--el-amor-de-mi-herida",
+   "g": "Norteño y regional",
+   "t": "El Amor De Mi Herida",
+   "a": "Carín León",
+   "x": 2
+  },
+  {
+   "id": "piso-21--pa-olvidarme-de-ella",
+   "g": "Urbano y pop latino",
+   "t": "Pa' Olvidarme De Ella",
+   "a": "Piso 21",
+   "c": "Christian Nodal",
+   "x": 2
+  },
+  {
+   "id": "luis-miguel--si-tu-te-atreves",
+   "g": "Baladas románticas",
+   "t": "Si tú te atreves",
+   "a": "Luis Miguel"
+  },
+  {
+   "id": "christian-nodal--si-te-falta-alguien",
+   "g": "Norteño y regional",
+   "t": "Si Te Falta Alguien",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--me-deje-llevar",
+   "g": "Norteño y regional",
+   "t": "Me Dejé Llevar",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "juanes--gotas-de-agua-dulce",
+   "g": "Pop en español",
+   "t": "Gotas De Agua Dulce",
+   "a": "Juanes"
+  },
+  {
+   "id": "duelo--sentimientos-de-carton",
+   "g": "Norteño y regional",
+   "t": "Sentimientos De Cartón",
+   "a": "Duelo"
+  },
+  {
+   "id": "christian-nodal--te-falle",
+   "g": "Norteño y regional",
+   "t": "Te Fallé",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "julion-alvarez-y-su-norteno-banda--ni-lo-intentes",
+   "g": "Banda",
+   "t": "Ni Lo Intentes",
+   "a": "Julión Álvarez y su Norteño Banda"
+  },
+  {
+   "id": "christian-nodal--por-el-resto-de-tu-vida",
+   "g": "Norteño y regional",
+   "t": "Por el Resto de Tu Vida",
+   "a": "Christian Nodal",
+   "c": "TINI"
+  },
+  {
+   "id": "los-autenticos-decadentes--la-guitarra",
+   "g": "Rock en español y ska",
+   "t": "La Guitarra",
+   "a": "Los Auténticos Decadentes"
+  },
+  {
+   "id": "carin-leon--por-culpa-de-un-tercero",
+   "g": "Norteño y regional",
+   "t": "Por culpa de un tercero",
+   "a": "Carín León"
+  },
+  {
+   "id": "christian-nodal--nace-un-borracho",
+   "g": "Norteño y regional",
+   "t": "Nace Un Borracho",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "los-caligaris--quereme-asi",
+   "g": "Rock en español y ska",
+   "t": "Quereme Así",
+   "a": "Los Caligaris",
+   "c": "Jorge Serrano"
+  },
+  {
+   "id": "heavy-nopal--no-tengo-tiempo",
+   "g": "Rock en español y ska",
+   "t": "No Tengo Tiempo",
+   "a": "Heavy Nopal"
+  },
+  {
+   "id": "alejandro-fernandez--estuve",
+   "g": "Ranchera y mariachi",
+   "t": "Estuve",
+   "a": "Alejandro Fernández"
+  },
+  {
+   "id": "duelo--le-dije-al-corazon",
+   "g": "Norteño y regional",
+   "t": "Le Dije Al Corazón",
+   "a": "Duelo"
+  },
+  {
+   "id": "romeo-santos--me-extrano",
+   "g": "Salsa, tropical y bachata",
+   "t": "Me Extraño",
+   "a": "Romeo Santos",
+   "c": "Christian Nodal"
+  },
+  {
+   "id": "eden-munoz--lejos-estamos-mejor",
+   "g": "Norteño y regional",
+   "t": "Lejos Estamos Mejor",
+   "a": "Eden Muñoz"
+  },
+  {
+   "id": "the-beatles--drive-my-car-remastered-2009",
+   "g": "Inglés",
+   "t": "Drive My Car - Remastered 2009",
+   "a": "The Beatles"
+  },
+  {
+   "id": "christian-nodal--vas-a-querer-regresar",
+   "g": "Norteño y regional",
+   "t": "Vas A Querer Regresar",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "victimas-del-doctor-cerebro--el-esqueleto",
+   "g": "Rock en español y ska",
+   "t": "El Esqueleto",
+   "a": "Victimas Del Doctor Cerebro"
+  },
+  {
+   "id": "duelo--te-odio-y-te-amo",
+   "g": "Norteño y regional",
+   "t": "Te Odio Y Te Amo",
+   "a": "Duelo"
+  },
+  {
+   "id": "banda-ms-de-sergio-lizarraga--quien-pierde-mas",
+   "g": "Banda",
+   "t": "¿Quién Pierde Más?",
+   "a": "Banda MS de Sergio Lizárraga"
+  },
+  {
+   "id": "christian-nodal--quien-es-usted",
+   "g": "Norteño y regional",
+   "t": "¿Quién Es Usted?",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--un-cumbion-dolido",
+   "g": "Norteño y regional",
+   "t": "Un Cumbión Dolido",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "reik--poco",
+   "g": "Baladas románticas",
+   "t": "Poco",
+   "a": "Reik",
+   "c": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--te-voy-a-olvidar",
+   "g": "Norteño y regional",
+   "t": "Te Voy A Olvidar",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "carin-leon--cuando-la-vida-sea-trago",
+   "g": "Norteño y regional",
+   "t": "Cuando la vida sea trago",
+   "a": "Carín León",
+   "x": 2
+  },
+  {
+   "id": "duelo--un-hombre-con-suerte",
+   "g": "Norteño y regional",
+   "t": "Un Hombre Con Suerte",
+   "a": "Duelo"
+  },
+  {
+   "id": "duelo--quise",
+   "g": "Norteño y regional",
+   "t": "Quise",
+   "a": "Duelo"
+  },
+  {
+   "id": "christian-nodal--ame",
+   "g": "Norteño y regional",
+   "t": "Amé",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--si-usted-fuera-yo",
+   "g": "Norteño y regional",
+   "t": "Si Usted Fuera Yo",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--el-amigo",
+   "g": "Norteño y regional",
+   "t": "El Amigo",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--sabina",
+   "g": "Norteño y regional",
+   "t": "Sabina",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "jonaz--noreste-caliente",
+   "g": "Rock en español y ska",
+   "t": "Noreste Caliente",
+   "a": "Jonaz",
+   "x": 2
+  },
+  {
+   "id": "molotov--marciano-i-turned-into-a-martian",
+   "g": "Rock en español y ska",
+   "t": "Marciano (I Turned Into A Martian)",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "molotov--amateur-rock-me-amadeus",
+   "g": "Rock en español y ska",
+   "t": "Amateur (Rock Me Amadeus)",
+   "a": "Molotov",
+   "x": 2
+  },
+  {
+   "id": "alejandro-fernandez--mas-no-puedo",
+   "g": "Ranchera y mariachi",
+   "t": "Más No Puedo",
+   "a": "Alejandro Fernández",
+   "c": "Christian Nodal"
+  },
+  {
+   "id": "rio-roma--tu-me-gustas",
+   "g": "Baladas románticas",
+   "t": "Tú Me Gustas",
+   "a": "Río Roma",
+   "c": "Carín León"
+  },
+  {
+   "id": "juanes--tequila",
+   "g": "Pop en español",
+   "t": "Tequila",
+   "a": "Juanes",
+   "c": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--nada-nuevo",
+   "g": "Norteño y regional",
+   "t": "Nada Nuevo",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "calibre-50--ni-mandandote-a-hacer",
+   "g": "Norteño y regional",
+   "t": "Ni Mandándote A Hacer",
+   "a": "Calibre 50"
+  },
+  {
+   "id": "la-firma--con-la-intencion-de-lastimarme",
+   "g": "Grupero",
+   "t": "Con la intención de lastimarme",
+   "a": "La Firma"
+  },
+  {
+   "id": "molotov--parasito",
+   "g": "Rock en español y ska",
+   "t": "Parasito",
+   "a": "Molotov"
+  },
+  {
+   "id": "christian-nodal--ojala-fuera-cierto",
+   "g": "Norteño y regional",
+   "t": "Ojalá Fuera Cierto",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "christian-nodal--cazzualidades",
+   "g": "Norteño y regional",
+   "t": "Cazzualidades",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "intocable--perdedor",
+   "g": "Norteño y regional",
+   "t": "Perdedor",
+   "a": "Intocable"
+  },
+  {
+   "id": "pesado--humillate",
+   "g": "Norteño y regional",
+   "t": "Humíllate",
+   "a": "Pesado"
+  },
+  {
+   "id": "duelo--me-volvi-a-enamorar",
+   "g": "Norteño y regional",
+   "t": "Me Volví A Enamorar",
+   "a": "Duelo"
+  },
+  {
+   "id": "christian-nodal--ya-lo-se-que-tu-te-vas",
+   "g": "Norteño y regional",
+   "t": "Ya Lo Sé Que Tú Te Vas",
+   "a": "Christian Nodal"
+  },
+  {
+   "id": "intocable--vuelvo-a-creer-en-el-amor",
+   "g": "Norteño y regional",
+   "t": "Vuelvo A Creer En El Amor",
+   "a": "Intocable"
+  },
+  {
+   "id": "fievre-looka--bye-bye",
+   "g": "Grupero",
+   "t": "Bye Bye",
+   "a": "Fievre Looka"
+  },
+  {
+   "id": "jumbo--rockstar",
+   "g": "Rock en español y ska",
+   "t": "Rockstar",
+   "a": "Jumbo"
+  },
+  {
+   "id": "pesado--llego-el-amor",
+   "g": "Norteño y regional",
+   "t": "Llegó el amor",
+   "a": "Pesado"
+  },
+  {
+   "id": "intocable--el-poder-de-tus-manos",
+   "g": "Norteño y regional",
+   "t": "El Poder De Tus Manos",
+   "a": "Intocable"
+  },
+  {
+   "id": "sin-bandera--si-tu-no-vuelves",
+   "g": "Baladas románticas",
+   "t": "Si Tú No Vuelves",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "franco-escamilla--mi-abuelo",
+   "g": "Tradicionales y fiestas",
+   "t": "Mi Abuelo",
+   "a": "Franco Escamilla",
+   "x": 2
+  },
+  {
+   "id": "maskatesta--tabernero",
+   "g": "Rock en español y ska",
+   "t": "Tabernero",
+   "a": "Maskatesta"
+  },
+  {
+   "id": "renato-carosone--piccolisima-serenata",
+   "g": "Tradicionales y fiestas",
+   "t": "Piccolisima Serenata",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--mambo-italiano",
+   "g": "Tradicionales y fiestas",
+   "t": "Mambo Italiano",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "plastilina-mosh--shake-your-pubis",
+   "g": "Rock en español y ska",
+   "t": "Shake Your Pubis",
+   "a": "Plastilina Mosh"
+  },
+  {
+   "id": "genitallica--monster",
+   "g": "Rock en español y ska",
+   "t": "Monster",
+   "a": "Genitallica"
+  },
+  {
+   "id": "carin-leon--que-mas-puedo-pedir-bonus-track",
+   "g": "Norteño y regional",
+   "t": "Qué Más Puedo Pedir - Bonus Track",
+   "a": "Carín León"
+  },
+  {
+   "id": "cartel-de-santa--si-te-vienen-a-contar",
+   "g": "Urbano y pop latino",
+   "t": "Si Te Vienen a Contar",
+   "a": "Cartel De Santa",
+   "x": 2
+  },
+  {
+   "id": "salon-victoria--si-tu-boquita-fuera",
+   "g": "Rock en español y ska",
+   "t": "Si Tu Boquita Fuera",
+   "a": "Salon Victoria"
+  },
+  {
+   "id": "renato-carosone--ehy-cumpari",
+   "g": "Tradicionales y fiestas",
+   "t": "Ehy, Cumpari!",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--blues",
+   "g": "Tradicionales y fiestas",
+   "t": "Blues",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--magic-moments",
+   "g": "Tradicionales y fiestas",
+   "t": "Magic Moments",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--rock-around-the-clock",
+   "g": "Tradicionales y fiestas",
+   "t": "Rock Around The Clock",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--io-mammeta-e-tu",
+   "g": "Tradicionales y fiestas",
+   "t": "Io, Mammeta E Tu",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "renato-carosone--e-spingole-frangese",
+   "g": "Tradicionales y fiestas",
+   "t": "'E Spingole Frangese",
+   "a": "Renato Carosone"
+  },
+  {
+   "id": "amaral--si-tu-no-vuelves",
+   "g": "Rock en español y ska",
+   "t": "Si Tú No Vuelves",
+   "a": "Amaral",
+   "c": "Chetes"
+  },
+  {
+   "id": "mana--se-me-olvido-otra-vez-unplugged-2020-remasterizado",
+   "g": "Rock en español y ska",
+   "t": "Se Me Olvidó Otra Vez - Unplugged; 2020 Remasterizado",
+   "a": "Maná"
+  },
+  {
+   "id": "carin-leon--si-tu-amor-no-vuelve-en-vivo",
+   "g": "Norteño y regional",
+   "t": "Si Tu Amor No Vuelve - En Vivo",
+   "a": "Carín León"
+  },
+  {
+   "id": "franco-de-vita--tu-de-que-vas",
+   "g": "Pop en español",
+   "t": "Tú de Qué Vas",
+   "a": "Franco De Vita"
+  },
+  {
+   "id": "juanes--nada-valgo-sin-tu-amor",
+   "g": "Pop en español",
+   "t": "Nada Valgo Sin Tu Amor",
+   "a": "Juanes"
+  },
+  {
+   "id": "m-nia--ni-tu-ni-nadie",
+   "g": "Rock en español y ska",
+   "t": "Ni Tú Ni Nadie",
+   "a": "Mœnia"
+  },
+  {
+   "id": "nek--laura-no-esta",
+   "g": "Rock en español y ska",
+   "t": "Laura no està",
+   "a": "Nek"
+  },
+  {
+   "id": "chayanne--y-tu-te-vas",
+   "g": "Pop en español",
+   "t": "Y Tú Te Vas",
+   "a": "Chayanne"
+  },
+  {
+   "id": "babasonicos--el-colmo",
+   "g": "Rock en español y ska",
+   "t": "El Colmo",
+   "a": "Babasonicos"
+  },
+  {
+   "id": "aleks-syntek--por-volverte-a-ver",
+   "g": "Pop en español",
+   "t": "Por Volverte A Ver",
+   "a": "Aleks Syntek"
+  },
+  {
+   "id": "tiziano-ferro--tardes-negras",
+   "g": "Tradicionales y fiestas",
+   "t": "Tardes Negras",
+   "a": "Tiziano Ferro"
+  },
+  {
+   "id": "tranzas--un-nuevo-amor",
+   "g": "Pop en español",
+   "t": "Un Nuevo Amor",
+   "a": "Tranzas"
+  },
+  {
+   "id": "la-oreja-de-van-gogh--la-playa",
+   "g": "Pop en español",
+   "t": "La Playa",
+   "a": "La Oreja de Van Gogh"
+  },
+  {
+   "id": "big-boy--mis-ojos-lloran-por-ti",
+   "g": "Urbano y pop latino",
+   "t": "Mis Ojos Lloran Por Ti",
+   "a": "Big Boy",
+   "c": "Angel Lopez"
+  },
+  {
+   "id": "ricardo-arjona--fuiste-tu",
+   "g": "Pop en español",
+   "t": "Fuiste Tú",
+   "a": "Ricardo Arjona",
+   "c": "Gaby Moreno"
+  },
+  {
+   "id": "espinoza-paz--el-proximo-viernes",
+   "g": "Banda",
+   "t": "El Próximo Viernes",
+   "a": "Espinoza Paz"
+  },
+  {
+   "id": "elefante--angel",
+   "g": "Rock en español y ska",
+   "t": "Ángel",
+   "a": "Elefante"
+  },
+  {
+   "id": "aleks-syntek--duele-el-amor",
+   "g": "Pop en español",
+   "t": "Duele El Amor",
+   "a": "Aleks Syntek",
+   "c": "Ana Torroja"
+  },
+  {
+   "id": "la-quinta-estacion--algo-mas",
+   "g": "Pop en español",
+   "t": "Algo Más",
+   "a": "La Quinta Estacion"
+  },
+  {
+   "id": "cristian-castro--no-podras",
+   "g": "Baladas románticas",
+   "t": "No Podras",
+   "a": "Cristian Castro"
+  },
+  {
+   "id": "reik--yo-quisiera",
+   "g": "Baladas románticas",
+   "t": "Yo Quisiera",
+   "a": "Reik"
+  },
+  {
+   "id": "alex-ubago--aunque-no-te-pueda-ver",
+   "g": "Pop en español",
+   "t": "Aunque no te pueda ver",
+   "a": "Alex Ubago"
+  },
+  {
+   "id": "la-arrolladora-banda-el-limon-de-rene-camacho--cabecita-dura",
+   "g": "Banda",
+   "t": "Cabecita Dura",
+   "a": "La Arrolladora Banda El Limón De Rene Camacho"
+  },
+  {
+   "id": "juanes--fotografia",
+   "g": "Pop en español",
+   "t": "Fotografía",
+   "a": "Juanes",
+   "c": "Nelly Furtado"
+  },
+  {
+   "id": "miguel-bose--morena-mia",
+   "g": "Pop en español",
+   "t": "Morena mía",
+   "a": "Miguel Bosé"
+  },
+  {
+   "id": "julieta-venegas--andar-conmigo",
+   "g": "Pop en español",
+   "t": "Andar Conmigo",
+   "a": "Julieta Venegas"
+  },
+  {
+   "id": "jesse-joy--espacio-sideral",
+   "g": "Baladas románticas",
+   "t": "Espacio sideral",
+   "a": "Jesse & Joy"
+  },
+  {
+   "id": "juanes--volverte-a-ver",
+   "g": "Pop en español",
+   "t": "Volverte A Ver",
+   "a": "Juanes"
+  },
+  {
+   "id": "sandoval--a-quien-tu-decidiste-amar",
+   "g": "Pop en español",
+   "t": "A quien tú decidiste amar",
+   "a": "Sandoval"
+  },
+  {
+   "id": "gustavo-cerati--crimen",
+   "g": "Rock en español y ska",
+   "t": "Crimen",
+   "a": "Gustavo Cerati"
+  },
+  {
+   "id": "banda-el-recodo--y-llegaste-tu",
+   "g": "Banda",
+   "t": "Y Llegaste Tú",
+   "a": "Banda El Recodo"
+  },
+  {
+   "id": "gerardo-ortiz--mujer-de-piedra",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Mujer De Piedra",
+   "a": "Gerardo Ortiz"
+  },
+  {
+   "id": "belanova--por-ti",
+   "g": "Pop en español",
+   "t": "Por Ti",
+   "a": "Belanova"
+  },
+  {
+   "id": "zoe--nada",
+   "g": "Rock en español y ska",
+   "t": "Nada",
+   "a": "Zoé",
+   "c": "Bunbury"
+  },
+  {
+   "id": "babasonicos--putita",
+   "g": "Rock en español y ska",
+   "t": "Putita",
+   "a": "Babasonicos"
+  },
+  {
+   "id": "babasonicos--el-loco",
+   "g": "Rock en español y ska",
+   "t": "El Loco",
+   "a": "Babasonicos"
+  },
+  {
+   "id": "julieta-venegas--algo-esta-cambiando",
+   "g": "Pop en español",
+   "t": "Algo Está Cambiando",
+   "a": "Julieta Venegas"
+  },
+  {
+   "id": "los-amigos-invisibles--mentiras",
+   "g": "Rock en español y ska",
+   "t": "Mentiras",
+   "a": "Los Amigos Invisibles"
+  },
+  {
+   "id": "reyli-barba--desde-que-llegaste",
+   "g": "Pop en español",
+   "t": "Desde Que Llegaste",
+   "a": "Reyli Barba"
+  },
+  {
+   "id": "onda-vaselina--te-quiero-tanto-tanto",
+   "g": "Pop en español",
+   "t": "Te Quiero Tanto, Tanto",
+   "a": "Onda Vaselina"
+  },
+  {
+   "id": "mana--vivir-sin-aire",
+   "g": "Rock en español y ska",
+   "t": "Vivir Sin Aire",
+   "a": "Maná"
+  },
+  {
+   "id": "kalimba--no-me-quiero-enamorar",
+   "g": "Pop en español",
+   "t": "No Me Quiero Enamorar",
+   "a": "Kalimba"
+  },
+  {
+   "id": "tranzas--mori",
+   "g": "Pop en español",
+   "t": "Morí",
+   "a": "Tranzas"
+  },
+  {
+   "id": "volovan--monitor",
+   "g": "Rock en español y ska",
+   "t": "Monitor",
+   "a": "Volován"
+  },
+  {
+   "id": "alex-ubago--sin-miedo-a-nada-feat-amaia-montero",
+   "g": "Pop en español",
+   "t": "Sin miedo a nada (feat. Amaia Montero)",
+   "a": "Alex Ubago",
+   "c": "Amaia Montero"
+  },
+  {
+   "id": "sin-bandera--si-tu-no-estas",
+   "g": "Baladas románticas",
+   "t": "Si Tú No Estás",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "el-gran-silencio--circulo-de-amor",
+   "g": "Rock en español y ska",
+   "t": "Círculo De Amor",
+   "a": "El Gran Silencio"
+  },
+  {
+   "id": "sin-bandera--entra-en-mi-vida",
+   "g": "Baladas románticas",
+   "t": "Entra en Mi Vida",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "mana--eres-mi-religion",
+   "g": "Rock en español y ska",
+   "t": "Eres Mi Religión",
+   "a": "Maná"
+  },
+  {
+   "id": "fobia--veneno-vil",
+   "g": "Rock en español y ska",
+   "t": "Veneno Vil",
+   "a": "Fobia"
+  },
+  {
+   "id": "inspector--como-un-sol",
+   "g": "Rock en español y ska",
+   "t": "Como Un Sol",
+   "a": "Inspector"
+  },
+  {
+   "id": "sin-bandera--sirena",
+   "g": "Baladas románticas",
+   "t": "Sirena",
+   "a": "Sin Bandera"
+  },
+  {
+   "id": "kinky--soun-tha-mi-primer-amor-remastered",
+   "g": "Rock en español y ska",
+   "t": "Soun Tha Mi Primer Amor - Remastered",
+   "a": "Kinky"
+  },
+  {
+   "id": "aleks-syntek--sexo-pudor-y-lagrimas",
+   "g": "Pop en español",
+   "t": "Sexo Pudor Y Lágrimas",
+   "a": "Aleks Syntek"
+  },
+  {
+   "id": "elefante--la-que-se-fue",
+   "g": "Rock en español y ska",
+   "t": "La Que Se Fue",
+   "a": "Elefante"
+  },
+  {
+   "id": "genitallica--mi-vida-no-vale-nada",
+   "g": "Rock en español y ska",
+   "t": "Mi Vida No Vale Nada",
+   "a": "Genitallica"
+  },
+  {
+   "id": "franco-de-vita--tan-solo-tu-feat-alejandra-guzman-franco-de-vita-en-primera-fila",
+   "g": "Pop en español",
+   "t": "Tan Sólo Tú (feat. Alejandra Guzmán) - Franco De Vita en Primera Fila",
+   "a": "Franco De Vita",
+   "c": "Alejandra Guzman"
+  },
+  {
+   "id": "panteon-rococo--fugaz-feat-ruben-albarran-en-vivo",
+   "g": "Rock en español y ska",
+   "t": "Fugaz (feat. Rubén Albarrán) - En Vivo",
+   "a": "Panteon Rococo",
+   "c": "Rubén Albarrán"
+  },
+  {
+   "id": "djo--end-of-beginning",
+   "g": "Inglés",
+   "t": "End of Beginning",
+   "a": "Djo"
+  },
+  {
+   "id": "the-neighbourhood--sweater-weather",
+   "g": "Inglés",
+   "t": "Sweater Weather",
+   "a": "The Neighbourhood"
+  },
+  {
+   "id": "john-lennon--happy-xmas-war-is-over-remastered-2010",
+   "g": "Tradicionales y fiestas",
+   "t": "Happy Xmas (War Is Over) - Remastered 2010",
+   "a": "John Lennon",
+   "c": "Yoko Ono"
+  },
+  {
+   "id": "bruno-mars--locked-out-of-heaven",
+   "g": "Inglés",
+   "t": "Locked out of Heaven",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "bruno-mars--that-s-what-i-like",
+   "g": "Inglés",
+   "t": "That's What I Like",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "mazzy-star--fade-into-you",
+   "g": "Inglés",
+   "t": "Fade Into You",
+   "a": "Mazzy Star"
+  },
+  {
+   "id": "the-marias--no-one-noticed",
+   "g": "Inglés",
+   "t": "No One Noticed",
+   "a": "The Marías"
+  },
+  {
+   "id": "bruno-mars--when-i-was-your-man",
+   "g": "Inglés",
+   "t": "When I Was Your Man",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "kings-of-leon--sex-on-fire",
+   "g": "Inglés",
+   "t": "Sex on Fire",
+   "a": "Kings of Leon"
+  },
+  {
+   "id": "steve-lacy--dark-red",
+   "g": "Inglés",
+   "t": "Dark Red",
+   "a": "Steve Lacy"
+  },
+  {
+   "id": "the-white-stripes--seven-nation-army",
+   "g": "Inglés",
+   "t": "Seven Nation Army",
+   "a": "The White Stripes"
+  },
+  {
+   "id": "bruno-mars--24k-magic",
+   "g": "Inglés",
+   "t": "24K Magic",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "the-killers--somebody-told-me",
+   "g": "Inglés",
+   "t": "Somebody Told Me",
+   "a": "The Killers"
+  },
+  {
+   "id": "gener8ion--storm-ii",
+   "g": "Inglés",
+   "t": "STORM II",
+   "a": "GENER8ION",
+   "c": "Yung Lean",
+   "x": 2
+  },
+  {
+   "id": "cigarettes-after-sex--nothing-s-gonna-hurt-you-baby",
+   "g": "Inglés",
+   "t": "Nothing's Gonna Hurt You Baby",
+   "a": "Cigarettes After Sex"
+  },
+  {
+   "id": "bruno-mars--treasure",
+   "g": "Inglés",
+   "t": "Treasure",
+   "a": "Bruno Mars",
+   "x": 2
+  },
+  {
+   "id": "bruno-mars--the-lazy-song",
+   "g": "Inglés",
+   "t": "The Lazy Song",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "bruno-mars--versace-on-the-floor",
+   "g": "Inglés",
+   "t": "Versace on the Floor",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "radiohead--all-i-need",
+   "g": "Inglés",
+   "t": "All I Need",
+   "a": "Radiohead"
+  },
+  {
+   "id": "weezer--island-in-the-sun",
+   "g": "Inglés",
+   "t": "Island In The Sun",
+   "a": "Weezer"
+  },
+  {
+   "id": "portugal-the-man--feel-it-still",
+   "g": "Inglés",
+   "t": "Feel It Still",
+   "a": "Portugal. The Man"
+  },
+  {
+   "id": "bruno-mars--grenade",
+   "g": "Inglés",
+   "t": "Grenade",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "bruno-mars--just-the-way-you-are",
+   "g": "Inglés",
+   "t": "Just the Way You Are",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "bruno-mars--marry-you",
+   "g": "Inglés",
+   "t": "Marry You",
+   "a": "Bruno Mars"
+  },
+  {
+   "id": "manu-chao--me-gustas-tu",
+   "g": "Rock en español y ska",
+   "t": "Me Gustas Tu",
+   "a": "Manu Chao"
+  },
+  {
+   "id": "chezile--beanie",
+   "g": "Inglés",
+   "t": "Beanie",
+   "a": "Chezile"
+  },
+  {
+   "id": "muse--uprising",
+   "g": "Inglés",
+   "t": "Uprising",
+   "a": "Muse"
+  },
+  {
+   "id": "peter-bjorn-and-john--young-folks",
+   "g": "Inglés",
+   "t": "Young Folks",
+   "a": "Peter Bjorn and John"
+  },
+  {
+   "id": "vance-joy--riptide",
+   "g": "Inglés",
+   "t": "Riptide",
+   "a": "Vance Joy"
+  }
+ ]
+}
