@@ -16,5 +16,5 @@ export const CONFIG = {
 
   // Opcional: llave de YouTube Data API v3 para buscar el video de karaoke de cada canción.
   // Restríngela a tu dominio en Google Cloud. Sin llave, la pantalla te pide pegar el enlace una sola vez por canción.
-  youtubeApiKey: '',
+  youtubeApiKey: 'AIzaSyC6wM6KRxmUhCO4N-jyzNFosnAQRp7HOlY',
 };
