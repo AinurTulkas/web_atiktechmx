@@ -1,5 +1,5 @@
 import { CONFIG } from './config.js';
-import { createBackend, genKey, sha256hex } from './backend.js';
+import { createBackend, genKey, sha256hex, touchRoom, pruneRoomIfExpired } from './backend.js';
 import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, leaderboard, firstPositionOfPerson, pendingCount, songTonight, normName } from './queue.js';
 import { loadCatalog, searchCatalog, explicitLabel } from './catalog.js';
 import { unpackLines } from './lyrics.js';
@@ -94,28 +94,40 @@ function showCodeScreen(message) {
 
 async function enterRoom(code) {
   const meta = await S.backend.get('rooms/' + code + '/meta');
-  if (!meta) {
+  if (!meta || (await pruneRoomIfExpired(S.backend, code, meta))) {
     store.del('lastRoom');
-    return showCodeScreen('La sala ' + code + ' no existe o ya se cerró.');
+    return showCodeScreen(meta ? 'La sala ' + code + ' venció y se eliminó.' : 'La sala ' + code + ' no existe o ya se cerró.');
   }
+  S.isHost = false;
+  if (S.hostKey) {
+    const hash = await sha256hex(S.hostKey);
+    S.isHost = hash === meta.hostHash;
+    if (!S.isHost) toast('La clave de anfitrión no es válida.');
+  }
+  if (meta.closedAt && !S.isHost) {
+    store.del('lastRoom');
+    return showCodeScreen('La sala ' + code + ' ya se cerró. Solo el anfitrión puede reabrirla.');
+  }
+  // Reconectar extiende la vida de la sala 7 días; si estaba cerrada, el anfitrión la reabre.
+  await touchRoom(S.backend, code, { reopen: !!meta.closedAt });
+  if (meta.closedAt) toast('Sala ' + code + ' reabierta.');
   S.code = code;
   store.set('lastRoom', code);
   history.replaceState(null, '', '?sala=' + code + (S.hostKey ? '&host=' + encodeURIComponent(S.hostKey) : ''));
   $('roomTag').hidden = false;
   $('roomTag').textContent = 'Sala ' + code;
 
-  if (S.hostKey) {
-    const hash = await sha256hex(S.hostKey);
-    S.isHost = hash === meta.hostHash;
-    if (!S.isHost) toast('La clave de anfitrión no es válida.');
-  }
-
   const sub = (path, fn) => S.unsubs.push(S.backend.on(rp(path), fn));
   sub('meta', (v) => {
-    if (!v) {
-      toast('La sala se cerró.');
+    if (!v || v.closedAt) {
+      S.unsubs.forEach((u) => u && u());
+      S.unsubs = [];
+      S.code = null;
+      S.meta = null;
+      $('roomTag').hidden = true;
       store.del('lastRoom');
-      return showCodeScreen('La sala se cerró.');
+      toast('La sala se cerró.');
+      return showCodeScreen('La sala se cerró. Solo el anfitrión puede reabrirla.');
     }
     S.meta = v;
     S.settings = { ...DEFAULT_SETTINGS, ...(v.settings || {}) };

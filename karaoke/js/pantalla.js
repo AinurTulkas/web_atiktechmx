@@ -1,5 +1,5 @@
 import { CONFIG } from './config.js';
-import { createBackend, genRoomCode, genKey, sha256hex } from './backend.js';
+import { createBackend, genRoomCode, genKey, sha256hex, ROOM_TTL_MS, isRoomExpired, touchRoom, markRoomClosed, pruneRoomIfExpired } from './backend.js';
 import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, passPatch, canPass, leaderboard, duelMessage } from './queue.js';
 import { loadCatalog } from './catalog.js';
 import { fetchLyrics, packLines } from './lyrics.js';
@@ -89,10 +89,16 @@ function showStart() {
 
 async function createRoom() {
   let code = genRoomCode();
-  for (let i = 0; i < 6 && (await S.backend.get('rooms/' + code + '/meta')); i++) code = genRoomCode();
+  for (let i = 0; i < 6; i++) {
+    const existing = await S.backend.get('rooms/' + code + '/meta');
+    if (!existing) break;
+    if (await pruneRoomIfExpired(S.backend, code, existing)) break;
+    code = genRoomCode();
+  }
   const hostKey = genKey() + genKey();
   const hostHash = await sha256hex(hostKey);
-  await S.backend.set('rooms/' + code + '/meta', { createdAt: now(), hostHash, settings: DEFAULT_SETTINGS });
+  const at = now();
+  await S.backend.set('rooms/' + code + '/meta', { createdAt: at, lastSeenAt: at, expiresAt: at + ROOM_TTL_MS, hostHash, settings: DEFAULT_SETTINGS });
   store.set('host.' + code, hostKey);
   store.set('lastHostRoom', code);
   history.replaceState(null, '', '?sala=' + code);
@@ -102,16 +108,26 @@ async function createRoom() {
 
 async function openRoom(code) {
   const meta = await S.backend.get('rooms/' + code + '/meta');
-  if (!meta) {
-    toast('La sala ' + code + ' no existe.');
+  if (!meta || (await pruneRoomIfExpired(S.backend, code, meta))) {
+    if (store.get('lastHostRoom', null) === code) store.del('lastHostRoom');
+    toast(meta ? 'La sala ' + code + ' venció y se eliminó.' : 'La sala ' + code + ' no existe.');
     history.replaceState(null, '', location.pathname);
     showStart();
     return;
   }
+  S.hostKey = store.get('host.' + code, null);
+  S.isHost = !!S.hostKey && (await sha256hex(S.hostKey)) === meta.hostHash;
+  if (meta.closedAt && !S.isHost) {
+    toast('La sala ' + code + ' ya se cerró. Solo el anfitrión puede reabrirla.', 7000);
+    history.replaceState(null, '', location.pathname);
+    showStart();
+    return;
+  }
+  // Reconectar extiende la vida de la sala 7 días; si estaba cerrada, el anfitrión la reabre.
+  await touchRoom(S.backend, code, { reopen: !!meta.closedAt });
+  if (meta.closedAt) toast('Sala ' + code + ' reabierta. Ya puedes invitar gente con el mismo código.');
   if ($('dlgStart').open) $('dlgStart').close();
   S.code = code;
-  S.hostKey = store.get('host.' + code, null);
-  S.isHost = !!S.hostKey;
   store.set('lastHostRoom', code);
   if (!S.isHost) toast('Estás viendo la sala sin control: fue creada en otro dispositivo.', 7000);
 
@@ -125,6 +141,10 @@ async function openRoom(code) {
 
   const sub = (path, fn) => S.unsubs.push(S.backend.on(rp(path), fn));
   sub('meta', (v) => {
+    if (!v || v.closedAt) {
+      if (S.code) leaveRoomToStart(v ? 'La sala se cerró.' : 'La sala se eliminó.');
+      return;
+    }
     S.meta = v;
     S.settings = { ...DEFAULT_SETTINGS, ...((v && v.settings) || {}) };
     S.engine.live.setDifficulty(S.settings.difficulty);
@@ -964,13 +984,36 @@ async function openControl() {
 
 async function closeRoom() {
   if (!S.isHost) return;
-  if (!confirm('¿Cerrar la sala ' + S.code + '? Se borran la cola y el marcador.')) return;
+  if (!confirm('¿Cerrar la sala ' + S.code + '? Los invitados saldrán. La sala se conserva 7 días por si quieres reanudarla con el mismo código; después se elimina.')) return;
+  const code = S.code;
   S.unsubs.forEach((u) => u && u());
   S.unsubs = [];
-  await S.backend.remove(rp());
-  store.del('lastHostRoom');
-  store.del('host.' + S.code);
-  location.href = location.pathname;
+  await markRoomClosed(S.backend, code);
+  leaveRoomToStart('Sala ' + code + ' cerrada. Puedes reanudarla durante 7 días.');
+}
+
+/** Sale de la sala y regresa a la pantalla de inicio, sin recargar. */
+function leaveRoomToStart(message) {
+  S.unsubs.forEach((u) => u && u());
+  S.unsubs = [];
+  S.code = null;
+  S.meta = null;
+  S.people = {};
+  S.queue = {};
+  S.history = {};
+  S.state = { phase: 'idle' };
+  if ($('dlgSettings').open) $('dlgSettings').close();
+  $('roomChip').hidden = true;
+  $('peopleChip').hidden = true;
+  $('roomCode').textContent = '----';
+  $('roomUrl').textContent = '';
+  const qr = $('qr');
+  qr.getContext('2d').clearRect(0, 0, qr.width, qr.height);
+  document.title = 'Karaoke: pantalla';
+  history.replaceState(null, '', location.pathname);
+  renderAll();
+  showStart();
+  if (message) toast(message, 7000);
 }
 
 function wireUi() {

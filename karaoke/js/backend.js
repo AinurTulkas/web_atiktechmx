@@ -17,6 +17,48 @@ export function genKey() {
   return t + r;
 }
 
+// Vida de una sala: se conserva 7 días desde el último cierre o reconexión.
+// Al reconectar (o al reabrirla el anfitrión) el plazo se extiende otros 7 días.
+// Pasado el plazo, la sala se elimina al primer acceso o al reutilizarse su código.
+export const ROOM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+
+export function roomExpiresAt(meta) {
+  if (!meta) return null;
+  if (meta.expiresAt) return meta.expiresAt;
+  const base = meta.closedAt || meta.lastSeenAt || meta.createdAt;
+  return base ? base + ROOM_TTL_MS : null;
+}
+
+export function isRoomExpired(meta, at) {
+  const exp = roomExpiresAt(meta);
+  return exp !== null && at >= exp;
+}
+
+/** Extiende la vida de la sala 7 días desde ahora; con reopen también la reabre. */
+export async function touchRoom(backend, code, { reopen = false } = {}) {
+  const at = backend.now();
+  const patch = { lastSeenAt: at, expiresAt: at + ROOM_TTL_MS };
+  if (reopen) patch.closedAt = null;
+  await backend.update('rooms/' + code + '/meta', patch);
+  return patch;
+}
+
+/** Marca la sala como cerrada sin borrarla: se conserva 7 días para reanudarla. */
+export async function markRoomClosed(backend, code) {
+  const at = backend.now();
+  const patch = { closedAt: at, expiresAt: at + ROOM_TTL_MS };
+  await backend.update('rooms/' + code + '/meta', patch);
+  return patch;
+}
+
+/** Si la sala ya venció, la elimina. Devuelve true si la eliminó. */
+export async function pruneRoomIfExpired(backend, code, meta) {
+  const m = meta === undefined ? await backend.get('rooms/' + code + '/meta') : meta;
+  if (!m || !isRoomExpired(m, backend.now())) return false;
+  await backend.remove('rooms/' + code);
+  return true;
+}
+
 export function genRoomCode(len = 4) {
   let s = '';
   for (let i = 0; i < len; i++) s += ROOM_CHARS[Math.floor(Math.random() * ROOM_CHARS.length)];
