@@ -977,9 +977,11 @@ function vigenciaDe(post, ahora = new Date()) {
 }
 
 // -------------------------------------------------------- partir el texto
-// El copy que manda MiRebranda trae 4 secciones en un solo texto. Devuelve cada una limpia.
+// El copy que manda MiRebranda trae las secciones en un solo texto: [POST FACEBOOK],
+// [POST INSTAGRAM], [CAPTION TIKTOK], [GUION TIKTOK], [MENSAJE WHATSAPP] y [DATOS...].
+// El formato viejo [POST INSTAGRAM/FB] queda como texto común (`post`) de respaldo.
 function seccionesDeCopy(copy) {
-  const out = { post: "", guion: "", whatsapp: "", datos: "" };
+  const out = { post: "", facebook: "", instagram: "", caption: "", guion: "", whatsapp: "", datos: "" };
   if (!copy) return out;
   const limpio = s => s.replace(/\*\*/g, "").replace(/^\s*(---|\*\*\*|___)\s*$/gm, "").trim();
   const re = /^[\s#*]*(?:\d+\.\s*)?\[([A-ZÁÉÍÓÚÑ][^\]\n]*)\][^\n]*$/gim;
@@ -989,19 +991,29 @@ function seccionesDeCopy(copy) {
   if (!marcas.length) { out.post = limpio(copy); return out; }
   marcas.forEach((mk, i) => {
     const texto = limpio(copy.slice(mk.fin, i + 1 < marcas.length ? marcas[i + 1].ini : copy.length));
-    if (mk.nombre.startsWith("POST")) out.post = texto;
-    else if (mk.nombre.startsWith("GUION")) out.guion = texto;
+    if (mk.nombre.includes("FACEBOOK")) out.facebook = texto;
+    else if (mk.nombre.includes("INSTAGRAM") && !mk.nombre.includes("FB")) out.instagram = texto;
+    else if (mk.nombre.startsWith("CAPTION")) out.caption = texto;
+    else if (mk.nombre.startsWith("POST")) out.post = texto;
+    else if (mk.nombre.startsWith("GUION") || mk.nombre.startsWith("GUIÓN")) out.guion = texto;
     else if (mk.nombre.startsWith("MENSAJE")) out.whatsapp = texto;
     else if (mk.nombre.startsWith("DATOS")) out.datos = texto;
   });
   return out;
 }
 
-// Texto inicial por red, a partir del copy. Instagram, Facebook y TikTok comparten la descripción
-// (con hashtags); el guion del video va aparte, en `guion`.
+// Texto inicial por red, a partir del copy: cada red toma su sección y, si falta,
+// el texto común del formato viejo (fichas anteriores se ven igual que hoy).
+// El guion del video va aparte, en `guion`.
 function textosPorRed(copy) {
   const s = seccionesDeCopy(copy);
-  return { instagram: s.post, facebook: s.post, tiktok: s.post, whatsapp: s.whatsapp, guion: s.guion };
+  return {
+    instagram: s.instagram || s.post,
+    facebook: s.facebook || s.post,
+    tiktok: s.caption || s.post,
+    whatsapp: s.whatsapp,
+    guion: s.guion
+  };
 }
 
 // Textos vigentes de una publicación: lo editado (`post.textos`) o, si falta, lo que sale del copy.
