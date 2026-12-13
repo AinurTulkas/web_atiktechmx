@@ -721,6 +721,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
               <option value="promo">Promoción (flyer)</option>
               <option value="tip">Tip</option>
               <option value="video">Video</option>
+              <option value="repost">Republicación</option>
             </select>
           </span>
           <span>Vigencia (fecha límite)
@@ -769,6 +770,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 
       <div class="modal-acciones">
         <button id="btn-eliminar" class="btn-peligro" hidden>Eliminar</button>
+        <button id="btn-repost" type="button">Republicar</button>
         <button id="btn-guardar" class="btn-primario">Guardar</button>
       </div>
       <p id="guardar-msg" class="guardar-msg" role="status" hidden></p>
@@ -895,7 +897,7 @@ const PLAN = {
   diasDeEspera: 1,          // sin vigencia: el primer día posible es mañana, no hoy
   autoPublicarDespuesMin: 5,   // una publicación «Programada» se da por publicada 5 min después de su hora
   horizonteDias: 90,
-  metas: { promo: { meta: 12, tope: 15 }, tip: { min: 2 }, video: { min: 4, max: 4 } },   // promo: 2 por día x 6 días = 12; hasta 15 con las de vigencia
+  metas: { promo: { meta: 12, tope: 15 }, tip: { min: 2 }, video: { min: 4, max: 4 }, repost: { min: 3 } },   // promo: 2 por día x 6 días = 12; hasta 15 con las de vigencia
 };
 const REDES_PLAN = ["instagram", "facebook", "tiktok", "whatsapp"];
 const NOMBRE_RED = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", whatsapp: "WhatsApp" };
@@ -917,7 +919,7 @@ function _aFecha(v) {
 }
 function _minutosDelDia(d) { return d.getHours() * 60 + d.getMinutes(); }
 
-function tipoDe(post) { return post.tipo === "tip" || post.tipo === "video" ? post.tipo : "promo"; }
+function tipoDe(post) { return post.tipo === "tip" || post.tipo === "video" || post.tipo === "repost" ? post.tipo : "promo"; }
 
 function redesDePost(post) {
   const r = [...new Set((post.plataformas || []).map(p => RED_DE_PLATAFORMA[p]).filter(Boolean))];
@@ -1036,7 +1038,7 @@ function planificarTodo(posts, ahora = new Date(), plan = PLAN) {
   const primerDia = _masDias(hoy, plan.diasDeEspera);   // primer día para lo que NO tiene vigencia
   const cuenta = {};   // día -> promociones ya puestas (para el límite de 2)
   const horas = {};    // día -> minutos ocupados por cualquier publicación (para no encimar)
-  const cuentaTipo = { tip: {}, video: {} };
+  const cuentaTipo = { tip: {}, video: {}, repost: {} };
 
   posts.forEach(p => {
     const f = _aFecha(p.fechaProgramada);
@@ -1095,7 +1097,7 @@ function planificarTodo(posts, ahora = new Date(), plan = PLAN) {
   }
 
   // ---- Tips y videos: aparte, un día sin otro de su tipo (y, si se puede, no pegado a otro)
-  for (const tipo of ["tip", "video"]) {
+  for (const tipo of ["tip", "video", "repost"]) {
     const lista = pendientes(tipo).sort((a, b) => creado(a) - creado(b));
     for (const p of lista) {
       const ocupado = d => cuentaTipo[tipo][_clave(d)] || 0;
@@ -1140,7 +1142,7 @@ function metasSemana(posts, ref = new Date(), plan = PLAN) {
   const d = _inicioDia(ref);
   const lunes = _masDias(d, d.getDay() === 0 ? -6 : 1 - d.getDay());
   const domingo = _finDia(_masDias(lunes, 6));
-  const n = { promo: 0, tip: 0, video: 0 };
+  const n = { promo: 0, tip: 0, video: 0, repost: 0 };
   posts.forEach(p => {
     // Fecha que cuenta: la programada o, si se publicó directo sin programarla, el día en que se
     // marcó como publicada (si no, un tip publicado hoy sin fecha no sumaba a la meta de la semana).
@@ -1152,6 +1154,7 @@ function metasSemana(posts, ref = new Date(), plan = PLAN) {
     promo: { n: n.promo, meta: plan.metas.promo.meta, tope: plan.metas.promo.tope, ok: n.promo >= plan.metas.promo.meta, sobre: n.promo > plan.metas.promo.tope },
     tip: { n: n.tip, min: plan.metas.tip.min, ok: n.tip >= plan.metas.tip.min },
     video: { n: n.video, min: plan.metas.video.min, max: plan.metas.video.max, ok: n.video >= plan.metas.video.min },
+    repost: { n: n.repost, min: plan.metas.repost.min, ok: n.repost >= plan.metas.repost.min },
   };
 }
 
@@ -1161,7 +1164,7 @@ function metasSemana(posts, ref = new Date(), plan = PLAN) {
 // Instagram y siempre dentro de la ventana (tope 20:00). Se calcula al vuelo, no se guarda.
 // ¿Lleva historia / reel? Lo decide la persona (casillas del modal); si no lo decidió, según el tipo:
 // promoción -> historia, video -> reel, tip -> ninguno.
-function llevaHistoria(post) { return post.llevaHistoria !== undefined ? post.llevaHistoria === true : tipoDe(post) === "promo"; }
+function llevaHistoria(post) { return post.llevaHistoria !== undefined ? post.llevaHistoria === true : tipoDe(post) === "promo" || tipoDe(post) === "repost"; }
 function llevaReel(post) { return post.llevaReel !== undefined ? post.llevaReel === true : tipoDe(post) === "video"; }
 
 function historiaDe(post, plan = PLAN) {
@@ -1428,7 +1431,7 @@ const estadoApp = {
   fechaAncla: new Date(),
   modelos: [],   // notas reutilizables (posts con tipo "nota_modelo"): la lista de la que se eligen
   notas: [],   // notas de día (posts con tipo "nota"): ideas sueltas, sin publicación
-  filtroTipos: new Set(["promo", "tip", "video"]),   // tipos que se ven en el mes, la semana y el día
+  filtroTipos: new Set(["promo", "tip", "video", "repost"]),   // tipos que se ven en el mes, la semana y el día
   postSeleccionado: null,
 };
 
@@ -1737,7 +1740,7 @@ function renderLeyenda() {
   el.innerHTML = ESTADOS.map(e =>
     `<span class="leyenda-item" style="${varsEtapa(e)}">${icoEtapa(e)}${e.label}</span>`
   ).join("") + `<span class="leyenda-item"><span aria-hidden="true">⚠</span> Atrasada (contorno rojo)</span>` +
-    ["promo", "tip", "video"].map(t =>
+    ["promo", "tip", "video", "repost"].map(t =>
       `<button type="button" class="filtro-tipo" data-tipo="${t}" aria-pressed="${estadoApp.filtroTipos.has(t)}" title="Mostrar u ocultar: ${NOMBRE_TIPO[t]}s">${ICONO_TIPO[t]} ${NOMBRE_TIPO[t]}s</button>`
     ).join("");
   el.querySelectorAll(".filtro-tipo").forEach(b => b.addEventListener("click", () => {
@@ -1849,17 +1852,17 @@ function renderMes() {
 // Debajo de las etapas de cada día de la semana: cuántas de cada tipo hay y cuántas historias / reels faltan.
 function tiposDelDiaHtml(posts) {
   if (!posts.length) return "";
-  const n = { promo: 0, tip: 0, video: 0 };
+  const n = { promo: 0, tip: 0, video: 0, repost: 0 };
   posts.forEach(p => n[tipoDe(p)]++);
-  return `<span class="tipos-dia" aria-hidden="true">${["promo", "tip", "video"].filter(t => n[t]).map(t => ICONO_TIPO[t] + n[t]).join(" ")}</span>`;
+  return `<span class="tipos-dia" aria-hidden="true">${["promo", "tip", "video", "repost"].filter(t => n[t]).map(t => ICONO_TIPO[t] + n[t]).join(" ")}</span>`;
 }
 
 function resumenTiposHtml(posts) {
   if (!posts.length) return "";
-  const n = { promo: 0, tip: 0, video: 0 };
+  const n = { promo: 0, tip: 0, video: 0, repost: 0 };
   posts.forEach(p => n[tipoDe(p)]++);
   const faltan = cual => posts.filter(p => estadoMarca(p, cual) === false).length;
-  const tipos = ["promo", "tip", "video"].filter(t => n[t]).map(t => `<span title="${NOMBRE_TIPO[t]}">${ICONO_TIPO[t]}${n[t]}</span>`).join(" ");
+  const tipos = ["promo", "tip", "video", "repost"].filter(t => n[t]).map(t => `<span title="${NOMBRE_TIPO[t]}">${ICONO_TIPO[t]}${n[t]}</span>`).join(" ");
   const pend = [["historia", "H", "historias"], ["reel", "R", "reels"]].map(([c, l, nombre]) => faltan(c) ? `<span class="marca" title="Faltan ${faltan(c)} ${nombre}">${l}${faltan(c)}</span>` : "").join("");
   return `<div class="resumen-tipos">${tipos} ${pend}</div>`;
 }
@@ -2029,8 +2032,8 @@ const PREFIJO_IMAGEN_VALIDO = "data:image/jpeg;base64,";
 
 // Identificadores de las tarjetas: el ÍCONO dice el tipo (el color ya es de la etapa) y «H» / «R» dicen
 // si lleva historia / reel: rellena = ya está hecha, solo contorno = falta.
-const ICONO_TIPO = { promo: "🏷️", tip: "💡", video: "🎬" };
-const NOMBRE_TIPO = { promo: "Promoción", tip: "Tip", video: "Video" };
+const ICONO_TIPO = { promo: "🏷️", tip: "💡", video: "🎬", repost: "🔁" };
+const NOMBRE_TIPO = { promo: "Promoción", tip: "Tip", video: "Video", repost: "Republicación" };
 function iconoTipoHtml(post) {
   const t = tipoDe(post);
   return `<span class="ico-tipo" title="${NOMBRE_TIPO[t]}" aria-label="${NOMBRE_TIPO[t]}">${ICONO_TIPO[t]}</span>`;
@@ -2159,6 +2162,7 @@ function abrirModal(postId) {
   });
 
   document.getElementById("btn-eliminar").hidden = estadoApp.usuarioRol !== "admin";
+  document.getElementById("btn-repost").hidden = post.tipo === "nota" || post.tipo === "nota_modelo";
   document.getElementById("guardar-msg").hidden = true;
   abrirDialogo(modalPost, document.getElementById("campo-titulo"));
 }
@@ -2189,6 +2193,32 @@ function leerPlataformasSeleccionadas() {
 }
 
 document.getElementById("modal-cerrar").addEventListener("click", () => cerrarDialogo(modalPost));
+
+document.getElementById("btn-repost").addEventListener("click", async () => {
+  const original = estadoApp.postSeleccionado;
+  if (!original || original.tipo === "nota" || original.tipo === "nota_modelo") return;
+  const boton = document.getElementById("btn-repost"), msg = document.getElementById("guardar-msg");
+  boton.disabled = true; msg.textContent = "Creando republicación…"; msg.hidden = false;
+  const ahora = Timestamp.now();
+  const datos = {
+    titulo: original.titulo || "", tipo: "repost", textos: textosDePost(original), copy: original.copy || "",
+    imagenUrl: original.imagenUrl || "", imagenStoragePath: original.imagenStoragePath || "",
+    plataformas: [...(original.plataformas || [])], estado: "por_disenar", fechaProgramada: null, horarios: {},
+    hechas: {}, hechasAuto: {}, llevaHistoria: true, historiasHechas: {}, historiasNA: {},
+    llevaReel: false, reelsHechos: {}, reelsNA: {}, fuente: original.fuente || "",
+    carpeta: original.carpeta || "", asunto: original.asunto || "", originalId: original.id,
+    creadoEn: ahora, actualizadoEn: ahora, creadoPor: "calendario", ultimoEditor: estadoApp.usuarioUid, agencia: AGENCIA,
+  };
+  if (original.vigencia !== undefined) datos.vigencia = original.vigencia;
+  if (original.vigenciaManual === true) datos.vigenciaManual = true;
+  try {
+    const ref = await addDoc(collection(db, "posts"), datos);
+    estadoApp.posts.push({ id: ref.id, ...datos }); cerrarDialogo(modalPost); render();
+  } catch (err) {
+    console.error("Error al crear republicación:", err);
+    msg.textContent = "No se creó: " + mensajeErrorFirestore(err); msg.hidden = false;
+  } finally { boton.disabled = false; }
+});
 
 // Guarda el formulario del modal. Devuelve true si quedó guardado (lo usa también «Mover a…»).
 async function guardarPublicacion({ auto = true } = {}) {
@@ -2510,7 +2540,7 @@ function etiquetasPublicado() {
 // Al cambiar el tipo, las casillas «lleva historia / reel» toman el valor por defecto de ese tipo.
 document.getElementById("campo-tipo").addEventListener("change", () => {
   const t = document.getElementById("campo-tipo").value;
-  document.getElementById("campo-lleva-historia").checked = t === "promo";
+  document.getElementById("campo-lleva-historia").checked = t === "promo" || t === "repost";
   document.getElementById("campo-lleva-reel").checked = t === "video";
   etiquetasPublicado();
 });
@@ -2782,7 +2812,7 @@ function renderAgenda() {
 // METAS DE LA SEMANA Y SUGERENCIAS DE PROGRAMACIÓN
 // ============================================================================
 const modalSugerencias = document.getElementById("modal-sugerencias");
-const ETIQUETA_TIPO = { promo: "Promoción", tip: "Tip", video: "Video" };
+const ETIQUETA_TIPO = { promo: "Promoción", tip: "Tip", video: "Video", repost: "Republicación" };
 
 function renderMetas() {
   const el = document.getElementById("metas");
@@ -2808,6 +2838,7 @@ function renderMetas() {
     `<span class="${clase(m.promo.ok && !m.promo.sobre)}" title="Meta ${m.promo.meta} por semana (2 por día); hasta ${m.promo.tope} con las de vigencia">${marca(m.promo.ok && !m.promo.sobre)}Promociones ${m.promo.n}/${m.promo.meta}${m.promo.n > m.promo.meta ? (m.promo.sobre ? ` (pasa del tope de ${m.promo.tope})` : ` (sobre meta, tope ${m.promo.tope})`) : ""}</span>` +
     `<span class="${clase(m.tip.ok)}">${marca(m.tip.ok)}Tips ${m.tip.n}/${m.tip.min}</span>` +
     `<span class="${clase(m.video.ok)}">${marca(m.video.ok)}Videos ${m.video.n}/${m.video.min}</span>` +
+    `<span class="${clase(m.repost.ok)}">${marca(m.repost.ok)}Republicaciones ${m.repost.n}/${m.repost.min}</span>` +
     `<span class="meta-item" title="Promociones en Por diseñar o Revisada que aún no tienen fecha">Por programar ${cola.sinFecha}</span>` +
     `<span class="${cola.dias < 5 ? "meta-item falta" : "meta-item"}" title="Última promoción programada o sugerida">${cola.dias < 5 ? "⚠ " : ""}${cola.hasta ? "Cubierto hasta el " + _fechaCorta(cola.hasta) : "Sin promociones por publicar"}</span>`;
 }
