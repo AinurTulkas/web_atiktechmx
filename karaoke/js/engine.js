@@ -61,7 +61,11 @@ export class VoiceEngine {
     this.ensureContext();
     await this.ctx.resume();
     this.stopInput();
-    const audio = { echoCancellation: this.constraints.echo, noiseSuppression: this.constraints.ns, autoGainControl: this.constraints.agc, voiceIsolation: false };
+    const audio = {
+      echoCancellation: this.constraints.echo, noiseSuppression: this.constraints.ns, autoGainControl: this.constraints.agc, voiceIsolation: false,
+      googEchoCancellation: this.constraints.echo, googNoiseSuppression: this.constraints.ns, googAutoGainControl: this.constraints.agc,
+      googHighpassFilter: false, googTypingNoiseDetection: false,
+    };
     if (deviceId) audio.deviceId = { exact: deviceId };
     let stream;
     try {
@@ -213,11 +217,11 @@ export class VoiceEngine {
     conv.buffer = ir;
     const master = ctx.createGain();
     const comp = ctx.createDynamicsCompressor();
-    comp.threshold.value = -12;
-    comp.knee.value = 18;
-    comp.ratio.value = 3;
-    comp.attack.value = 0.01;
-    comp.release.value = 0.25;
+    comp.threshold.value = -6;
+    comp.knee.value = 0;
+    comp.ratio.value = 20;
+    comp.attack.value = 0.002;
+    comp.release.value = 0.1;
     this.tap.connect(dry);
     dry.connect(master);
     this.tap.connect(conv);
@@ -242,7 +246,7 @@ export class VoiceEngine {
     const on = force === undefined ? this.amplify : force;
     this.voice.master.gain.setTargetAtTime(on ? this.volume * this.volume * 1.5 : 0, this.ctx.currentTime, 0.03);
     this.voice.dry.gain.value = 1;
-    this.voice.wet.gain.value = this.reverb * 0.4;
+    this.voice.wet.gain.value = this.reverb * 0.25;
   }
 
   setAmplify(on) { this.amplify = on; this.applyVoice(); }
