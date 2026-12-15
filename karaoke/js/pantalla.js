@@ -1,13 +1,13 @@
 import { CONFIG } from './config.js';
-import { createBackend, genRoomCode, genKey, sha256hex, ROOM_TTL_MS, isRoomExpired, touchRoom, markRoomClosed, pruneRoomIfExpired } from './backend.js';
-import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, passPatch, canPass, leaderboard, duelMessage } from './queue.js';
+import { createBackend, genRoomCode, genKey, sha256hex, ROOM_TTL_MS, isRoomExpired, isScheduledPending, isPaused, touchRoom, markRoomClosed, pruneRoomIfExpired } from './backend.js';
+import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, passPatch, canPass, leaderboard, recentHistory, waitingItems, duelMessage } from './queue.js';
 import { loadCatalog } from './catalog.js';
 import { fetchLyrics, packLines } from './lyrics.js';
 import { LyricsView } from './lyricsview.js';
 import { KaraokePlayer, parseYouTubeId, searchKaraoke, searchLink, ERROR_TEXT } from './youtube.js';
 import { VoiceEngine, toDb } from './engine.js';
 import { starsFor, messageFor, clamp, noteName } from './pitch.js';
-import { h, clear, toast, beep, speak, unlockAudio, store, drawQr, guestUrl, starsText } from './ui.js';
+import { h, clear, toast, beep, speak, unlockAudio, store, drawQr, guestUrl, starsText, fmtDateTime, fmtTime, fmtCountdown } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -47,6 +47,21 @@ const S = {
 const rp = (p = '') => 'rooms/' + S.code + (p ? '/' + p : '');
 const now = () => S.backend.now();
 const phase = () => (S.state && S.state.phase) || 'idle';
+const scheduledPending = () => isScheduledPending(S.meta);
+const paused = () => isPaused(S.meta);
+/** Valor de un input datetime-local a milisegundos (hora local), o null. */
+function parseLocalDateTime(v) {
+  if (!v) return null;
+  const t = new Date(v).getTime();
+  return Number.isFinite(t) ? t : null;
+}
+/** Milisegundos a valor para un input datetime-local (hora local). */
+function toLocalInputValue(ms) {
+  if (!ms) return '';
+  const d = new Date(ms);
+  const pad = (n) => String(n).padStart(2, '0');
+  return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + 'T' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------------------------------------------------------------------------
@@ -112,7 +127,8 @@ async function renderMyRooms() {
     if (!meta || (await pruneRoomIfExpired(S.backend, r.code, meta))) { forgetHostRoom(r.code); continue; }
     const exp = meta.expiresAt || (meta.closedAt || meta.lastSeenAt || meta.createdAt || 0) + ROOM_TTL_MS;
     const days = Math.max(0, Math.ceil((exp - now()) / 86400000));
-    const label = 'Sala ' + r.code + (meta.closedAt ? ' · cerrada' : ' · abierta') + ' · vence en ' + days + (days === 1 ? ' día' : ' días');
+    const estado = meta.closedAt ? 'cerrada' : isScheduledPending(meta) ? 'programada para el ' + fmtDateTime(meta.scheduledAt) : isPaused(meta) ? 'en pausa' : 'abierta';
+    const label = 'Sala ' + r.code + ' · ' + estado + ' · vence en ' + days + (days === 1 ? ' día' : ' días');
     listEl.append(h('div', { class: 'row my-room-row' },
       h('button', { class: 'btn ghost grow', type: 'button', text: label, onclick: () => openRoom(r.code) }),
       h('button', { class: 'btn ghost', type: 'button', text: 'Eliminar', 'aria-label': 'Eliminar la sala ' + r.code, onclick: () => deleteRoom(r.code) })));
@@ -128,6 +144,11 @@ function showStart() {
 }
 
 async function createRoom() {
+  const scheduledAt = parseLocalDateTime($('schedAt') ? $('schedAt').value : '');
+  if (scheduledAt && scheduledAt <= now()) {
+    toast('Esa fecha ya pasó. Elige una fecha futura o déjala vacía para abrir de inmediato.', 7000);
+    return;
+  }
   let code = genRoomCode();
   for (let i = 0; i < 6; i++) {
     const existing = await S.backend.get('rooms/' + code + '/meta');
@@ -140,7 +161,7 @@ async function createRoom() {
   const at = now();
   const name = String($('hostName').value || '').trim().slice(0, 24);
   if (name) store.set('hostName', name);
-  await S.backend.set('rooms/' + code + '/meta', { createdAt: at, lastSeenAt: at, expiresAt: at + ROOM_TTL_MS, hostHash, hostName: name || hostName() || null, settings: DEFAULT_SETTINGS });
+  await S.backend.set('rooms/' + code + '/meta', { createdAt: at, lastSeenAt: at, scheduledAt: scheduledAt || null, openedAt: scheduledAt ? null : at, pausedAt: null, expiresAt: Math.max(at, scheduledAt || 0) + ROOM_TTL_MS, hostHash, hostName: name || hostName() || null, settings: DEFAULT_SETTINGS });
   store.set('host.' + code, hostKey);
   rememberHostRoom(code);
   history.replaceState(null, '', '?sala=' + code);
@@ -222,7 +243,7 @@ function currentItem() {
 function order() {
   const hist = sortHistory(S.history);
   const cur = ['waiting', 'starting', 'singing'].includes(phase()) ? currentItem() : null;
-  return buildOrder(S.queue, hist, cur, S.settings);
+  return buildOrder(S.queue, hist, cur, S.settings, now());
 }
 
 let renderQueued = false;
@@ -246,6 +267,11 @@ function renderTop() {
   const mic = S.engine.active;
   $('micChip').textContent = mic ? 'Micrófono listo' : 'Micrófono apagado';
   $('micChip').className = 'chip ' + (mic ? 'mint' : 'coral');
+  const chip = $('roomStateChip');
+  if (chip) {
+    chip.hidden = !S.code || (!scheduledPending() && !paused());
+    chip.textContent = scheduledPending() ? 'Programada: ' + fmtDateTime(S.meta.scheduledAt) : paused() ? 'En pausa' : '';
+  }
 }
 
 function songLine(item) {
@@ -258,18 +284,34 @@ function renderSide() {
   const ord = order().slice(0, 6);
   if (!ord.length) next.append(h('li', null, h('span'), h('span', { class: 't', text: 'Nadie en la cola todavía' })));
   ord.forEach((it, i) => next.append(h('li', null, h('span', { class: 'n', text: i + 1 }), h('span', null, h('b', { text: it.name }), h('span', { class: 't', text: songLine(it) })), h('span'))));
+  // Apuntadas que entran a la cola a su hora ("canto después de las…").
+  waitingItems(S.queue, now()).slice(0, 3).forEach((it) => next.append(h('li', null, h('span', { class: 'n', text: '◷' }), h('span', null, h('b', { text: it.name }), h('span', { class: 't', text: songLine(it) })), h('span', { class: 's', text: fmtTime(it.notBefore) }))));
   const board = $('boardList');
   clear(board);
   const lb = leaderboard(sortHistory(S.history), 6);
   if (!lb.length) board.append(h('li', null, h('span'), h('span', { class: 't', text: 'Aún no hay calificaciones' })));
   lb.forEach((e, i) => board.append(h('li', null, h('span', { class: 'n', text: i + 1 }), h('span', null, h('b', { text: e.name }), h('span', { class: 't', text: e.title })), h('span', { class: 's', text: e.score }))));
+  const recent = $('recentList');
+  if (recent) {
+    clear(recent);
+    const last = recentHistory(sortHistory(S.history), 5);
+    if (!last.length) recent.append(h('li', null, h('span'), h('span', { class: 't', text: 'Aún no hay calificaciones' })));
+    last.forEach((e) => recent.append(h('li', null,
+      h('span', { class: 'n', text: '♪' }),
+      h('span', null, h('b', { text: e.name }), h('span', { class: 't', text: e.title + (typeof e.score === 'number' ? ' · ' + starsText(starsFor(e.score)) : ' · sin calificar') })),
+      h('span', { class: 's', text: typeof e.score === 'number' ? e.score : '–' }))));
+  }
 }
 
 function renderBar() {
   const ph = phase();
   const host = S.isHost;
   const hasNext = order().length > 0;
-  $('btnNext').hidden = !(host && (ph === 'idle' || ph === 'result') && hasNext);
+  const betweenSongs = ['idle', 'result'].includes(ph);
+  $('btnOpenRoom').hidden = !(host && scheduledPending());
+  $('btnPause').hidden = !(host && !scheduledPending() && !paused() && betweenSongs);
+  $('btnResumePause').hidden = !(host && paused());
+  $('btnNext').hidden = !(host && betweenSongs && hasNext && !scheduledPending() && !paused());
   $('btnStart').hidden = !(host && ph === 'waiting');
   $('btnPass').hidden = !(host && ph === 'waiting');
   $('btnSkip').hidden = !(host && ['waiting', 'starting', 'singing'].includes(ph));
@@ -296,10 +338,23 @@ function renderStage() {
     $('idleMsg').append(h('div', { class: 'plain-lyrics big-screen', text: S.prepared.plain }));
   }
 
-  if (!active) {
+  if (!active && ph !== 'result') {
     const ord = order();
     clear($('idleMsg'));
     if (!S.code) $('idleMsg').append(h('div', { class: 'big display', text: 'Crea una sala para empezar' }));
+    else if (scheduledPending()) {
+      $('idleMsg').append(
+        h('div', { class: 'big display', text: 'Sala programada' }),
+        h('p', { text: 'Empieza el ' + fmtDateTime(S.meta.scheduledAt) + ' (' + fmtCountdown(S.meta.scheduledAt, now()) + ').' }),
+        h('p', { text: 'Escanea el QR y apunta tus canciones desde ahora: los turnos se van armando.' }),
+        ord.length ? h('p', { text: 'Ya van ' + ord.length + (ord.length === 1 ? ' canción en la cola.' : ' canciones en la cola.') }) : null,
+        S.isHost ? h('button', { class: 'btn mint big', type: 'button', onclick: () => openRoomNow(), text: 'Abrir ahora' }) : null);
+    } else if (paused()) {
+      $('idleMsg').append(
+        h('div', { class: 'big display', text: 'En pausa' }),
+        h('p', { text: ord.length ? 'Sigue ' + ord[0].name + ': ' + songLine(ord[0]) : 'La cola se conserva. Apunta tu canción con el QR.' }),
+        S.isHost ? h('button', { class: 'btn mint big', type: 'button', onclick: () => setPaused(false), text: 'Reanudar' }) : null);
+    }
     else if (!ord.length) $('idleMsg').append(h('div', { class: 'big display', text: 'Escanea el QR y apunta tu canción' }), h('p', { text: 'Entra con el código ' + S.code }));
     else $('idleMsg').append(h('div', { class: 'big display', text: 'Sigue ' + ord[0].name }), h('p', { text: songLine(ord[0]) }), S.isHost && ph === 'idle' ? h('button', { class: 'btn mint big', type: 'button', onclick: () => callNext(), text: 'Llamar al siguiente' }) : null);
   }
@@ -389,8 +444,29 @@ function fmtRemaining() {
 // ---------------------------------------------------------------------------
 // Turnos
 // ---------------------------------------------------------------------------
+/** Apertura manual de una sala programada (también sirve para abrir antes de la hora). */
+async function openRoomNow() {
+  if (!S.isHost || !scheduledPending()) return;
+  await S.backend.update(rp('meta'), { openedAt: now(), pausedAt: null });
+  toast('Sala abierta. ¡A cantar!');
+  renderAll();
+}
+
+/** Pausa entre canciones: congela la cola sin perder turnos ni marcador. */
+async function setPaused(on) {
+  if (!S.isHost) return;
+  if (on && !['idle', 'result'].includes(phase())) {
+    toast('La pausa es entre canciones: espera a que termine la actual.');
+    return;
+  }
+  await S.backend.update(rp('meta'), { pausedAt: on ? now() : null });
+  toast(on ? 'Karaoke en pausa.' : 'Karaoke reanudado.');
+  renderAll();
+}
+
 async function callNext() {
   if (!S.isHost || S.busy) return;
+  if (scheduledPending() || paused()) return;
   if (!['idle', 'result'].includes(phase())) return;
   const next = order()[0];
   if (!next) return;
@@ -683,8 +759,13 @@ function adjustOffset(delta) {
   if (!p) return;
   p.offset = Math.round(((p.offset || 0) + delta) * 10) / 10;
   toast('Letra ' + (p.offset >= 0 ? '+' : '') + p.offset.toFixed(1) + ' s');
+  // Un solo ajuste compartido: la laptop y todos los celulares colorean igual,
+  // y queda guardado para la próxima vez que se cante esta canción.
   publishSync();
   publishLyrics();
+  if (p.songId && !p.songId.startsWith('custom-') && p.videoId) {
+    S.backend.update('resueltas/' + p.songId, { videoId: p.videoId, offset: p.offset, at: now() });
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -729,9 +810,20 @@ async function processCommands(cmds) {
       if (phase() === 'waiting' && S.state.qid === c.qid && S.queue[c.qid] && S.queue[c.qid].pid === c.pid) await passCurrent();
       continue;
     }
+    if (c.type === 'offset') {
+      // Quien canta ajusta la letra desde su celular y se aplica también aquí.
+      const delta = Number(c.delta);
+      if (['waiting', 'starting', 'singing'].includes(phase()) && S.state.qid === c.qid && S.state.pid === c.pid && Number.isFinite(delta) && delta !== 0) {
+        adjustOffset(Math.sign(delta) * Math.min(Math.abs(delta), 0.5));
+      }
+      continue;
+    }
     const sig = await sha256hex(S.hostKey + ':' + id + ':' + c.type + ':' + (c.qid || ''));
     if (sig !== c.sig) continue;
-    if (c.type === 'next') await callNext();
+    if (c.type === 'open') await openRoomNow();
+    else if (c.type === 'pause') await setPaused(true);
+    else if (c.type === 'resume') await setPaused(false);
+    else if (c.type === 'next') await callNext();
     else if (c.type === 'start') await startSong();
     else if (c.type === 'skip') await skipCurrent();
     else if (c.type === 'finish') await finishSong('anfitrion');
@@ -814,10 +906,23 @@ async function tick() {
   } else if (ph === 'result') {
     if (S.isHost && st.until && t > st.until && !S.busy) {
       await goIdle();
-      if (S.settings.autoAdvance) setTimeout(callNext, 300);
+      if (S.settings.autoAdvance && !scheduledPending() && !paused()) setTimeout(callNext, 300);
     }
   } else if (ph === 'idle') {
-    if (S.isHost && S.settings.autoAdvance && !S.busy && order().length) callNext();
+    if (S.isHost && S.settings.autoAdvance && !S.busy && !scheduledPending() && !paused() && order().length) callNext();
+  }
+  // Cuenta regresiva de la sala programada y canciones que entran a su hora:
+  // se refresca la pantalla una vez por minuto o al cruzar una hora de entrada.
+  const waiting = waitingItems(S.queue, t);
+  const eligibleKey = order().length + ':' + waiting.length;
+  if (eligibleKey !== S._eligibleKey) {
+    const first = S._eligibleKey === undefined;
+    S._eligibleKey = eligibleKey;
+    if (!first) renderAll();
+  }
+  if ((scheduledPending() || paused()) && ph === 'idle' && t - (S._stateRenderAt || 0) > 30000) {
+    S._stateRenderAt = t;
+    renderAll();
   }
 
   if (S.isHost && ph === 'singing' && S.scoring && t - lastLive > 1000) {
@@ -1000,6 +1105,14 @@ async function cleanMic() {
 
 function openSettings() {
   const s = S.settings;
+  const schedInput = $('sSched');
+  if (schedInput) {
+    schedInput.value = toLocalInputValue(S.meta && S.meta.scheduledAt);
+    schedInput.disabled = !scheduledPending() && !!(S.meta && S.meta.openedAt);
+    $('sSchedHint').textContent = schedInput.disabled
+      ? 'La sala ya está abierta: la fecha programada ya no se cambia.'
+      : 'Solo se puede cambiar antes de abrir la sala. Déjala vacía para abrir de inmediato al guardar.';
+  }
   $('sDiff').value = s.difficulty;
   $('sMaxCons').value = s.maxConsecutive;
   $('sReady').value = s.readySeconds;
@@ -1027,6 +1140,15 @@ async function saveSettings() {
     narrate: $('sNarrate').checked,
   };
   await S.backend.update(rp('meta/settings'), patch);
+  const schedInput = $('sSched');
+  if (schedInput && !schedInput.disabled) {
+    const scheduledAt = parseLocalDateTime(schedInput.value);
+    if (scheduledAt && scheduledAt > now()) {
+      await S.backend.update(rp('meta'), { scheduledAt, openedAt: null, expiresAt: scheduledAt + ROOM_TTL_MS });
+    } else if (!scheduledAt && scheduledPending()) {
+      await S.backend.update(rp('meta'), { scheduledAt: null, openedAt: now() });
+    }
+  }
   $('dlgSettings').close();
   toast('Reglas guardadas.');
 }
@@ -1167,6 +1289,9 @@ function wireUi() {
     else document.documentElement.requestFullscreen().catch(() => {});
   });
 
+  $('btnOpenRoom').addEventListener('click', () => { unlockAudio(); openRoomNow(); });
+  $('btnPause').addEventListener('click', () => setPaused(true));
+  $('btnResumePause').addEventListener('click', () => setPaused(false));
   $('btnNext').addEventListener('click', () => { unlockAudio(); callNext(); });
   $('btnStart').addEventListener('click', startSong);
   $('btnPass').addEventListener('click', passCurrent);

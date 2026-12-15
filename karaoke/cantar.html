@@ -22,12 +22,24 @@
     <span id="roomTag" class="chip amber" hidden></span>
     <span class="sp"></span>
     <span id="meTag" class="chip" hidden></span>
+    <button id="btnInvite" class="btn ghost small" type="button" hidden>Invitar</button>
   </header>
   <main class="app-main" id="main"></main>
 </div>
 <nav id="tabs" class="tabs" hidden></nav>
 <button id="reactFab" class="react-fab" type="button" aria-label="Reaccionar" hidden>👏</button>
 <div id="reactSheet" class="react-sheet" hidden></div>
+<dialog id="dlgInvite">
+  <h2>Invita a cantar</h2>
+  <div class="stack invite-box">
+    <p class="hint">Que escaneen este código con su celular para entrar a la sala y apuntar canciones.</p>
+    <canvas id="qrInvite" width="260" height="260" aria-label="Código QR para entrar a la sala"></canvas>
+    <div class="code display" id="inviteCode">----</div>
+    <p class="hint" id="inviteUrl"></p>
+    <button class="btn" id="btnInviteClose" type="button">Cerrar</button>
+  </div>
+</dialog>
+<script src="libs/qrcode.js"></script>
 <script type="module" src="js/cantar.js"></script>
 </body>
 </html>

@@ -25,8 +25,20 @@ export const ROOM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 export function roomExpiresAt(meta) {
   if (!meta) return null;
   if (meta.expiresAt) return meta.expiresAt;
-  const base = meta.closedAt || meta.lastSeenAt || meta.createdAt;
+  // Una sala programada vive hasta 7 días después de su fecha, no de su creación:
+  // se puede crear hoy para el 24 y no vence antes de la fiesta.
+  const base = Math.max(meta.closedAt || meta.lastSeenAt || meta.createdAt || 0, meta.scheduledAt || 0);
   return base ? base + ROOM_TTL_MS : null;
+}
+
+/** Sala programada que el anfitrión todavía no abre (la apertura es manual). */
+export function isScheduledPending(meta) {
+  return !!(meta && meta.scheduledAt && !meta.openedAt);
+}
+
+/** Sala en pausa entre canciones. */
+export function isPaused(meta) {
+  return !!(meta && meta.pausedAt);
 }
 
 export function isRoomExpired(meta, at) {
@@ -34,10 +46,13 @@ export function isRoomExpired(meta, at) {
   return exp !== null && at >= exp;
 }
 
-/** Extiende la vida de la sala 7 días desde ahora; con reopen también la reabre. */
+/** Extiende la vida de la sala 7 días desde ahora; con reopen también la reabre.
+ *  Nunca acorta la vida de una sala programada: vence 7 días tras su fecha. */
 export async function touchRoom(backend, code, { reopen = false } = {}) {
   const at = backend.now();
-  const patch = { lastSeenAt: at, expiresAt: at + ROOM_TTL_MS };
+  const meta = await backend.get('rooms/' + code + '/meta');
+  const expiresAt = Math.max(at + ROOM_TTL_MS, ((meta && meta.scheduledAt) || 0) + ROOM_TTL_MS);
+  const patch = { lastSeenAt: at, expiresAt };
   if (reopen) patch.closedAt = null;
   await backend.update('rooms/' + code + '/meta', patch);
   return patch;
@@ -46,7 +61,9 @@ export async function touchRoom(backend, code, { reopen = false } = {}) {
 /** Marca la sala como cerrada sin borrarla: se conserva 7 días para reanudarla. */
 export async function markRoomClosed(backend, code) {
   const at = backend.now();
-  const patch = { closedAt: at, expiresAt: at + ROOM_TTL_MS };
+  const meta = await backend.get('rooms/' + code + '/meta');
+  const expiresAt = Math.max(at + ROOM_TTL_MS, ((meta && meta.scheduledAt) || 0) + ROOM_TTL_MS);
+  const patch = { closedAt: at, expiresAt };
   await backend.update('rooms/' + code + '/meta', patch);
   return patch;
 }

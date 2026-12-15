@@ -1,12 +1,12 @@
 import { CONFIG } from './config.js';
-import { createBackend, genKey, sha256hex, touchRoom, pruneRoomIfExpired } from './backend.js';
-import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, leaderboard, firstPositionOfPerson, pendingCount, songTonight, normName } from './queue.js';
+import { createBackend, genKey, sha256hex, touchRoom, pruneRoomIfExpired, isScheduledPending, isPaused } from './backend.js';
+import { DEFAULT_SETTINGS, buildOrder, sortHistory, toList, leaderboard, recentHistory, waitingItems, effectiveAt, firstPositionOfPerson, pendingCount, songTonight, normName } from './queue.js';
 import { loadCatalog, searchCatalog, explicitLabel } from './catalog.js';
 import { unpackLines } from './lyrics.js';
 import { LyricsView } from './lyricsview.js';
 import { parseYouTubeId } from './youtube.js';
 import { starsFor } from './pitch.js';
-import { h, clear, toast, beep, vibrate, unlockAudio, store, starsText } from './ui.js';
+import { h, clear, toast, beep, vibrate, unlockAudio, store, starsText, drawQr, guestUrl, fmtDateTime, fmtTime, fmtCountdown } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -33,7 +33,6 @@ const S = {
   alerted: new Set(),
   lastReact: 0,
   installEvent: null,
-  adjust: store.get('adj', 0),
   unsubs: [],
   suggested: null,
 };
@@ -42,6 +41,14 @@ const rp = (p = '') => 'rooms/' + S.code + (p ? '/' + p : '');
 const now = () => S.backend.now();
 const phase = () => (S.state && S.state.phase) || 'idle';
 const myTurn = () => !!S.me && S.state.pid === S.me.pid && ['waiting', 'starting', 'singing'].includes(phase());
+const scheduledPending = () => isScheduledPending(S.meta);
+const paused = () => isPaused(S.meta);
+/** Mi hora de entrada a la cola ("canto después de las…"), si sigue en el futuro. */
+function myNotBefore() {
+  const person = S.me && S.people[S.me.pid];
+  const t = person && person.notBefore;
+  return t && t > now() ? t : null;
+}
 
 const views = {};
 let lyricsView = null;
@@ -116,6 +123,7 @@ async function enterRoom(code) {
   history.replaceState(null, '', '?sala=' + code + (S.hostKey ? '&host=' + encodeURIComponent(S.hostKey) : ''));
   $('roomTag').hidden = false;
   $('roomTag').textContent = 'Sala ' + code;
+  $('btnInvite').hidden = false;
 
   const sub = (path, fn) => S.unsubs.push(S.backend.on(rp(path), fn));
   sub('meta', (v) => {
@@ -125,6 +133,7 @@ async function enterRoom(code) {
       S.code = null;
       S.meta = null;
       $('roomTag').hidden = true;
+      $('btnInvite').hidden = true;
       store.del('lastRoom');
       toast('La sala se cerró.');
       return showCodeScreen('La sala se cerró. Solo el anfitrión puede reabrirla.');
@@ -240,6 +249,17 @@ function startApp() {
   buildTabs();
   setTab(myTurn() ? 'letra' : S.tab);
   buildReactions();
+  $('btnInvite').addEventListener('click', () => {
+    if (!S.code) return;
+    const url = guestUrl(S.code);
+    drawQr($('qrInvite'), url, 520);
+    $('inviteCode').textContent = S.code;
+    $('inviteUrl').textContent = url.replace(/^https?:\/\//, '');
+    $('dlgInvite').showModal();
+  });
+  $('btnInviteClose').addEventListener('click', () => $('dlgInvite').close());
+  // Refresco suave: cuenta regresiva, pausa y canciones que entran a su hora.
+  setInterval(() => { if (S.me && views.buscar) refreshAll(); }, 15000);
   setInterval(() => S.backend.update(rp('people/' + S.me.pid), { lastSeen: now() }), 20000);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) S.backend.update(rp('people/' + S.me.pid), { lastSeen: now() });
@@ -300,7 +320,7 @@ function refreshAll() {
 function order() {
   const hist = sortHistory(S.history);
   const cur = ['waiting', 'starting', 'singing'].includes(phase()) && S.state.qid && S.queue[S.state.qid] ? { id: S.state.qid, ...S.queue[S.state.qid] } : null;
-  return buildOrder(S.queue, hist, cur, S.settings);
+  return buildOrder(S.queue, hist, cur, S.settings, now());
 }
 
 function notify(title, body) {
@@ -357,6 +377,18 @@ function renderBanner() {
     if (S.tab !== 'letra') box.append(h('div', { class: 'banner turn' }, h('h2', { text: ph === 'singing' ? 'Estás cantando' : '¡Es tu turno!' }), h('button', { class: 'btn', type: 'button', onclick: () => setTab('letra'), text: 'Ir a mi turno' })));
     return;
   }
+  if (scheduledPending()) {
+    box.append(h('div', { class: 'banner info' },
+      h('h2', { text: 'Sala programada' }),
+      h('p', { text: 'Empieza el ' + fmtDateTime(S.meta.scheduledAt) + ' (' + fmtCountdown(S.meta.scheduledAt, now()) + '). Apunta tus canciones desde ahora: los turnos se van armando y el anfitrión abre la sala.' })));
+    return;
+  }
+  if (paused()) {
+    box.append(h('div', { class: 'banner info' },
+      h('h2', { text: 'En pausa' }),
+      h('p', { text: 'La cola y tu lugar se conservan. En cuanto el anfitrión reanude, sigue el karaoke.' })));
+    return;
+  }
   const ord = order();
   const pos = firstPositionOfPerson(ord, S.me.pid);
   if (pos !== null && pos <= 2) {
@@ -367,11 +399,54 @@ function renderBanner() {
 // ---------------------------------------------------------------------------
 // Buscar y apuntar
 // ---------------------------------------------------------------------------
+function notBeforeCard() {
+  const card = h('div', { class: 'card notbefore-card', id: 'notBeforeCard' });
+  const current = myNotBefore();
+  card.append(h('h2', { text: '¿A qué hora empiezas a cantar?' }));
+  if (current) {
+    card.append(
+      h('p', { class: 'hint', text: 'Tus canciones entran a la cola el ' + fmtDateTime(current) + ', en el lugar que les toque, sin brincar a nadie.' }),
+      h('button', { class: 'btn ghost block', type: 'button', text: 'Quitar la hora: entro desde ya', onclick: () => setMyNotBefore(null) }));
+  } else {
+    const input = h('input', { type: 'time', 'aria-label': 'Hora desde la que cantas' });
+    card.append(
+      h('p', { class: 'hint', text: 'Opcional. Si llegas tarde, di por ejemplo 9:30 p. m.: tus canciones se suman a la cola a esa hora y se les asigna turno, sin brincarse a los demás.' }),
+      h('div', { class: 'row' }, input,
+        h('button', { class: 'btn', type: 'button', text: 'Guardar hora', onclick: () => {
+          const t = timeToTimestamp(input.value);
+          if (!t) return toast('Elige una hora.');
+          setMyNotBefore(t);
+        } })));
+  }
+  return card;
+}
+
+/** "21:30" a fecha/hora: el día de la sala programada (o hoy); si ya pasó, mañana. */
+function timeToTimestamp(value) {
+  const m = /^(\d{1,2}):(\d{2})$/.exec(value || '');
+  if (!m) return null;
+  const reference = Math.max(now(), (S.meta && S.meta.scheduledAt) || 0);
+  const d = new Date(reference);
+  d.setHours(Number(m[1]), Number(m[2]), 0, 0);
+  if (d.getTime() <= reference) d.setDate(d.getDate() + 1);
+  return d.getTime();
+}
+
+async function setMyNotBefore(t) {
+  await S.backend.update(rp('people/' + S.me.pid), { notBefore: t || null });
+  // La hora también aplica a las canciones que ya apunté y siguen en cola.
+  const mine = toList(S.queue).filter((i) => i.pid === S.me.pid && i.status === 'queued');
+  for (const it of mine) await S.backend.update(rp('queue/' + it.id), { notBefore: t || null });
+  toast(t ? 'Listo: entras a la cola el ' + fmtDateTime(t) + '.' : 'Listo: tus canciones entran a la cola desde ya.');
+  refreshAll();
+}
+
 function buildBuscar() {
   const v = views.buscar;
   const input = h('input', { type: 'search', id: 'q', placeholder: 'Busca una canción o un artista', autocomplete: 'off', 'aria-label': 'Buscar canción' });
   input.addEventListener('input', () => { S.query = input.value; updateBuscar(); });
   v.append(
+    h('div', { id: 'notBeforeBox' }),
     input,
     h('div', { class: 'chips', id: 'genreChips' }),
     h('div', { class: 'songs', id: 'results' }),
@@ -379,6 +454,8 @@ function buildBuscar() {
 }
 
 function updateBuscar() {
+  const nbBox = $('notBeforeBox');
+  if (nbBox) { clear(nbBox); nbBox.append(notBeforeCard()); }
   if (!S.catalog) return;
   const chips = clear($('genreChips'));
   const mk = (label, val) => h('button', { type: 'button', 'aria-pressed': String(S.genre === val), onclick: () => { S.genre = val; updateBuscar(); }, text: label });
@@ -436,11 +513,19 @@ async function addSong(song, videoId) {
   const dup = toList(S.queue).some((i) => i.pid === S.me.pid && i.status === 'queued' && i.songId === song.id);
   if (dup) return toast('Esa canción ya está en tu lista.');
   const item = { pid: S.me.pid, name: S.me.name, songId: song.id, title: song.t, artist: song.a, x: song.x || 0, addedAt: now(), status: 'queued', passes: 0 };
+  const notBefore = myNotBefore();
+  if (notBefore) item.notBefore = notBefore;
   if (videoId) item.videoId = videoId;
   await S.backend.push(rp('queue'), item);
-  const pos = firstPositionOfPerson(order(), S.me.pid);
   toast('Apuntada: ' + song.t);
-  if (pos) setTimeout(() => toast('Tu primer turno va en el lugar ' + pos + '.'), 600);
+  if (notBefore) {
+    setTimeout(() => toast('Entra a la cola el ' + fmtDateTime(notBefore) + ', en el lugar que le toque.'), 600);
+  } else if (scheduledPending()) {
+    setTimeout(() => toast('La sala abre el ' + fmtDateTime(S.meta.scheduledAt) + '; tu turno ya quedó armado.'), 600);
+  } else {
+    const pos = firstPositionOfPerson(order(), S.me.pid);
+    if (pos) setTimeout(() => toast('Tu primer turno va en el lugar ' + pos + '.'), 600);
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -456,7 +541,10 @@ function updateLista() {
   for (const it of mine) {
     const pos = ord.findIndex((x) => x.id === it.id) + 1;
     songs.append(h('div', { class: 'song mine' },
-      h('div', { class: 'song-main' }, h('div', { class: 't', text: it.title }), h('div', { class: 'a', text: it.artist }), it.holdSlots ? h('div', { class: 'tags' }, h('span', { class: 'chip amber', text: 'Pasaste tu turno' })) : null),
+      h('div', { class: 'song-main' }, h('div', { class: 't', text: it.title }), h('div', { class: 'a', text: it.artist }),
+        (it.holdSlots || effectiveAt(it) > now()) ? h('div', { class: 'tags' },
+          it.holdSlots ? h('span', { class: 'chip amber', text: 'Pasaste tu turno' }) : null,
+          effectiveAt(it) > now() ? h('span', { class: 'chip amber', text: 'Entra a la cola el ' + fmtDateTime(it.notBefore) }) : null) : null),
       h('div', { class: 'row' }, h('span', { class: 'pos display', text: pos || '–', title: 'Lugar en la cola' }), h('button', { class: 'btn ghost small', type: 'button', onclick: () => S.backend.remove(rp('queue/' + it.id)), text: 'Quitar' }))));
   }
   v.append(songs);
@@ -498,17 +586,35 @@ function updateCola() {
   if (['waiting', 'starting', 'singing'].includes(ph)) {
     v.append(h('div', { class: 'banner info' }, h('p', { class: 'hint', text: ph === 'singing' ? 'Cantando ahora' : 'Turno de' }), h('h2', { text: S.state.name }), h('p', { text: S.state.title })));
   }
+  if (scheduledPending()) v.append(h('p', { class: 'hint', text: 'Sala programada para el ' + fmtDateTime(S.meta.scheduledAt) + '. Los turnos ya se están armando.' }));
+  if (paused()) v.append(h('p', { class: 'hint', text: 'En pausa: la cola se conserva tal cual.' }));
   const ord = order();
   if (!ord.length) v.append(h('p', { class: 'hint', text: 'No hay nadie esperando.' }));
   const songs = h('div', { class: 'songs' });
   ord.slice(0, 20).forEach((it, i) => songs.append(h('div', { class: 'song' + (it.pid === S.me.pid ? ' mine' : '') }, h('div', { class: 'song-main' }, h('div', { class: 't', text: it.name }), h('div', { class: 'a', text: it.title + ', ' + it.artist })), h('span', { class: 'pos display', text: i + 1 }))));
   v.append(songs);
+  const waiting = waitingItems(S.queue, now());
+  if (waiting.length) {
+    v.append(h('h2', { text: 'Entran a la cola a su hora' }));
+    const w = h('div', { class: 'songs' });
+    waiting.slice(0, 20).forEach((it) => w.append(h('div', { class: 'song' + (it.pid === S.me.pid ? ' mine' : '') }, h('div', { class: 'song-main' }, h('div', { class: 't', text: it.name }), h('div', { class: 'a', text: it.title + ', ' + it.artist })), h('span', { class: 'chip amber', text: fmtTime(it.notBefore) }))));
+    v.append(w);
+    v.append(h('p', { class: 'hint', text: 'A esa hora se suman a la cola y se les asigna turno, sin brincarse a nadie.' }));
+  }
   v.append(h('p', { class: 'hint', text: 'Nadie canta más de ' + S.settings.maxConsecutive + ' seguidas si hay alguien esperando.' }));
 }
 
 function updateMarcador() {
   const v = clear(views.marcador);
   const hist = sortHistory(S.history);
+  v.append(h('h2', { text: 'Últimas calificaciones' }));
+  const last = recentHistory(hist, 5);
+  if (!last.length) v.append(h('p', { class: 'hint', text: 'Aún no hay calificaciones.' }));
+  const recent = h('div', { class: 'songs' });
+  last.forEach((e) => recent.append(h('div', { class: 'song' + (e.pid === S.me.pid ? ' mine' : '') },
+    h('div', { class: 'song-main' }, h('div', { class: 't', text: e.name }), h('div', { class: 'a', text: e.title + (e.artist ? ', ' + e.artist : '') + (typeof e.score === 'number' ? ' · ' + starsText(starsFor(e.score)) : ' · sin calificar') })),
+    h('span', { class: 'pos display', text: typeof e.score === 'number' ? e.score : '–' }))));
+  v.append(recent);
   v.append(h('h2', { text: 'Marcador de la noche' }));
   const lb = leaderboard(hist, 10);
   if (!lb.length) v.append(h('p', { class: 'hint', text: 'Aún no hay calificaciones.' }));
@@ -543,7 +649,7 @@ function updateLyricSubs() {
   const need = needLyrics();
   if (need && !S.lyricSubs.length) {
     S.lyricSubs.push(S.backend.on(rp('lyrics'), (v) => { S.lyrics = v; applyLyrics(); updateLetra(); }));
-    S.lyricSubs.push(S.backend.on(rp('sync'), (v) => { S.sync = v; }));
+    S.lyricSubs.push(S.backend.on(rp('sync'), (v) => { S.sync = v; showSharedOffset(); }));
     S.lyricSubs.push(S.backend.on(rp('live'), (v) => { S.live = v; updateLive(); }));
   } else if (!need && S.lyricSubs.length) {
     S.lyricSubs.forEach((u) => u && u());
@@ -556,7 +662,9 @@ function lyricTime() {
   const s = S.sync;
   if (!s || !S.lyrics || S.lyrics.qid !== s.qid) return 0;
   const base = s.playing ? s.t + (now() - s.at) / 1000 : s.t;
-  return base + (s.offset || 0) + S.adjust;
+  // Un solo ajuste para todos: el que publica la pantalla grande. Si en el
+  // celular se adelanta o atrasa la letra, cambia también en la laptop.
+  return base + (s.offset || 0);
 }
 
 function buildLetra() {
@@ -567,17 +675,40 @@ function buildLetra() {
     h('div', { class: 'phone-lyrics', id: 'phoneLyrics', hidden: true }),
     h('div', { id: 'letraLive' }),
     h('div', { class: 'sync-tools', id: 'syncTools', hidden: true },
-      h('button', { class: 'btn ghost small', type: 'button', onclick: () => setAdjust(S.adjust - 0.1), text: 'Letra −0.1 s' }),
+      h('button', { class: 'btn ghost small', type: 'button', onclick: () => adjustSharedOffset(-0.1), text: 'Letra −0.1 s' }),
       h('span', { class: 'hint', id: 'adjVal' }),
-      h('button', { class: 'btn ghost small', type: 'button', onclick: () => setAdjust(S.adjust + 0.1), text: 'Letra +0.1 s' })),
+      h('button', { class: 'btn ghost small', type: 'button', onclick: () => adjustSharedOffset(0.1), text: 'Letra +0.1 s' })),
     h('div', { id: 'letraNote' }));
   lyricsView = new LyricsView($('phoneLyrics'), lyricTime, { before: 0, after: 2 });
 }
 
-function setAdjust(v) {
-  S.adjust = Math.round(v * 10) / 10;
-  store.set('adj', S.adjust);
-  $('adjVal').textContent = 'Ajuste ' + (S.adjust >= 0 ? '+' : '') + S.adjust.toFixed(1) + ' s';
+/** Ajuste de letra vigente: el compartido que publica la pantalla grande. */
+function sharedOffset() {
+  if (S.sync && S.sync.qid === S.state.qid && typeof S.sync.offset === 'number') return S.sync.offset;
+  if (S.lyrics && S.lyrics.qid === S.state.qid && typeof S.lyrics.offset === 'number') return S.lyrics.offset;
+  return 0;
+}
+
+function showSharedOffset() {
+  const el = $('adjVal');
+  if (!el) return;
+  const v = sharedOffset();
+  el.textContent = 'Ajuste ' + (v >= 0 ? '+' : '') + v.toFixed(1) + ' s (en la laptop también)';
+}
+
+/**
+ * Adelanta o atrasa el coloreado de la letra para TODOS: se manda el ajuste a
+ * la pantalla grande, que lo aplica, lo publica a los celulares y lo guarda
+ * para la próxima vez que se cante esta canción.
+ */
+async function adjustSharedOffset(delta) {
+  if (!myTurn()) {
+    toast('El ajuste de la letra lo hace quien está cantando, y se aplica también en la laptop.');
+    return;
+  }
+  const id = genKey();
+  await S.backend.set(rp('commands/' + id), { type: 'offset', delta, qid: S.state.qid, pid: S.me.pid, at: now() });
+  toast(delta > 0 ? 'Letra adelantada 0.1 s en el celular y en la laptop.' : 'Letra atrasada 0.1 s en el celular y en la laptop.');
 }
 
 function applyLyrics() {
@@ -610,7 +741,7 @@ let letraSig = '';
 function updateLetra() {
   if (!views.letra || views.letra.hidden) return;
   const ph = phase();
-  const sig = JSON.stringify([ph, S.state.qid, S.state.pid, S.state.score, S.state.deadline, S.me && S.me.pid, !!(S.lyrics && S.lyrics.qid === S.state.qid), !!(S.lyrics && S.lyrics.lines), !!(S.lyrics && S.lyrics.plain), S.lyrics && S.lyrics.videoReady, S.settings.passSpots, S.adjust]);
+  const sig = JSON.stringify([ph, scheduledPending(), paused(), S.state.qid, S.state.pid, S.state.score, S.state.deadline, S.me && S.me.pid, !!(S.lyrics && S.lyrics.qid === S.state.qid), !!(S.lyrics && S.lyrics.lines), !!(S.lyrics && S.lyrics.plain), S.lyrics && S.lyrics.videoReady, S.settings.passSpots, sharedOffset()]);
   if (sig === letraSig) return;
   letraSig = sig;
   const head = clear($('letraHead'));
@@ -620,7 +751,7 @@ function updateLetra() {
   const mine = myTurn();
   const lyr = $('phoneLyrics');
   const syncT = $('syncTools');
-  setAdjust(S.adjust);
+  showSharedOffset();
 
   if (ph === 'result' && S.state.pid === S.me.pid) {
     lyr.hidden = true;
@@ -639,7 +770,13 @@ function updateLetra() {
   if (!['waiting', 'starting', 'singing'].includes(ph)) {
     lyr.hidden = true;
     syncT.hidden = true;
-    head.append(h('div', { class: 'banner info' }, h('h2', { text: 'Nadie está cantando ahora' }), h('p', { class: 'hint', text: 'Aquí verás la letra cuando alguien cante. Si te toca a ti, aparece solita.' })));
+    const idleTitle = scheduledPending() ? 'Sala programada' : paused() ? 'En pausa' : 'Nadie está cantando ahora';
+    const idleText = scheduledPending()
+      ? 'Empieza el ' + fmtDateTime(S.meta.scheduledAt) + '. Apunta tus canciones en Buscar; aquí verás la letra cuando empiece.'
+      : paused()
+        ? 'La cola se conserva. Aquí verás la letra en cuanto el anfitrión reanude.'
+        : 'Aquí verás la letra cuando alguien cante. Si te toca a ti, aparece solita.';
+    head.append(h('div', { class: 'banner info' }, h('h2', { text: idleTitle }), h('p', { class: 'hint', text: idleText })));
     return;
   }
 
@@ -741,7 +878,10 @@ function updateControl() {
   const row = (label, type, cls = '', show = true) => (show ? h('button', { class: 'btn block ' + cls, type: 'button', onclick: () => sendCommand(type, S.state.qid), text: label }) : null);
   v.append(
     h('div', { class: 'songs' },
-      row('Llamar al siguiente', 'next', 'mint', ['idle', 'result'].includes(ph)),
+      row('Abrir ahora', 'open', 'mint', scheduledPending()),
+      row('Pausar entre canciones', 'pause', 'amber', !scheduledPending() && !paused() && ['idle', 'result'].includes(ph)),
+      row('Reanudar', 'resume', 'mint', paused()),
+      row('Llamar al siguiente', 'next', 'mint', ['idle', 'result'].includes(ph) && !scheduledPending() && !paused()),
       row('Empezar ya', 'start', 'mint', ph === 'waiting'),
       row('Pasar su turno', 'passhost', 'amber', ph === 'waiting'),
       row('Saltar', 'skip', 'ghost', ['waiting', 'starting', 'singing'].includes(ph)),

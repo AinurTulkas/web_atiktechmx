@@ -105,6 +105,38 @@ export const fmtClock = (sec) => {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 };
 
+/** "24 de diciembre, 8:00 p. m." en la zona horaria del dispositivo. */
+export function fmtDateTime(ms) {
+  if (!ms) return '';
+  try {
+    return new Intl.DateTimeFormat('es-MX', { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(ms));
+  } catch {
+    return new Date(ms).toLocaleString('es-MX');
+  }
+}
+
+/** "9:30 p. m." en la zona horaria del dispositivo. */
+export function fmtTime(ms) {
+  if (!ms) return '';
+  try {
+    return new Intl.DateTimeFormat('es-MX', { hour: 'numeric', minute: '2-digit' }).format(new Date(ms));
+  } catch {
+    return new Date(ms).toLocaleTimeString('es-MX');
+  }
+}
+
+/** Cuenta regresiva corta: "en 9 días", "en 3 h 20 min", "en 45 min", "ahora". */
+export function fmtCountdown(ms, from = Date.now()) {
+  const diff = ms - from;
+  if (diff <= 0) return 'ahora';
+  const min = Math.ceil(diff / 60000);
+  if (min < 60) return 'en ' + min + ' min';
+  const h = Math.floor(min / 60);
+  if (h < 48) return 'en ' + h + ' h' + (min % 60 ? ' ' + (min % 60) + ' min' : '');
+  const d = Math.floor(h / 24);
+  return 'en ' + d + (d === 1 ? ' día' : ' días');
+}
+
 export const basePath = () => new URL('./', window.location.href).href;
 export const guestUrl = (code) => basePath() + 'cantar.html?sala=' + encodeURIComponent(code);
 export const screenUrl = (code) => basePath() + 'pantalla.html?sala=' + encodeURIComponent(code);

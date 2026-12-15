@@ -25,10 +25,28 @@ export function sortHistory(historyMap) {
   return toList(historyMap).sort(byTime);
 }
 
-export function queuedItems(queueMap) {
+/**
+ * Hora en que una canción entra de verdad a la cola. Si la persona dijo
+ * "canto después de las 9:30" (notBefore), entra a esa hora: se forma detrás
+ * de quienes ya esperaban y delante de quienes se apunten después, sin
+ * brincarse a nadie ni cantar a la hora exacta.
+ */
+export function effectiveAt(item) {
+  return Math.max(item.addedAt || 0, item.notBefore || 0);
+}
+
+/** Canciones en cola que ya pueden cantarse a la hora `nowMs`. */
+export function queuedItems(queueMap, nowMs = Date.now()) {
   return toList(queueMap)
-    .filter((i) => i.status === 'queued')
-    .sort((a, b) => (a.addedAt || 0) - (b.addedAt || 0));
+    .filter((i) => i.status === 'queued' && effectiveAt(i) <= nowMs)
+    .sort((a, b) => effectiveAt(a) - effectiveAt(b) || (a.addedAt || 0) - (b.addedAt || 0));
+}
+
+/** Canciones apuntadas que todavía esperan su hora ("canto después de las…"). */
+export function waitingItems(queueMap, nowMs = Date.now()) {
+  return toList(queueMap)
+    .filter((i) => i.status === 'queued' && (i.notBefore || 0) > nowMs)
+    .sort((a, b) => effectiveAt(a) - effectiveAt(b) || (a.addedAt || 0) - (b.addedAt || 0));
 }
 
 /**
@@ -38,7 +56,7 @@ export function queuedItems(queueMap) {
  * Regla: nadie canta más de `maxConsecutive` seguidas si hay otra persona esperando.
  * Un "pase" retiene el elemento `holdSlots` turnos contados desde `passedAt`.
  */
-export function buildOrder(queueMap, historial, actual, settings) {
+export function buildOrder(queueMap, historial, actual, settings, nowMs = Date.now()) {
   const s = { ...DEFAULT_SETTINGS, ...(settings || {}) };
   const seq = historial.map((h) => h.pid);
   if (actual) seq.push(actual.pid);
@@ -46,7 +64,7 @@ export function buildOrder(queueMap, historial, actual, settings) {
   let run = 0;
   for (let i = seq.length - 1; i >= 0 && seq[i] === lastPid; i--) run++;
 
-  let pool = queuedItems(queueMap);
+  let pool = queuedItems(queueMap, nowMs);
   const histLen = historial.length + (actual ? 1 : 0);
   const order = [];
   let picks = 0;
@@ -120,6 +138,15 @@ export function leaderboard(historial, limit = 10) {
     if (!cur || h.score > cur.score) best.set(h.pid, h);
   }
   return [...best.values()].sort((a, b) => b.score - a.score || (a.at || 0) - (b.at || 0)).slice(0, limit);
+}
+
+/**
+ * Historial visible: las últimas interpretaciones, de la más reciente a la
+ * más antigua. Incluye las que no tuvieron calificación (score null), a
+ * diferencia del marcador, que solo guarda la mejor de cada persona.
+ */
+export function recentHistory(historial, limit = 5) {
+  return [...historial].sort((a, b) => (b.at || 0) - (a.at || 0)).slice(0, limit);
 }
 
 /** Mejores puntajes por canción (para los duelos). */

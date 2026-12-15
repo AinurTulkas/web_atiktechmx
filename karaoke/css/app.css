@@ -263,3 +263,16 @@ dialog .stack { display: grid; gap: 14px; }
 .my-rooms .btn { text-align: left; }
 .my-room-row { flex-wrap: nowrap; }
 .my-room-row .grow { text-align: left; }
+
+/* ---------- Salas programadas, pausa, historial e invitar ---------- */
+select, input[type="datetime-local"], input[type="time"] {
+  width: 100%; font: inherit; color: var(--cream); background: #10143a; border: 2px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  color-scheme: dark;
+}
+.invite-box { justify-items: center; text-align: center; }
+.invite-box canvas { width: min(72vw, 260px); height: min(72vw, 260px); border-radius: 14px; background: #fff; }
+.invite-box .code { font-size: 2.6rem; color: var(--amber); line-height: 1; letter-spacing: 0.08em; }
+.invite-box .btn { width: 100%; }
+.notbefore-card { display: grid; gap: 10px; }
+.notbefore-card .row { flex-wrap: nowrap; }
+.notbefore-card input[type="time"] { flex: 1; min-height: 48px; font-size: 16px; }

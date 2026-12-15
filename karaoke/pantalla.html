@@ -21,6 +21,7 @@
     <span id="peopleChip" class="chip" hidden></span>
     <span id="modeChip" class="chip" hidden></span>
     <span id="micChip" class="chip coral">Micrófono apagado</span>
+    <span id="roomStateChip" class="chip amber" hidden></span>
     <span class="grow"></span>
     <button id="btnMic" class="btn ghost small" type="button">Micrófono</button>
     <button id="btnSettings" class="btn ghost small" type="button">Reglas</button>
@@ -60,10 +61,14 @@
     </div>
     <div class="panel"><h2>Siguientes</h2><ol class="list" id="nextList"></ol></div>
     <div class="panel"><h2>Marcador de la noche</h2><ol class="list" id="boardList"></ol></div>
+    <div class="panel"><h2>Últimas calificaciones</h2><ol class="list" id="recentList"></ol></div>
     <div class="video-box" id="videoBox"><div id="ytPlayer"></div></div>
   </aside>
 
   <footer class="host-bar" id="bar">
+    <button id="btnOpenRoom" class="btn mint" type="button" hidden>Abrir ahora</button>
+    <button id="btnPause" class="btn amber" type="button" hidden>Pausar</button>
+    <button id="btnResumePause" class="btn mint" type="button" hidden>Reanudar</button>
     <button id="btnNext" class="btn mint" type="button" hidden>Llamar al siguiente</button>
     <button id="btnStart" class="btn mint" type="button" hidden>Empezar ya</button>
     <button id="btnPass" class="btn amber" type="button" hidden>Pasar su turno</button>
@@ -84,6 +89,9 @@
     <p class="hint" id="startInfo"></p>
     <div class="field"><label for="hostName">Tu nombre de anfitrión</label>
       <input id="hostName" type="text" maxlength="24" placeholder="Ej. Malthus" autocomplete="nickname"></div>
+    <div class="field"><label for="schedAt">Programar para (opcional)</label>
+      <input id="schedAt" type="datetime-local">
+      <p class="hint">Déjalo vacío para abrirla de inmediato. Si programas, por ejemplo el 24 a las 8:00 p. m., puedes compartir el QR desde hoy: los invitados apuntan canciones y los turnos se van armando. La sala se abre cuando tú toques «Abrir ahora».</p></div>
     <button id="btnCreate" class="btn big" type="button">Crear sala nueva</button>
     <div id="myRooms" class="my-rooms" hidden>
       <h3>Mis salas</h3>
@@ -126,6 +134,7 @@
 <dialog id="dlgSettings">
   <h2>Reglas de la sala</h2>
   <div class="stack">
+    <div class="field"><label for="sSched">Fecha y hora programada</label><input id="sSched" type="datetime-local"><p class="hint" id="sSchedHint">Solo se puede cambiar antes de abrir la sala.</p></div>
     <div class="field"><label for="sDiff">Dificultad de la calificación</label><select id="sDiff"><option value="fiesta">Fiesta (muy tolerante)</option><option value="normal">Normal</option><option value="pro">Pro</option></select></div>
     <div class="field"><label for="sMaxCons">Canciones seguidas por persona</label><input id="sMaxCons" type="number" min="1" max="5"><p class="hint">Si nadie más está esperando, puede seguir.</p></div>
     <div class="field"><label for="sReady">Segundos para decir "estoy listo"</label><input id="sReady" type="number" min="10" max="300"></div>
