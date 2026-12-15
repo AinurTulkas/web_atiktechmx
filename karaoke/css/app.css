@@ -153,9 +153,9 @@ dialog .stack { display: grid; gap: 14px; }
 .duel.gana { background: var(--mint); color: #08281c; }
 .duel.pierde { background: var(--amber); color: #3b2a00; }
 
-.floaters { position: absolute; right: 18px; bottom: 80px; top: 80px; width: 220px; pointer-events: none; overflow: hidden; z-index: 4; }
-.floater { position: absolute; bottom: -40px; right: calc(var(--x, 20) * 1px); background: rgba(246, 239, 226, 0.95); color: var(--ink); padding: 6px 12px; border-radius: 999px; font-weight: 700; white-space: nowrap; animation: floatUp 3.6s ease-out forwards; font-size: 1.1rem; }
-.floater b { font-size: 1.5rem; margin-right: 4px; }
+.floaters { position: absolute; right: 12px; bottom: 80px; top: 80px; width: min(380px, 55vw); pointer-events: none; overflow: visible; z-index: 4; }
+.floater { position: absolute; bottom: -40px; right: calc(var(--x, 12) * 1px); max-width: 100%; background: rgba(246, 239, 226, 0.95); color: var(--ink); padding: 8px 16px; border-radius: 999px; font-weight: 700; line-height: 1.25; white-space: nowrap; animation: floatUp 3.6s ease-out forwards; font-size: 1.1rem; }
+.floater b { font-size: 1.5rem; line-height: 1; vertical-align: -0.18em; margin-right: 6px; }
 @keyframes floatUp { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-520px); opacity: 0; } }
 .ovation { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; pointer-events: none; }
 .ovation span { font-size: clamp(3rem, 10vw, 8rem); color: var(--amber); text-shadow: 0 4px 0 var(--pink); animation: pop 2.6s ease-out forwards; }

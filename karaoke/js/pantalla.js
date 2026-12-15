@@ -856,7 +856,7 @@ function onReactions(map) {
 function spawnFloater(r) {
   const box = $('floaters');
   if (box.children.length > 14) return;
-  const el = h('div', { class: 'floater', style: '--x:' + Math.floor(Math.random() * 120) }, r.kind === 'emoji' ? h('b', { text: r.v }) : null, r.kind === 'emoji' ? r.name : r.v + ' ' + r.name);
+  const el = h('div', { class: 'floater', style: '--x:' + Math.floor(Math.random() * 48) }, r.kind === 'emoji' ? h('b', { text: r.v }) : null, r.kind === 'emoji' ? r.name : r.v + ' ' + r.name);
   box.appendChild(el);
   setTimeout(() => el.remove(), 3800);
 }
