@@ -61,7 +61,7 @@ export class VoiceEngine {
     this.ensureContext();
     await this.ctx.resume();
     this.stopInput();
-    const audio = { echoCancellation: this.constraints.echo, noiseSuppression: this.constraints.ns, autoGainControl: this.constraints.agc };
+    const audio = { echoCancellation: this.constraints.echo, noiseSuppression: this.constraints.ns, autoGainControl: this.constraints.agc, voiceIsolation: false };
     if (deviceId) audio.deviceId = { exact: deviceId };
     let stream;
     try {
@@ -163,9 +163,12 @@ export class VoiceEngine {
   }
 
   applyChannel(use) {
-    const g = { mix: [0.5, 0.5], left: [1, 0], right: [0, 1] }[use] || [0.5, 0.5];
-    this.ch.gL.gain.value = g[0];
-    this.ch.gR.gain.value = g[1];
+    const g = { mix: [1, 1], left: [1, 0], right: [0, 1] }[use] || [1, 1];
+    const t = this.ctx ? this.ctx.currentTime : 0;
+    for (const [node, v] of [[this.ch.gL, g[0]], [this.ch.gR, g[1]]]) {
+      if (node.gain.setTargetAtTime) node.gain.setTargetAtTime(v, t, 0.04);
+      else node.gain.value = v;
+    }
     this.ch.cur = use;
   }
 
@@ -183,7 +186,7 @@ export class VoiceEngine {
     if (target !== c.cur) {
       c.pendingN = c.pending === target ? c.pendingN + 1 : 1;
       c.pending = target;
-      if (c.pendingN >= 3) {
+      if (c.pendingN >= 8) {
         this.applyChannel(target);
         c.pending = null;
         c.pendingN = 0;
@@ -210,11 +213,11 @@ export class VoiceEngine {
     conv.buffer = ir;
     const master = ctx.createGain();
     const comp = ctx.createDynamicsCompressor();
-    comp.threshold.value = -20;
-    comp.knee.value = 12;
-    comp.ratio.value = 8;
-    comp.attack.value = 0.003;
-    comp.release.value = 0.2;
+    comp.threshold.value = -12;
+    comp.knee.value = 18;
+    comp.ratio.value = 3;
+    comp.attack.value = 0.01;
+    comp.release.value = 0.25;
     this.tap.connect(dry);
     dry.connect(master);
     this.tap.connect(conv);
@@ -239,7 +242,7 @@ export class VoiceEngine {
     const on = force === undefined ? this.amplify : force;
     this.voice.master.gain.setTargetAtTime(on ? this.volume * this.volume * 1.5 : 0, this.ctx.currentTime, 0.03);
     this.voice.dry.gain.value = 1;
-    this.voice.wet.gain.value = this.reverb * 0.8;
+    this.voice.wet.gain.value = this.reverb * 0.4;
   }
 
   setAmplify(on) { this.amplify = on; this.applyVoice(); }
@@ -350,10 +353,10 @@ export class VoiceEngine {
 
     // Protección contra silbidos
     if (this.amplify) {
-      this.loud = level > 0.35 ? this.loud + dt : Math.max(0, this.loud - dt);
-      if (this.loud > 0.4) {
+      this.loud = level > 0.55 ? this.loud + dt : Math.max(0, this.loud - dt);
+      if (this.loud > 0.7) {
         this.loud = 0;
-        this.volume = Math.max(0.05, this.volume * 0.65);
+        this.volume = Math.max(0.05, this.volume * 0.8);
         this.applyVoice();
         if (this.onFeedback) this.onFeedback(this.volume);
       }

@@ -1093,12 +1093,11 @@ async function activateMic(deviceId) {
 async function cleanMic() {
   const E = S.engine;
   E.constraints = { echo: false, ns: false, agc: false };
-  E.amplify = false;
   ['echo', 'ns', 'agc'].forEach((k) => store.set(k, false));
   $('chkEcho').checked = false;
   $('chkNs').checked = false;
   $('chkAgc').checked = false;
-  $('chkAmp').checked = false;
+  $('chkAmp').checked = E.amplify;
   if (E.active) await activateMic(E.deviceId);
   else E.applyVoice(false);
 }
@@ -1262,7 +1261,20 @@ function wireUi() {
   $('chkEcho').addEventListener('change', (e) => { S.engine.constraints.echo = e.target.checked; reopen(); });
   $('chkNs').addEventListener('change', (e) => { S.engine.constraints.ns = e.target.checked; reopen(); });
   $('chkAgc').addEventListener('change', (e) => { S.engine.constraints.agc = e.target.checked; reopen(); });
-  $('chkAmp').addEventListener('change', (e) => { S.engine.setAmplify(e.target.checked); $('micWarn').hidden = true; });
+  $('chkAmp').addEventListener('change', async (e) => {
+    const E = S.engine;
+    E.setAmplify(e.target.checked);
+    $('micWarn').hidden = true;
+    if (e.target.checked && (E.constraints.echo || E.constraints.ns || E.constraints.agc)) {
+      E.constraints = { echo: false, ns: false, agc: false };
+      ['echo', 'ns', 'agc'].forEach((k) => store.set(k, false));
+      $('chkEcho').checked = false;
+      $('chkNs').checked = false;
+      $('chkAgc').checked = false;
+      if (E.active) await activateMic(E.deviceId);
+      toast('Apagué eco, supresión de ruido y volumen automático: recortaban la voz con la música de fondo.', 7000);
+    }
+  });
   $('micVol').addEventListener('input', (e) => { S.engine.setVolume(+e.target.value / 100); $('micVolVal').textContent = e.target.value + ' %'; store.set('vol', S.engine.volume); });
   $('micRev').addEventListener('input', (e) => { S.engine.setReverb(+e.target.value / 100); $('micRevVal').textContent = e.target.value + ' %'; store.set('rev', S.engine.reverb); });
   $('micOut').addEventListener('change', async (e) => {
