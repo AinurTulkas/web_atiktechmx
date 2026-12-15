@@ -64,7 +64,7 @@ export class VoiceEngine {
     const audio = {
       echoCancellation: this.constraints.echo, noiseSuppression: this.constraints.ns, autoGainControl: this.constraints.agc, voiceIsolation: false,
       googEchoCancellation: this.constraints.echo, googNoiseSuppression: this.constraints.ns, googAutoGainControl: this.constraints.agc,
-      googHighpassFilter: false, googTypingNoiseDetection: false,
+      googHighpassFilter: false, googTypingNoiseDetection: false, latency: { ideal: 0 },
     };
     if (deviceId) audio.deviceId = { exact: deviceId };
     let stream;
@@ -97,7 +97,8 @@ export class VoiceEngine {
     this.tap.connect(this.analyser);
     this.buildVoice();
     this.startLoop();
-    return { label: this.label, settings };
+    const latencyMs = Math.round(((this.ctx.baseLatency || 0) + (this.ctx.outputLatency || 0)) * 1000);
+    return { label: this.label, settings, latencyMs, contextRate: this.ctx.sampleRate };
   }
 
   stopInput() {

@@ -1071,7 +1071,7 @@ async function activateMic(deviceId) {
     await refreshMicDevices();
     const s = info.settings || {};
     const on = [s.echoCancellation && 'eco', s.noiseSuppression && 'ruido', s.autoGainControl && 'volumen automático'].filter(Boolean);
-    $('micStatus').textContent = 'Micrófono activo: ' + (info.label || 'sin nombre') + (s.sampleRate ? ' · ' + s.sampleRate + ' Hz' : '') + (s.channelCount ? ' · ' + s.channelCount + (s.channelCount === 1 ? ' canal' : ' canales') : '') + (on.length ? '. Procesamiento activo: ' + on.join(', ') + '.' : '. Sin procesamiento del navegador.');
+    $('micStatus').textContent = 'Micrófono activo: ' + (info.label || 'sin nombre') + (s.sampleRate ? ' · ' + s.sampleRate + ' Hz' : '') + (s.channelCount ? ' · ' + s.channelCount + (s.channelCount === 1 ? ' canal' : ' canales') : '') + (info.latencyMs ? ' · retardo de salida ~' + info.latencyMs + ' ms' : '') + (on.length ? '. Procesamiento activo: ' + on.join(', ') + '.' : '. Sin procesamiento del navegador.');
     $('micStatus').className = 'status ok';
     $('btnCalib').disabled = false;
     $('chkAmp').disabled = false;
