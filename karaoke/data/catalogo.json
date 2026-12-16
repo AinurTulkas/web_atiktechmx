@@ -92,7 +92,8 @@
    "id": "la-arrolladora-banda-el-limo--el-final-de-nuestra-historia",
    "g": "Banda",
    "t": "El final de nuestra historia",
-   "a": "La Arrolladora Banda El Limón de René Camacho"
+   "a": "La Arrolladora Banda El Limón de René Camacho",
+   "p": 79
   },
   {
    "id": "la-arrolladora-banda-el-limo--mi-segunda-vida",
@@ -104,7 +105,8 @@
    "id": "la-arrolladora-banda-el-limo--ya-es-muy-tarde",
    "g": "Banda",
    "t": "Ya es muy tarde",
-   "a": "La Arrolladora Banda El Limón de René Camacho"
+   "a": "La Arrolladora Banda El Limón de René Camacho",
+   "p": 78
   },
   {
    "id": "la-arrolladora-banda-el-limo--ya-te-perdi-la-fe",
@@ -236,7 +238,8 @@
    "id": "jenni-rivera--inolvidable",
    "g": "Banda",
    "t": "Inolvidable",
-   "a": "Jenni Rivera"
+   "a": "Jenni Rivera",
+   "p": 55
   },
   {
    "id": "jenni-rivera--la-gran-senora",
@@ -290,7 +293,8 @@
    "id": "julion-alvarez-y-su-norteno---regalo-de-dios",
    "g": "Banda",
    "t": "Regalo de Dios",
-   "a": "Julión Álvarez y su Norteño Banda"
+   "a": "Julión Álvarez y su Norteño Banda",
+   "p": 71
   },
   {
    "id": "julion-alvarez-y-su-norteno---lo-tienes-todo",
@@ -326,7 +330,8 @@
    "id": "julion-alvarez-y-su-norteno---te-hubieras-ido-antes",
    "g": "Banda",
    "t": "Te hubieras ido antes",
-   "a": "Julión Álvarez y su Norteño Banda"
+   "a": "Julión Álvarez y su Norteño Banda",
+   "p": 73
   },
   {
    "id": "julion-alvarez-y-su-norteno---cero-empatia",
@@ -345,7 +350,8 @@
    "id": "julion-alvarez-y-su-norteno---terrenal",
    "g": "Banda",
    "t": "Terrenal",
-   "a": "Julión Álvarez y su Norteño Banda"
+   "a": "Julión Álvarez y su Norteño Banda",
+   "p": 74
   },
   {
    "id": "julion-alvarez-y-su-norteno---afuera-esta-lloviendo",
@@ -363,7 +369,8 @@
    "id": "julion-alvarez-y-su-norteno---y-asi-fue",
    "g": "Banda",
    "t": "Y así fue",
-   "a": "Julión Álvarez y su Norteño Banda"
+   "a": "Julión Álvarez y su Norteño Banda",
+   "p": 75
   },
   {
    "id": "julion-alvarez-y-su-norteno---la-maria",
@@ -381,7 +388,8 @@
    "id": "intocable--y-todo-para-que",
    "g": "Norteño y regional",
    "t": "Y todo para qué",
-   "a": "Intocable"
+   "a": "Intocable",
+   "p": 48
   },
   {
    "id": "intocable--fuerte-no-soy",
@@ -406,7 +414,8 @@
    "id": "intocable--ensename-a-olvidarte",
    "g": "Norteño y regional",
    "t": "Enséñame a olvidarte",
-   "a": "Intocable"
+   "a": "Intocable",
+   "p": 49
   },
   {
    "id": "intocable--alguien-te-va-a-hacer-llorar",
@@ -436,13 +445,15 @@
    "id": "los-tigres-del-norte--golpes-en-el-corazon",
    "g": "Norteño y regional",
    "t": "Golpes en el corazón",
-   "a": "Los Tigres del Norte"
+   "a": "Los Tigres del Norte",
+   "p": 88
   },
   {
    "id": "los-tigres-del-norte--ni-parientes-somos",
    "g": "Norteño y regional",
    "t": "Ni parientes somos",
-   "a": "Los Tigres del Norte"
+   "a": "Los Tigres del Norte",
+   "p": 87
   },
   {
    "id": "los-tigres-del-norte--la-mesa-del-rincon",
@@ -454,7 +465,8 @@
    "id": "ramon-ayala-y-sus-bravos-del--tragos-amargos",
    "g": "Norteño y regional",
    "t": "Tragos amargos",
-   "a": "Ramón Ayala y sus Bravos del Norte"
+   "a": "Ramón Ayala y sus Bravos del Norte",
+   "p": 122
   },
   {
    "id": "los-cadetes-de-linares--dos-coronas-a-mi-madre",
@@ -472,13 +484,15 @@
    "id": "bobby-pulido--desvelado",
    "g": "Norteño y regional",
    "t": "Desvelado",
-   "a": "Bobby Pulido"
+   "a": "Bobby Pulido",
+   "p": 12
   },
   {
    "id": "bobby-pulido--se-murio-de-amor",
    "g": "Norteño y regional",
    "t": "Se murió de amor",
-   "a": "Bobby Pulido"
+   "a": "Bobby Pulido",
+   "p": 14
   },
   {
    "id": "joan-sebastian--secreto-de-amor",
@@ -514,13 +528,15 @@
    "id": "christian-nodal--de-los-besos-que-te-di",
    "g": "Norteño y regional",
    "t": "De los besos que te di",
-   "a": "Christian Nodal"
+   "a": "Christian Nodal",
+   "p": 33
   },
   {
    "id": "christian-nodal--adios-amor",
    "g": "Norteño y regional",
    "t": "Adiós amor",
-   "a": "Christian Nodal"
+   "a": "Christian Nodal",
+   "p": 32
   },
   {
    "id": "christian-nodal--probablemente",
@@ -532,7 +548,8 @@
    "id": "christian-nodal--ya-no-somos-ni-seremos",
    "g": "Norteño y regional",
    "t": "Ya no somos ni seremos",
-   "a": "Christian Nodal"
+   "a": "Christian Nodal",
+   "p": 29
   },
   {
    "id": "christian-nodal--botella-tras-botella",
@@ -570,7 +587,8 @@
    "id": "christian-nodal--la-sinverguenza",
    "g": "Norteño y regional",
    "t": "La sinvergüenza",
-   "a": "Christian Nodal"
+   "a": "Christian Nodal",
+   "p": 31
   },
   {
    "id": "christian-nodal--ayayay",
@@ -583,13 +601,15 @@
    "g": "Norteño y regional",
    "t": "Que vuelvas",
    "a": "Carín León",
-   "c": "Grupo Frontera"
+   "c": "Grupo Frontera",
+   "p": 24
   },
   {
    "id": "carin-leon--primera-cita",
    "g": "Norteño y regional",
    "t": "Primera cita",
-   "a": "Carín León"
+   "a": "Carín León",
+   "p": 21
   },
   {
    "id": "carin-leon--no-es-por-aca",
@@ -613,7 +633,8 @@
    "id": "carin-leon--tu",
    "g": "Norteño y regional",
    "t": "Tú",
-   "a": "Carín León"
+   "a": "Carín León",
+   "p": 23
   },
   {
    "id": "carin-leon--el-amor-de-tu-vida",
@@ -770,7 +791,8 @@
    "id": "calibre-50--a-la-antiguita",
    "g": "Norteño y regional",
    "t": "A la antigüita",
-   "a": "Calibre 50"
+   "a": "Calibre 50",
+   "p": 17
   },
   {
    "id": "calibre-50--simplemente-gracias",
@@ -788,13 +810,15 @@
    "id": "eden-munoz--chale",
    "g": "Norteño y regional",
    "t": "Chale",
-   "a": "Eden Muñoz"
+   "a": "Eden Muñoz",
+   "p": 36
   },
   {
    "id": "eden-munoz--como-en-los-viejos-tiempos",
    "g": "Norteño y regional",
    "t": "Como en los viejos tiempos",
-   "a": "Eden Muñoz"
+   "a": "Eden Muñoz",
+   "p": 35
   },
   {
    "id": "eden-munoz--abcdario",
@@ -866,7 +890,8 @@
    "id": "bronco--que-no-quede-huella",
    "g": "Grupero",
    "t": "Que no quede huella",
-   "a": "Bronco"
+   "a": "Bronco",
+   "p": 15
   },
   {
    "id": "bronco--sergio-el-bailador",
@@ -908,7 +933,8 @@
    "id": "grupo-firme--el-toxico",
    "g": "Grupero",
    "t": "El tóxico",
-   "a": "Grupo Firme"
+   "a": "Grupo Firme",
+   "p": 43
   },
   {
    "id": "grupo-firme--calidad",
@@ -984,7 +1010,8 @@
    "id": "grupo-frontera--no-se-va",
    "g": "Grupero",
    "t": "No se va",
-   "a": "Grupo Frontera"
+   "a": "Grupo Frontera",
+   "p": 44
   },
   {
    "id": "grupo-frontera--un-x100to",
@@ -1129,7 +1156,8 @@
    "id": "ana-barbara--bandido",
    "g": "Grupero",
    "t": "Bandido",
-   "a": "Ana Bárbara"
+   "a": "Ana Bárbara",
+   "p": 7
   },
   {
    "id": "conjunto-primavera--actos-de-un-tonto",
@@ -1209,7 +1237,8 @@
    "id": "vicente-fernandez--volver-volver",
    "g": "Ranchera y mariachi",
    "t": "Volver, volver",
-   "a": "Vicente Fernández"
+   "a": "Vicente Fernández",
+   "p": 142
   },
   {
    "id": "vicente-fernandez--mujeres-divinas",
@@ -1251,13 +1280,15 @@
    "id": "vicente-fernandez--hermoso-carino",
    "g": "Ranchera y mariachi",
    "t": "Hermoso cariño",
-   "a": "Vicente Fernández"
+   "a": "Vicente Fernández",
+   "p": 143
   },
   {
    "id": "vicente-fernandez--aca-entre-nos",
    "g": "Ranchera y mariachi",
    "t": "Acá entre nos",
-   "a": "Vicente Fernández"
+   "a": "Vicente Fernández",
+   "p": 141
   },
   {
    "id": "vicente-fernandez--de-que-manera-te-olvido",
@@ -1311,7 +1342,8 @@
    "id": "jose-alfredo-jimenez--un-mundo-raro",
    "g": "Ranchera y mariachi",
    "t": "Un mundo raro",
-   "a": "José Alfredo Jiménez"
+   "a": "José Alfredo Jiménez",
+   "p": 63
   },
   {
    "id": "jose-alfredo-jimenez--cuando-el-destino",
@@ -1347,7 +1379,8 @@
    "id": "juan-gabriel--por-que-me-haces-llorar",
    "g": "Ranchera y mariachi",
    "t": "¿Por qué me haces llorar?",
-   "a": "Juan Gabriel"
+   "a": "Juan Gabriel",
+   "p": 65
   },
   {
    "id": "juan-gabriel--amor-eterno",
@@ -1359,7 +1392,8 @@
    "id": "juan-gabriel--abrazame-muy-fuerte",
    "g": "Ranchera y mariachi",
    "t": "Abrázame muy fuerte",
-   "a": "Juan Gabriel"
+   "a": "Juan Gabriel",
+   "p": 69
   },
   {
    "id": "juan-gabriel--querida",
@@ -1401,7 +1435,8 @@
    "id": "juan-gabriel--el-noa-noa",
    "g": "Ranchera y mariachi",
    "t": "El Noa Noa",
-   "a": "Juan Gabriel"
+   "a": "Juan Gabriel",
+   "p": 66
   },
   {
    "id": "pedro-infante--amorcito-corazon",
@@ -1413,7 +1448,8 @@
    "id": "pedro-infante--cien-anos",
    "g": "Ranchera y mariachi",
    "t": "Cien años",
-   "a": "Pedro Infante"
+   "a": "Pedro Infante",
+   "p": 117
   },
   {
    "id": "jorge-negrete--mexico-lindo-y-querido",
@@ -1431,13 +1467,15 @@
    "id": "javier-solis--payaso",
    "g": "Ranchera y mariachi",
    "t": "Payaso",
-   "a": "Javier Solís"
+   "a": "Javier Solís",
+   "p": 51
   },
   {
    "id": "javier-solis--sombras",
    "g": "Ranchera y mariachi",
    "t": "Sombras",
-   "a": "Javier Solís"
+   "a": "Javier Solís",
+   "p": 50
   },
   {
    "id": "chavela-vargas--paloma-negra",
@@ -1449,7 +1487,8 @@
    "id": "rocio-durcal--la-gata-bajo-la-lluvia",
    "g": "Ranchera y mariachi",
    "t": "La gata bajo la lluvia",
-   "a": "Rocío Dúrcal"
+   "a": "Rocío Dúrcal",
+   "p": 124
   },
   {
    "id": "rocio-durcal--costumbres",
@@ -1467,7 +1506,8 @@
    "id": "pepe-aguilar--por-mujeres-como-tu",
    "g": "Ranchera y mariachi",
    "t": "Por mujeres como tú",
-   "a": "Pepe Aguilar"
+   "a": "Pepe Aguilar",
+   "p": 119
   },
   {
    "id": "pepe-aguilar--prometiste-mtv-unplugged",
@@ -1485,7 +1525,8 @@
    "id": "luis-miguel--la-bikina",
    "g": "Ranchera y mariachi",
    "t": "La bikina",
-   "a": "Luis Miguel"
+   "a": "Luis Miguel",
+   "p": 93
   },
   {
    "id": "lola-beltran--cucurrucucu-paloma",
@@ -1990,7 +2031,8 @@
    "id": "selena--como-la-flor",
    "g": "Cumbia",
    "t": "Como la flor",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 126
   },
   {
    "id": "selena--bidi-bidi-bom-bom",
@@ -2002,7 +2044,8 @@
    "id": "selena--amor-prohibido",
    "g": "Cumbia",
    "t": "Amor prohibido",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 128
   },
   {
    "id": "selena--baila-esta-cumbia",
@@ -2014,13 +2057,15 @@
    "id": "selena--no-me-queda-mas",
    "g": "Cumbia",
    "t": "No me queda más",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 125
   },
   {
    "id": "selena--si-una-vez",
    "g": "Cumbia",
    "t": "Si una vez",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 129
   },
   {
    "id": "selena--fotos-y-recuerdos",
@@ -2032,7 +2077,8 @@
    "id": "selena--la-carcacha",
    "g": "Cumbia",
    "t": "La carcacha",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 130
   },
   {
    "id": "selena--tu-solo-tu",
@@ -2056,7 +2102,8 @@
    "id": "selena--el-chico-del-apartamento-512",
    "g": "Cumbia",
    "t": "El chico del apartamento 512",
-   "a": "Selena"
+   "a": "Selena",
+   "p": 127
   },
   {
    "id": "celso-pina--cumbia-sobre-el-rio",
@@ -2122,7 +2169,8 @@
    "id": "jose-jose--el-triste",
    "g": "Baladas románticas",
    "t": "El triste",
-   "a": "José José"
+   "a": "José José",
+   "p": 64
   },
   {
    "id": "jose-jose--lo-pasado-pasado",
@@ -2164,7 +2212,8 @@
    "id": "luis-miguel--ahora-te-puedes-marchar",
    "g": "Baladas románticas",
    "t": "Ahora te puedes marchar",
-   "a": "Luis Miguel"
+   "a": "Luis Miguel",
+   "p": 89
   },
   {
    "id": "luis-miguel--sabor-a-mi",
@@ -2242,7 +2291,8 @@
    "id": "cristian-castro--por-amarte-asi",
    "g": "Baladas románticas",
    "t": "Por amarte así",
-   "a": "Cristian Castro"
+   "a": "Cristian Castro",
+   "p": 34
   },
   {
    "id": "camilo-sesto--perdoname",
@@ -2279,13 +2329,15 @@
    "g": "Baladas románticas",
    "t": "Qué agonía",
    "a": "Yuridia",
-   "c": "Ángela Aguilar"
+   "c": "Ángela Aguilar",
+   "p": 145
   },
   {
    "id": "yuridia--ya-te-olvide",
    "g": "Baladas románticas",
    "t": "Ya te olvidé",
-   "a": "Yuridia"
+   "a": "Yuridia",
+   "p": 144
   },
   {
    "id": "yuridia--sin-llorar",
@@ -2309,7 +2361,8 @@
    "id": "mon-laferte--tu-falta-de-querer",
    "g": "Baladas románticas",
    "t": "Tu falta de querer",
-   "a": "Mon Laferte"
+   "a": "Mon Laferte",
+   "p": 104
   },
   {
    "id": "mon-laferte--mi-buen-amor",
@@ -2425,7 +2478,8 @@
    "id": "shakira--estoy-aqui",
    "g": "Pop en español",
    "t": "Estoy aquí",
-   "a": "Shakira"
+   "a": "Shakira",
+   "p": 134
   },
   {
    "id": "shakira--ojos-asi",
@@ -2443,13 +2497,15 @@
    "id": "shakira--ciega-sordomuda",
    "g": "Pop en español",
    "t": "Ciega, sordomuda",
-   "a": "Shakira"
+   "a": "Shakira",
+   "p": 137
   },
   {
    "id": "shakira--antologia",
    "g": "Pop en español",
    "t": "Antología",
-   "a": "Shakira"
+   "a": "Shakira",
+   "p": 133
   },
   {
    "id": "shakira--la-tortura",
@@ -2481,13 +2537,15 @@
    "id": "belanova--rosa-pastel",
    "g": "Pop en español",
    "t": "Rosa pastel",
-   "a": "Belanova"
+   "a": "Belanova",
+   "p": 11
   },
   {
    "id": "la-quinta-estacion--el-sol-no-regresa",
    "g": "Pop en español",
    "t": "El sol no regresa",
-   "a": "La Quinta Estación"
+   "a": "La Quinta Estación",
+   "p": 81
   },
   {
    "id": "moderatto--muriendo-lento",
@@ -2567,13 +2625,15 @@
    "id": "alejandro-sanz--corazon-partio",
    "g": "Pop en español",
    "t": "Corazón partío",
-   "a": "Alejandro Sanz"
+   "a": "Alejandro Sanz",
+   "p": 1
   },
   {
    "id": "alejandro-sanz--amiga-mia",
    "g": "Pop en español",
    "t": "Amiga mía",
-   "a": "Alejandro Sanz"
+   "a": "Alejandro Sanz",
+   "p": 2
   },
   {
    "id": "alejandro-sanz--deja-que-te-bese",
@@ -2597,7 +2657,8 @@
    "id": "thalia--amor-a-la-mexicana",
    "g": "Pop en español",
    "t": "Amor a la mexicana",
-   "a": "Thalía"
+   "a": "Thalía",
+   "p": 139
   },
   {
    "id": "thalia--desde-esa-noche",
@@ -2919,13 +2980,15 @@
    "id": "kevin-kaarl--san-lucas",
    "g": "Rock en español y ska",
    "t": "San Lucas",
-   "a": "Kevin Kaarl"
+   "a": "Kevin Kaarl",
+   "p": 76
   },
   {
    "id": "kevin-kaarl--vamonos-a-marte",
    "g": "Rock en español y ska",
    "t": "Vámonos a Marte",
-   "a": "Kevin Kaarl"
+   "a": "Kevin Kaarl",
+   "p": 77
   },
   {
    "id": "leon-larregui--brillas",
@@ -3213,7 +3276,8 @@
    "g": "Urbano y pop latino",
    "t": "Día de enero",
    "a": "Shakira",
-   "x": 1
+   "x": 1,
+   "p": 135
   },
   {
    "id": "shakira--acrostico",
@@ -3257,7 +3321,8 @@
    "id": "celia-cruz--la-vida-es-un-carnaval",
    "g": "Salsa, tropical y bachata",
    "t": "La vida es un carnaval",
-   "a": "Celia Cruz"
+   "a": "Celia Cruz",
+   "p": 26
   },
   {
    "id": "celia-cruz--quimbara",
@@ -4676,7 +4741,8 @@
    "id": "luis-miguel--echame-a-mi-la-culpa",
    "g": "Baladas románticas",
    "t": "Échame a Mi La Culpa",
-   "a": "Luis Miguel"
+   "a": "Luis Miguel",
+   "p": 91
   },
   {
    "id": "alejandro-fernandez--hoy-tengo-ganas-de-ti",
@@ -4689,7 +4755,8 @@
    "id": "miguel-bose--si-tu-no-vuelves",
    "g": "Pop en español",
    "t": "Si tú no vuelves",
-   "a": "Miguel Bosé"
+   "a": "Miguel Bosé",
+   "p": 103
   },
   {
    "id": "carin-leon--el-amor-de-mi-herida",
@@ -4901,7 +4968,8 @@
    "id": "christian-nodal--el-amigo",
    "g": "Norteño y regional",
    "t": "El Amigo",
-   "a": "Christian Nodal"
+   "a": "Christian Nodal",
+   "p": 30
   },
   {
    "id": "christian-nodal--sabina",
@@ -5216,7 +5284,8 @@
    "id": "la-oreja-de-van-gogh--la-playa",
    "g": "Pop en español",
    "t": "La Playa",
-   "a": "La Oreja de Van Gogh"
+   "a": "La Oreja de Van Gogh",
+   "p": 80
   },
   {
    "id": "big-boy--mis-ojos-lloran-por-ti",
@@ -5255,7 +5324,8 @@
    "id": "la-quinta-estacion--algo-mas",
    "g": "Pop en español",
    "t": "Algo Más",
-   "a": "La Quinta Estacion"
+   "a": "La Quinta Estacion",
+   "p": 82
   },
   {
    "id": "cristian-castro--no-podras",
@@ -5304,7 +5374,8 @@
    "id": "jesse-joy--espacio-sideral",
    "g": "Baladas románticas",
    "t": "Espacio sideral",
-   "a": "Jesse & Joy"
+   "a": "Jesse & Joy",
+   "p": 61
   },
   {
    "id": "juanes--volverte-a-ver",
@@ -5673,6 +5744,524 @@
    "g": "Inglés",
    "t": "Riptide",
    "a": "Vance Joy"
+  },
+  {
+   "id": "alicia-villarreal--te-quedo-grande-la-yegua",
+   "g": "Grupero",
+   "t": "Te quedó grande la yegua",
+   "a": "Alicia Villarreal",
+   "p": 3
+  },
+  {
+   "id": "alicia-villarreal--ay-papacito",
+   "g": "Grupero",
+   "t": "Ay, papacito",
+   "a": "Alicia Villarreal",
+   "p": 4
+  },
+  {
+   "id": "alicia-villarreal--insensible-a-ti",
+   "g": "Grupero",
+   "t": "Insensible a ti",
+   "a": "Alicia Villarreal",
+   "p": 5
+  },
+  {
+   "id": "alicia-villarreal--yo-sin-tu-amor",
+   "g": "Grupero",
+   "t": "Yo sin tu amor",
+   "a": "Alicia Villarreal",
+   "p": 6
+  },
+  {
+   "id": "ana-barbara--lo-busque",
+   "g": "Grupero",
+   "t": "Lo busqué",
+   "a": "Ana Bárbara",
+   "p": 8
+  },
+  {
+   "id": "ana-barbara--fruta-prohibida",
+   "g": "Grupero",
+   "t": "Fruta prohibida",
+   "a": "Ana Bárbara",
+   "p": 9
+  },
+  {
+   "id": "banda-el-recodo--te-presumo",
+   "g": "Banda",
+   "t": "Te presumo",
+   "a": "Banda El Recodo",
+   "p": 10
+  },
+  {
+   "id": "bobby-pulido--le-pedire",
+   "g": "Norteño y regional",
+   "t": "Le pediré",
+   "a": "Bobby Pulido",
+   "p": 13
+  },
+  {
+   "id": "bronco--adoro",
+   "g": "Grupero",
+   "t": "Adoro",
+   "a": "Bronco",
+   "p": 16
+  },
+  {
+   "id": "camilo-sesto--melina",
+   "g": "Baladas románticas",
+   "t": "Melina",
+   "a": "Camilo Sesto",
+   "p": 18
+  },
+  {
+   "id": "camilo-sesto--piel-de-angel",
+   "g": "Baladas románticas",
+   "t": "Piel de ángel",
+   "a": "Camilo Sesto",
+   "p": 19
+  },
+  {
+   "id": "camilo-sesto--fresa-salvaje",
+   "g": "Baladas románticas",
+   "t": "Fresa salvaje",
+   "a": "Camilo Sesto",
+   "p": 20
+  },
+  {
+   "id": "carin-leon--segun-quien",
+   "g": "Norteño y regional",
+   "t": "Según quién",
+   "a": "Carín León",
+   "p": 22
+  },
+  {
+   "id": "celia-cruz--la-negra-tiene-tumbao",
+   "g": "Salsa, tropical y bachata",
+   "t": "La negra tiene tumbao",
+   "a": "Celia Cruz",
+   "p": 25
+  },
+  {
+   "id": "chayanne--provocame",
+   "g": "Pop en español",
+   "t": "Provócame",
+   "a": "Chayanne",
+   "p": 27
+  },
+  {
+   "id": "chayanne--un-siglo-sin-ti",
+   "g": "Pop en español",
+   "t": "Un siglo sin ti",
+   "a": "Chayanne",
+   "p": 28
+  },
+  {
+   "id": "el-david--que-bonito-fue",
+   "g": "Pop en español",
+   "t": "Qué bonito fue",
+   "a": "El David",
+   "p": 37
+  },
+  {
+   "id": "fey--media-naranja",
+   "g": "Pop en español",
+   "t": "Media naranja",
+   "a": "Fey",
+   "p": 38
+  },
+  {
+   "id": "fey--azucar-amargo",
+   "g": "Pop en español",
+   "t": "Azúcar amargo",
+   "a": "Fey",
+   "p": 39
+  },
+  {
+   "id": "flans--no-controles",
+   "g": "Pop en español",
+   "t": "No controles",
+   "a": "Flans",
+   "p": 40
+  },
+  {
+   "id": "grupo-bryndis--la-ultima-cancion",
+   "g": "Grupero",
+   "t": "La última canción",
+   "a": "Grupo Bryndis",
+   "p": 41
+  },
+  {
+   "id": "grupo-firme--ya-superame",
+   "g": "Grupero",
+   "t": "Ya supérame",
+   "a": "Grupo Firme",
+   "p": 42
+  },
+  {
+   "id": "grupo-limite--te-aprovechas",
+   "g": "Grupero",
+   "t": "Te aprovechas",
+   "a": "Grupo Límite",
+   "p": 45
+  },
+  {
+   "id": "grupo-pesado--ojala-que-te-mueras",
+   "g": "Norteño y regional",
+   "t": "Ojalá que te mueras",
+   "a": "Grupo Pesado",
+   "p": 46
+  },
+  {
+   "id": "grupo-pesado--mi-promesa",
+   "g": "Norteño y regional",
+   "t": "Mi promesa",
+   "a": "Grupo Pesado",
+   "p": 47
+  },
+  {
+   "id": "jenni-rivera--que-me-vas-a-dar-si-vuelvo",
+   "g": "Banda",
+   "t": "Qué me vas a dar si vuelvo",
+   "a": "Jenni Rivera",
+   "p": 52
+  },
+  {
+   "id": "jenni-rivera--besos-y-copas",
+   "g": "Banda",
+   "t": "Besos y copas",
+   "a": "Jenni Rivera",
+   "p": 53
+  },
+  {
+   "id": "jenni-rivera--de-contrabando",
+   "g": "Banda",
+   "t": "De contrabando",
+   "a": "Jenni Rivera",
+   "p": 54
+  },
+  {
+   "id": "jenni-rivera--por-que-no-le-calas",
+   "g": "Banda",
+   "t": "¿Por qué no le calas?",
+   "a": "Jenni Rivera",
+   "p": 56
+  },
+  {
+   "id": "jenni-rivera--no-llega-el-olvido",
+   "g": "Banda",
+   "t": "No llega el olvido",
+   "a": "Jenni Rivera",
+   "p": 57
+  },
+  {
+   "id": "jenni-rivera--querida-socia",
+   "g": "Banda",
+   "t": "Querida socia",
+   "a": "Jenni Rivera",
+   "p": 58
+  },
+  {
+   "id": "jenni-rivera--aparentemente-bien",
+   "g": "Banda",
+   "t": "Aparentemente bien",
+   "a": "Jenni Rivera",
+   "p": 59
+  },
+  {
+   "id": "jesse-joy--corre",
+   "g": "Baladas románticas",
+   "t": "¡Corre!",
+   "a": "Jesse & Joy",
+   "p": 60
+  },
+  {
+   "id": "jose-alfredo-jimenez--el-rey",
+   "g": "Ranchera y mariachi",
+   "t": "El rey",
+   "a": "José Alfredo Jiménez",
+   "p": 62
+  },
+  {
+   "id": "juan-gabriel--he-venido-a-pedirte-perdon",
+   "g": "Ranchera y mariachi",
+   "t": "He venido a pedirte perdón",
+   "a": "Juan Gabriel",
+   "p": 67
+  },
+  {
+   "id": "juan-gabriel--en-esta-primavera",
+   "g": "Ranchera y mariachi",
+   "t": "En esta primavera",
+   "a": "Juan Gabriel",
+   "p": 68
+  },
+  {
+   "id": "juanes--la-camisa-negra",
+   "g": "Pop en español",
+   "t": "La camisa negra",
+   "a": "Juanes",
+   "p": 70
+  },
+  {
+   "id": "julion-alvarez--que-bonito",
+   "g": "Banda",
+   "t": "Qué bonito",
+   "a": "Julión Álvarez",
+   "p": 72
+  },
+  {
+   "id": "lasso--ojos-marrones",
+   "g": "Pop en español",
+   "t": "Ojos marrones",
+   "a": "Lasso",
+   "p": 83
+  },
+  {
+   "id": "leo-dan--una-calle-nos-separa",
+   "g": "Baladas románticas",
+   "t": "Una calle nos separa",
+   "a": "Leo Dan",
+   "p": 84
+  },
+  {
+   "id": "leo-dan--te-he-prometido",
+   "g": "Baladas románticas",
+   "t": "Te he prometido",
+   "a": "Leo Dan",
+   "p": 85
+  },
+  {
+   "id": "leo-dan--como-te-extrano-mi-amor",
+   "g": "Baladas románticas",
+   "t": "Cómo te extraño mi amor",
+   "a": "Leo Dan",
+   "p": 86
+  },
+  {
+   "id": "luis-miguel--la-barca",
+   "g": "Ranchera y mariachi",
+   "t": "La barca",
+   "a": "Luis Miguel",
+   "p": 90
+  },
+  {
+   "id": "luis-miguel--deja-que-salga-la-luna",
+   "g": "Ranchera y mariachi",
+   "t": "Deja que salga la luna",
+   "a": "Luis Miguel",
+   "p": 92
+  },
+  {
+   "id": "luis-miguel--la-mentira",
+   "g": "Baladas románticas",
+   "t": "La mentira",
+   "a": "Luis Miguel",
+   "p": 94
+  },
+  {
+   "id": "luis-miguel--si-nos-dejan",
+   "g": "Ranchera y mariachi",
+   "t": "Si nos dejan",
+   "a": "Luis Miguel",
+   "p": 95
+  },
+  {
+   "id": "lupita-d-alessio--mi-corazon-es-un-gitano",
+   "g": "Baladas románticas",
+   "t": "Mi corazón es un gitano",
+   "a": "Lupita D'Alessio",
+   "p": 96
+  },
+  {
+   "id": "magneto--vuela-vuela",
+   "g": "Pop en español",
+   "t": "Vuela, vuela",
+   "a": "Magneto",
+   "p": 97
+  },
+  {
+   "id": "melissa-robles--nina-bonita",
+   "g": "Pop en español",
+   "t": "Niña bonita",
+   "a": "Melissa Robles",
+   "p": 98
+  },
+  {
+   "id": "menudo--me-voy-a-enamoriscar",
+   "g": "Pop en español",
+   "t": "Me voy a enamoriscar",
+   "a": "Menudo",
+   "p": 99
+  },
+  {
+   "id": "menudo--suenos",
+   "g": "Pop en español",
+   "t": "Sueños",
+   "a": "Menudo",
+   "p": 100
+  },
+  {
+   "id": "menudo--cuando-pasara",
+   "g": "Pop en español",
+   "t": "Cuándo pasará",
+   "a": "Menudo",
+   "p": 101
+  },
+  {
+   "id": "menudo--claridad",
+   "g": "Pop en español",
+   "t": "Claridad",
+   "a": "Menudo",
+   "p": 102
+  },
+  {
+   "id": "ninel-conde--el-bombon-asesino",
+   "g": "Grupero",
+   "t": "El bombón asesino",
+   "a": "Ninel Conde",
+   "p": 105
+  },
+  {
+   "id": "pablo-ruiz--oh-mama",
+   "g": "Pop en español",
+   "t": "Oh mamá",
+   "a": "Pablo Ruiz",
+   "p": 106
+  },
+  {
+   "id": "pablo-ruiz--cachetada",
+   "g": "Pop en español",
+   "t": "Cachetada",
+   "a": "Pablo Ruiz",
+   "p": 107
+  },
+  {
+   "id": "pancho-barraza--mirame",
+   "g": "Norteño y regional",
+   "t": "Mírame",
+   "a": "Pancho Barraza",
+   "p": 108
+  },
+  {
+   "id": "pancho-barraza--ya-no-vives-en-mi",
+   "g": "Norteño y regional",
+   "t": "Ya no vives en mí",
+   "a": "Pancho Barraza",
+   "p": 109
+  },
+  {
+   "id": "paquita-la-del-barrio--rata-de-dos-patas",
+   "g": "Ranchera y mariachi",
+   "t": "Rata de dos patas",
+   "a": "Paquita la del Barrio",
+   "p": 110
+  },
+  {
+   "id": "paquita-la-del-barrio--tres-veces-te-engane",
+   "g": "Ranchera y mariachi",
+   "t": "Tres veces te engañé",
+   "a": "Paquita la del Barrio",
+   "p": 111
+  },
+  {
+   "id": "paulina-rubio--lo-hare-por-ti",
+   "g": "Pop en español",
+   "t": "Lo haré por ti",
+   "a": "Paulina Rubio",
+   "p": 112
+  },
+  {
+   "id": "paulina-rubio--ni-una-sola-palabra",
+   "g": "Pop en español",
+   "t": "Ni una sola palabra",
+   "a": "Paulina Rubio",
+   "p": 113
+  },
+  {
+   "id": "paulina-rubio--mio",
+   "g": "Pop en español",
+   "t": "Mío",
+   "a": "Paulina Rubio",
+   "p": 114
+  },
+  {
+   "id": "paulina-rubio--y-yo-sigo-aqui",
+   "g": "Pop en español",
+   "t": "Y yo sigo aquí",
+   "a": "Paulina Rubio",
+   "p": 115
+  },
+  {
+   "id": "pedro-infante--fallaste-corazon",
+   "g": "Ranchera y mariachi",
+   "t": "Fallaste corazón",
+   "a": "Pedro Infante",
+   "p": 116
+  },
+  {
+   "id": "pepe-aguilar--prometiste",
+   "g": "Ranchera y mariachi",
+   "t": "Prometiste",
+   "a": "Pepe Aguilar",
+   "p": 118
+  },
+  {
+   "id": "pilar-montenegro--quitame-ese-hombre",
+   "g": "Grupero",
+   "t": "Quítame ese hombre",
+   "a": "Pilar Montenegro",
+   "p": 120
+  },
+  {
+   "id": "pimpinela--a-esa",
+   "g": "Baladas románticas",
+   "t": "A esa",
+   "a": "Pimpinela",
+   "p": 121
+  },
+  {
+   "id": "reik--noviembre-sin-ti",
+   "g": "Baladas románticas",
+   "t": "Noviembre sin ti",
+   "a": "Reik",
+   "p": 123
+  },
+  {
+   "id": "sergio-vega--dueno-de-ti",
+   "g": "Banda",
+   "t": "Dueño de ti",
+   "a": "Sergio Vega",
+   "p": 131
+  },
+  {
+   "id": "sergio-vega--disculpe-usted",
+   "g": "Banda",
+   "t": "Disculpe usted",
+   "a": "Sergio Vega",
+   "p": 132
+  },
+  {
+   "id": "shakira--pies-descalzos-suenos-blancos",
+   "g": "Pop en español",
+   "t": "Pies descalzos, sueños blancos",
+   "a": "Shakira",
+   "p": 136
+  },
+  {
+   "id": "thalia--a-quien-le-importa",
+   "g": "Pop en español",
+   "t": "A quién le importa",
+   "a": "Thalía",
+   "p": 138
+  },
+  {
+   "id": "thalia--piel-morena",
+   "g": "Pop en español",
+   "t": "Piel morena",
+   "a": "Thalía",
+   "p": 140
   }
  ]
 }
