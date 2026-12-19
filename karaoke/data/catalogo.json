@@ -4643,7 +4643,8 @@
    "id": "pxndx--cita-en-el-quirofano",
    "g": "Rock en español y ska",
    "t": "Cita en el Quirófano",
-   "a": "PXNDX"
+   "a": "PXNDX",
+   "p": 216
   },
   {
    "id": "hombres-g--lo-noto-remaster-2015",
@@ -6711,6 +6712,114 @@
    "t": "Can't Get You Out of My Head",
    "a": "Kylie Minogue",
    "p": 211
+  },
+  {
+   "id": "pxndx--los-malaventurados-no-lloran",
+   "g": "Rock en español y ska",
+   "t": "Los Malaventurados No Lloran",
+   "a": "PXNDX",
+   "p": 212
+  },
+  {
+   "id": "pxndx--procedimientos-para-llegar-a-un-comun-acuerdo",
+   "g": "Rock en español y ska",
+   "t": "Procedimientos para Llegar a un Común Acuerdo",
+   "a": "PXNDX",
+   "p": 213
+  },
+  {
+   "id": "pxndx--narcisista-por-excelencia",
+   "g": "Rock en español y ska",
+   "t": "Narcisista por Excelencia",
+   "a": "PXNDX",
+   "p": 214,
+   "x": 1
+  },
+  {
+   "id": "pxndx--disculpa-los-malos-pensamientos",
+   "g": "Rock en español y ska",
+   "t": "Disculpa los Malos Pensamientos",
+   "a": "PXNDX",
+   "p": 215,
+   "x": 1
+  },
+  {
+   "id": "pxndx--nuestra-afliccion",
+   "g": "Rock en español y ska",
+   "t": "Nuestra Aflicción",
+   "a": "PXNDX",
+   "p": 217
+  },
+  {
+   "id": "pxndx--solo-a-terceros",
+   "g": "Rock en español y ska",
+   "t": "Sólo a Terceros",
+   "a": "PXNDX",
+   "p": 218
+  },
+  {
+   "id": "pxndx--usted",
+   "g": "Rock en español y ska",
+   "t": "Usted",
+   "a": "PXNDX",
+   "p": 219
+  },
+  {
+   "id": "pxndx--cuando-no-es-como-debiera-ser",
+   "g": "Rock en español y ska",
+   "t": "Cuando No Es Como Debiera Ser",
+   "a": "PXNDX",
+   "p": 220
+  },
+  {
+   "id": "pxndx--3-1",
+   "g": "Rock en español y ska",
+   "t": "3+1",
+   "a": "PXNDX",
+   "p": 221
+  },
+  {
+   "id": "pxndx--pathetica",
+   "g": "Rock en español y ska",
+   "t": "Pathetica",
+   "a": "PXNDX",
+   "p": 222
+  },
+  {
+   "id": "pxndx--romance-en-re-sostenido",
+   "g": "Rock en español y ska",
+   "t": "Romance en Re Sostenido",
+   "a": "PXNDX",
+   "p": 223
+  },
+  {
+   "id": "pxndx--so-violento-so-macabro",
+   "g": "Rock en español y ska",
+   "t": "So Violento, So Macabro",
+   "a": "PXNDX",
+   "p": 224,
+   "x": 1
+  },
+  {
+   "id": "pxndx--adheridos-separados",
+   "g": "Rock en español y ska",
+   "t": "Adheridos Separados",
+   "a": "PXNDX",
+   "p": 225
+  },
+  {
+   "id": "pxndx--mi-huracan-llevaba-tu-nombre",
+   "g": "Rock en español y ska",
+   "t": "Mi Huracán Llevaba Tu Nombre",
+   "a": "PXNDX",
+   "p": 226
+  },
+  {
+   "id": "pxndx--maracas",
+   "g": "Rock en español y ska",
+   "t": "Maracas",
+   "a": "PXNDX",
+   "p": 227
   }
  ]
 }
