@@ -4346,7 +4346,8 @@
    "id": "m-nia--manto-estelar",
    "g": "Rock en español y ska",
    "t": "Manto Estelar",
-   "a": "Mœnia"
+   "a": "Mœnia",
+   "p": 193
   },
   {
    "id": "pesado--te-quiero-te-amo",
@@ -5242,7 +5243,8 @@
    "id": "m-nia--ni-tu-ni-nadie",
    "g": "Rock en español y ska",
    "t": "Ni Tú Ni Nadie",
-   "a": "Mœnia"
+   "a": "Mœnia",
+   "p": 194
   },
   {
    "id": "nek--laura-no-esta",
@@ -5418,7 +5420,8 @@
    "g": "Rock en español y ska",
    "t": "Nada",
    "a": "Zoé",
-   "c": "Bunbury"
+   "c": "Bunbury",
+   "p": 190
   },
   {
    "id": "babasonicos--putita",
@@ -6262,6 +6265,452 @@
    "t": "Piel morena",
    "a": "Thalía",
    "p": 140
+  },
+  {
+   "id": "interpol--what-is-what",
+   "g": "Inglés",
+   "t": "What Is What",
+   "a": "Interpol",
+   "p": 146
+  },
+  {
+   "id": "interpol--pace-is-the-trick",
+   "g": "Inglés",
+   "t": "Pace Is the Trick",
+   "a": "Interpol",
+   "p": 147
+  },
+  {
+   "id": "interpol--say-hello-to-the-angels",
+   "g": "Inglés",
+   "t": "Say Hello to the Angels",
+   "a": "Interpol",
+   "p": 148
+  },
+  {
+   "id": "interpol--all-the-rage-back-home",
+   "g": "Inglés",
+   "t": "All the Rage Back Home",
+   "a": "Interpol",
+   "p": 149
+  },
+  {
+   "id": "interpol--desire",
+   "g": "Inglés",
+   "t": "Desire",
+   "a": "Interpol",
+   "p": 150
+  },
+  {
+   "id": "interpol--if-you-really-love-nothing",
+   "g": "Inglés",
+   "t": "If You Really Love Nothing",
+   "a": "Interpol",
+   "p": 151
+  },
+  {
+   "id": "interpol--the-rover",
+   "g": "Inglés",
+   "t": "The Rover",
+   "a": "Interpol",
+   "p": 152
+  },
+  {
+   "id": "deftones--rosemary",
+   "g": "Inglés",
+   "t": "Rosemary",
+   "a": "Deftones",
+   "p": 153
+  },
+  {
+   "id": "deftones--change",
+   "g": "Inglés",
+   "t": "Change (In the House of Flies)",
+   "a": "Deftones",
+   "p": 154
+  },
+  {
+   "id": "deftones--my-own-summer",
+   "g": "Inglés",
+   "t": "My Own Summer (Shove It)",
+   "a": "Deftones",
+   "p": 155,
+   "x": 1
+  },
+  {
+   "id": "alice-in-chains--nutshell",
+   "g": "Inglés",
+   "t": "Nutshell (Unplugged)",
+   "a": "Alice in Chains",
+   "p": 156
+  },
+  {
+   "id": "stone-temple-pilots--plush",
+   "g": "Inglés",
+   "t": "Plush",
+   "a": "Stone Temple Pilots",
+   "p": 157
+  },
+  {
+   "id": "depeche-mode--enjoy-the-silence",
+   "g": "Inglés",
+   "t": "Enjoy the Silence",
+   "a": "Depeche Mode",
+   "p": 158
+  },
+  {
+   "id": "depeche-mode--wrong",
+   "g": "Inglés",
+   "t": "Wrong",
+   "a": "Depeche Mode",
+   "p": 159
+  },
+  {
+   "id": "depeche-mode--never-let-me-down-again",
+   "g": "Inglés",
+   "t": "Never Let Me Down Again",
+   "a": "Depeche Mode",
+   "p": 160
+  },
+  {
+   "id": "depeche-mode--useless",
+   "g": "Inglés",
+   "t": "Useless",
+   "a": "Depeche Mode",
+   "p": 161
+  },
+  {
+   "id": "audioslave--what-you-are",
+   "g": "Inglés",
+   "t": "What You Are",
+   "a": "Audioslave",
+   "p": 162
+  },
+  {
+   "id": "limp-bizkit--behind-blue-eyes",
+   "g": "Inglés",
+   "t": "Behind Blue Eyes",
+   "a": "Limp Bizkit",
+   "p": 163
+  },
+  {
+   "id": "gwen-stefani--what-you-waiting-for",
+   "g": "Inglés",
+   "t": "What You Waiting For?",
+   "a": "Gwen Stefani",
+   "p": 164
+  },
+  {
+   "id": "robbie-williams--tripping",
+   "g": "Inglés",
+   "t": "Tripping",
+   "a": "Robbie Williams",
+   "p": 165
+  },
+  {
+   "id": "robbie-williams--feel",
+   "g": "Inglés",
+   "t": "Feel",
+   "a": "Robbie Williams",
+   "p": 166
+  },
+  {
+   "id": "robbie-williams--rock-dj",
+   "g": "Inglés",
+   "t": "Rock DJ",
+   "a": "Robbie Williams",
+   "p": 167
+  },
+  {
+   "id": "oasis--stop-crying-your-heart-out",
+   "g": "Inglés",
+   "t": "Stop Crying Your Heart Out",
+   "a": "Oasis",
+   "p": 168
+  },
+  {
+   "id": "oasis--stand-by-me",
+   "g": "Inglés",
+   "t": "Stand by Me",
+   "a": "Oasis",
+   "p": 169
+  },
+  {
+   "id": "oasis--live-forever",
+   "g": "Inglés",
+   "t": "Live Forever",
+   "a": "Oasis",
+   "p": 170
+  },
+  {
+   "id": "red-hot-chili-peppers--can-t-stop",
+   "g": "Inglés",
+   "t": "Can't Stop",
+   "a": "Red Hot Chili Peppers",
+   "p": 171
+  },
+  {
+   "id": "red-hot-chili-peppers--dark-necessities",
+   "g": "Inglés",
+   "t": "Dark Necessities",
+   "a": "Red Hot Chili Peppers",
+   "p": 172
+  },
+  {
+   "id": "amy-winehouse--you-know-i-m-no-good",
+   "g": "Inglés",
+   "t": "You Know I'm No Good",
+   "a": "Amy Winehouse",
+   "p": 173,
+   "x": 1
+  },
+  {
+   "id": "amy-winehouse--valerie",
+   "g": "Inglés",
+   "t": "Valerie",
+   "a": "Amy Winehouse",
+   "p": 174
+  },
+  {
+   "id": "the-specials--gangsters",
+   "g": "Inglés",
+   "t": "Gangsters",
+   "a": "The Specials",
+   "p": 175
+  },
+  {
+   "id": "gorillaz--dare",
+   "g": "Inglés",
+   "t": "Dare",
+   "a": "Gorillaz",
+   "p": 176
+  },
+  {
+   "id": "yung-lean--storm-i-y-ii",
+   "g": "Inglés",
+   "t": "Storm I y II",
+   "a": "Yung Lean",
+   "p": 177,
+   "x": 1
+  },
+  {
+   "id": "brie-larson--black-sheep",
+   "g": "Inglés",
+   "t": "Black Sheep",
+   "a": "Brie Larson",
+   "p": 178
+  },
+  {
+   "id": "spice-girls--say-you-ll-be-there",
+   "g": "Inglés",
+   "t": "Say You'll Be There",
+   "a": "Spice Girls",
+   "p": 179
+  },
+  {
+   "id": "abba--take-a-chance-on-me",
+   "g": "Inglés",
+   "t": "Take a Chance on Me",
+   "a": "ABBA",
+   "p": 180
+  },
+  {
+   "id": "abba--gimme-gimme-gimme",
+   "g": "Inglés",
+   "t": "Gimme! Gimme! Gimme!",
+   "a": "ABBA",
+   "p": 181
+  },
+  {
+   "id": "madonna--hung-up",
+   "g": "Inglés",
+   "t": "Hung Up",
+   "a": "Madonna",
+   "p": 182
+  },
+  {
+   "id": "madonna--sorry",
+   "g": "Inglés",
+   "t": "Sorry",
+   "a": "Madonna",
+   "p": 183
+  },
+  {
+   "id": "dua-lipa--training-season",
+   "g": "Inglés",
+   "t": "Training Season",
+   "a": "Dua Lipa",
+   "p": 184
+  },
+  {
+   "id": "dua-lipa--no-lie",
+   "g": "Inglés",
+   "t": "No Lie (ft. Sean Paul)",
+   "a": "Dua Lipa",
+   "p": 185,
+   "x": 1
+  },
+  {
+   "id": "zoe--deja-te-conecto",
+   "g": "Rock en español y ska",
+   "t": "Deja te conecto",
+   "a": "Zoé",
+   "p": 186
+  },
+  {
+   "id": "zoe--no-hay-mal-que-dure",
+   "g": "Rock en español y ska",
+   "t": "No hay mal que dure",
+   "a": "Zoé",
+   "p": 187
+  },
+  {
+   "id": "zoe--skr",
+   "g": "Rock en español y ska",
+   "t": "SKR",
+   "a": "Zoé",
+   "p": 188
+  },
+  {
+   "id": "zoe--10-a-m",
+   "g": "Rock en español y ska",
+   "t": "10 A.M.",
+   "a": "Zoé",
+   "p": 189
+  },
+  {
+   "id": "zoe--hielo",
+   "g": "Rock en español y ska",
+   "t": "Hielo",
+   "a": "Zoé",
+   "p": 191
+  },
+  {
+   "id": "zoe--karmadame",
+   "g": "Rock en español y ska",
+   "t": "Karmadame",
+   "a": "Zoé",
+   "p": 192
+  },
+  {
+   "id": "luis-miguel--inolvidable",
+   "g": "Ranchera y mariachi",
+   "t": "Inolvidable",
+   "a": "Luis Miguel",
+   "p": 195
+  },
+  {
+   "id": "luis-miguel--se-te-olvida",
+   "g": "Ranchera y mariachi",
+   "t": "Se te olvida",
+   "a": "Luis Miguel",
+   "p": 196
+  },
+  {
+   "id": "luis-miguel--la-media-vuelta",
+   "g": "Ranchera y mariachi",
+   "t": "La media vuelta",
+   "a": "Luis Miguel",
+   "p": 197
+  },
+  {
+   "id": "los-pericos--el-satanico-dr-cadillac",
+   "g": "Rock en español y ska",
+   "t": "El satánico Dr. Cadillac",
+   "a": "Los Pericos",
+   "p": 198
+  },
+  {
+   "id": "los-fabulosos-cadillacs--padre-nuestro",
+   "g": "Rock en español y ska",
+   "t": "Padre nuestro",
+   "a": "Los Fabulosos Cadillacs",
+   "p": 199
+  },
+  {
+   "id": "los-fabulosos-cadillacs--siguiendo-la-luna",
+   "g": "Rock en español y ska",
+   "t": "Siguiendo la luna",
+   "a": "Los Fabulosos Cadillacs",
+   "p": 200
+  },
+  {
+   "id": "soda-stereo--nada-personal",
+   "g": "Rock en español y ska",
+   "t": "Nada personal (Unplugged)",
+   "a": "Soda Stereo",
+   "p": 201
+  },
+  {
+   "id": "soda-stereo--angel-electrico",
+   "g": "Rock en español y ska",
+   "t": "Ángel eléctrico (Unplugged)",
+   "a": "Soda Stereo",
+   "p": 202
+  },
+  {
+   "id": "soda-stereo--en-la-ciudad-de-la-furia",
+   "g": "Rock en español y ska",
+   "t": "En la ciudad de la furia (Unplugged)",
+   "a": "Soda Stereo",
+   "p": 203
+  },
+  {
+   "id": "gustavo-cerati--cosas-imposibles",
+   "g": "Rock en español y ska",
+   "t": "Cosas imposibles",
+   "a": "Gustavo Cerati",
+   "p": 204
+  },
+  {
+   "id": "gustavo-cerati--siempre-es-hoy",
+   "g": "Rock en español y ska",
+   "t": "Siempre es hoy",
+   "a": "Gustavo Cerati",
+   "p": 205
+  },
+  {
+   "id": "shakira--las-de-la-intuicion",
+   "g": "Pop en español",
+   "t": "Las de la intuición",
+   "a": "Shakira",
+   "p": 206
+  },
+  {
+   "id": "shakira--te-aviso-te-anuncio",
+   "g": "Pop en español",
+   "t": "Te aviso, te anuncio",
+   "a": "Shakira",
+   "p": 207
+  },
+  {
+   "id": "rammstein--armee-der-tristen",
+   "g": "Inglés",
+   "t": "Armee der Tristen",
+   "a": "Rammstein",
+   "p": 208
+  },
+  {
+   "id": "rammstein--deutschland",
+   "g": "Inglés",
+   "t": "Deutschland",
+   "a": "Rammstein",
+   "p": 209,
+   "x": 1
+  },
+  {
+   "id": "rammstein--radio",
+   "g": "Inglés",
+   "t": "Radio",
+   "a": "Rammstein",
+   "p": 210
+  },
+  {
+   "id": "kylie-minogue--can-t-get-you-out-of-my-head",
+   "g": "Inglés",
+   "t": "Can't Get You Out of My Head",
+   "a": "Kylie Minogue",
+   "p": 211
   }
  ]
 }
