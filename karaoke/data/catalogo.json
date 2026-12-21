@@ -13,7 +13,8 @@
   "Urbano y pop latino",
   "Salsa, tropical y bachata",
   "Inglés",
-  "Tradicionales y fiestas"
+  "Tradicionales y fiestas",
+  "Vallenato"
  ],
  "canciones": [
   {
@@ -5537,7 +5538,8 @@
    "id": "kinky--soun-tha-mi-primer-amor-remastered",
    "g": "Rock en español y ska",
    "t": "Soun Tha Mi Primer Amor - Remastered",
-   "a": "Kinky"
+   "a": "Kinky",
+   "p": 465
   },
   {
    "id": "aleks-syntek--sexo-pudor-y-lagrimas",
@@ -6820,6 +6822,1666 @@
    "t": "Maracas",
    "a": "PXNDX",
    "p": 227
+  },
+  {
+   "id": "los-angeles-azules--como-te-voy-a-olvidar",
+   "g": "Cumbia",
+   "t": "Cómo te voy a olvidar",
+   "a": "Los Ángeles Azules",
+   "p": 228
+  },
+  {
+   "id": "los-angeles-azules--17-anos",
+   "g": "Cumbia",
+   "t": "17 años",
+   "a": "Los Ángeles Azules",
+   "p": 229
+  },
+  {
+   "id": "los-angeles-azules--entrega-de-amor",
+   "g": "Cumbia",
+   "t": "Entrega de amor",
+   "a": "Los Ángeles Azules",
+   "p": 230
+  },
+  {
+   "id": "gilberto-santa-rosa--que-alguien-me-diga",
+   "g": "Salsa, tropical y bachata",
+   "t": "Que alguien me diga",
+   "a": "Gilberto Santa Rosa",
+   "p": 231
+  },
+  {
+   "id": "gilberto-santa-rosa--conteo-regresivo",
+   "g": "Salsa, tropical y bachata",
+   "t": "Conteo regresivo",
+   "a": "Gilberto Santa Rosa",
+   "p": 232
+  },
+  {
+   "id": "victor-manuelle--he-tratado",
+   "g": "Salsa, tropical y bachata",
+   "t": "He tratado",
+   "a": "Víctor Manuelle",
+   "p": 233
+  },
+  {
+   "id": "victor-manuelle--tengo-ganas",
+   "g": "Salsa, tropical y bachata",
+   "t": "Tengo ganas",
+   "a": "Víctor Manuelle",
+   "p": 234
+  },
+  {
+   "id": "la-sonora-dinamita--la-cumbia-barulera",
+   "g": "Cumbia",
+   "t": "La cumbia barulera",
+   "a": "La Sonora Dinamita",
+   "p": 235
+  },
+  {
+   "id": "la-sonora-dinamita--mi-cucu",
+   "g": "Cumbia",
+   "t": "Mi cucu",
+   "a": "La Sonora Dinamita",
+   "p": 236
+  },
+  {
+   "id": "wisin-yandel--abusadora",
+   "g": "Urbano y pop latino",
+   "t": "Abusadora",
+   "a": "Wisin & Yandel",
+   "p": 237
+  },
+  {
+   "id": "wisin-yandel--rakata",
+   "g": "Urbano y pop latino",
+   "t": "Rakata",
+   "a": "Wisin & Yandel",
+   "p": 238
+  },
+  {
+   "id": "kumbia-kings--dile",
+   "g": "Cumbia",
+   "t": "Dile",
+   "a": "Kumbia Kings",
+   "p": 239
+  },
+  {
+   "id": "kumbia-kings--na-na-na",
+   "g": "Cumbia",
+   "t": "Na na na",
+   "a": "Kumbia Kings",
+   "p": 240
+  },
+  {
+   "id": "celso-pina--reina-de-cumbias",
+   "g": "Cumbia",
+   "t": "Reina de cumbias",
+   "a": "Celso Piña",
+   "p": 241
+  },
+  {
+   "id": "aniceto-molina--el-campanero",
+   "g": "Cumbia",
+   "t": "El campanero",
+   "a": "Aniceto Molina",
+   "p": 242
+  },
+  {
+   "id": "los-askis--vienes-y-te-vas",
+   "g": "Cumbia",
+   "t": "Vienes y te vas",
+   "a": "Los Askis",
+   "p": 243
+  },
+  {
+   "id": "grupo-canaveral--tiene-espinas-el-rosal",
+   "g": "Cumbia",
+   "t": "Tiene espinas el rosal",
+   "a": "Grupo Cañaveral",
+   "p": 244
+  },
+  {
+   "id": "la-tropa-vallenata--los-caminos-de-la-vida",
+   "g": "Cumbia",
+   "t": "Los caminos de la vida",
+   "a": "La Tropa Vallenata",
+   "p": 245
+  },
+  {
+   "id": "carlos-vives--carito",
+   "g": "Cumbia",
+   "t": "Carito",
+   "a": "Carlos Vives",
+   "p": 246
+  },
+  {
+   "id": "carlos-vives--pa-mayte",
+   "g": "Cumbia",
+   "t": "Pa' Mayté",
+   "a": "Carlos Vives",
+   "p": 247
+  },
+  {
+   "id": "juan-luis-guerra--ojala-que-llueva-cafe",
+   "g": "Urbano y pop latino",
+   "t": "Ojalá que llueva café",
+   "a": "Juan Luis Guerra",
+   "p": 248
+  },
+  {
+   "id": "ruben-blades--amor-y-control",
+   "g": "Salsa, tropical y bachata",
+   "t": "Amor y control",
+   "a": "Rubén Blades",
+   "p": 249
+  },
+  {
+   "id": "willie-colon--idilio",
+   "g": "Salsa, tropical y bachata",
+   "t": "Idilio",
+   "a": "Willie Colón",
+   "p": 250
+  },
+  {
+   "id": "frankie-ruiz--desnudate-mujer",
+   "g": "Salsa, tropical y bachata",
+   "t": "Desnúdate mujer",
+   "a": "Frankie Ruiz",
+   "p": 251
+  },
+  {
+   "id": "eddie-santiago--lluvia",
+   "g": "Salsa, tropical y bachata",
+   "t": "Lluvia",
+   "a": "Eddie Santiago",
+   "p": 252
+  },
+  {
+   "id": "jerry-rivera--amores-como-el-nuestro",
+   "g": "Salsa, tropical y bachata",
+   "t": "Amores como el nuestro",
+   "a": "Jerry Rivera",
+   "p": 253
+  },
+  {
+   "id": "tito-nieves--fabricando-fantasias",
+   "g": "Salsa, tropical y bachata",
+   "t": "Fabricando fantasías",
+   "a": "Tito Nieves",
+   "p": 254
+  },
+  {
+   "id": "la-india--ese-hombre",
+   "g": "Salsa, tropical y bachata",
+   "t": "Ese hombre",
+   "a": "La India",
+   "p": 255
+  },
+  {
+   "id": "olga-tanon--es-mentiroso",
+   "g": "Cumbia",
+   "t": "Es mentiroso",
+   "a": "Olga Tañón",
+   "p": 256
+  },
+  {
+   "id": "elvis-crespo--suavemente",
+   "g": "Cumbia",
+   "t": "Suavemente",
+   "a": "Elvis Crespo",
+   "p": 257
+  },
+  {
+   "id": "elvis-crespo--pintame",
+   "g": "Cumbia",
+   "t": "Píntame",
+   "a": "Elvis Crespo",
+   "p": 258
+  },
+  {
+   "id": "manny-manuel--en-las-nubes",
+   "g": "Cumbia",
+   "t": "En las nubes",
+   "a": "Manny Manuel",
+   "p": 259
+  },
+  {
+   "id": "sergio-vargas--la-ventanita",
+   "g": "Cumbia",
+   "t": "La ventanita",
+   "a": "Sergio Vargas",
+   "p": 260
+  },
+  {
+   "id": "los-hermanos-rosario--la-duena-del-swing",
+   "g": "Cumbia",
+   "t": "La dueña del swing",
+   "a": "Los Hermanos Rosario",
+   "p": 261
+  },
+  {
+   "id": "tono-rosario--kulikitaka",
+   "g": "Cumbia",
+   "t": "Kulikitaka",
+   "a": "Toño Rosario",
+   "p": 262
+  },
+  {
+   "id": "heroes-del-silencio--maldito-duende",
+   "g": "Rock en español y ska",
+   "t": "Maldito duende",
+   "a": "Héroes del Silencio",
+   "p": 263
+  },
+  {
+   "id": "jarabe-de-palo--depende",
+   "g": "Rock en español y ska",
+   "t": "Depende",
+   "a": "Jarabe de Palo",
+   "p": 264
+  },
+  {
+   "id": "diomedes-diaz--la-ventana-marroncita",
+   "g": "Vallenato",
+   "t": "La ventana marroncita",
+   "a": "Diomedes Díaz",
+   "p": 265
+  },
+  {
+   "id": "diomedes-diaz--bonita",
+   "g": "Vallenato",
+   "t": "Bonita",
+   "a": "Diomedes Díaz",
+   "p": 266
+  },
+  {
+   "id": "diomedes-diaz--la-reina",
+   "g": "Vallenato",
+   "t": "La reina",
+   "a": "Diomedes Díaz",
+   "p": 267
+  },
+  {
+   "id": "diomedes-diaz--tu-eres-la-reina",
+   "g": "Vallenato",
+   "t": "Tú eres la reina",
+   "a": "Diomedes Díaz",
+   "p": 268
+  },
+  {
+   "id": "diomedes-diaz--amarte-mas-no-pude",
+   "g": "Vallenato",
+   "t": "Amarte más no pude",
+   "a": "Diomedes Díaz",
+   "p": 269
+  },
+  {
+   "id": "diomedes-diaz--sin-medir-distancias",
+   "g": "Vallenato",
+   "t": "Sin medir distancias",
+   "a": "Diomedes Díaz",
+   "p": 270
+  },
+  {
+   "id": "diomedes-diaz--mi-primera-cana",
+   "g": "Vallenato",
+   "t": "Mi primera cana",
+   "a": "Diomedes Díaz",
+   "p": 271
+  },
+  {
+   "id": "diomedes-diaz--la-plata",
+   "g": "Vallenato",
+   "t": "La plata",
+   "a": "Diomedes Díaz",
+   "p": 272
+  },
+  {
+   "id": "diomedes-diaz--el-condor-herido",
+   "g": "Vallenato",
+   "t": "El cóndor herido",
+   "a": "Diomedes Díaz",
+   "p": 273
+  },
+  {
+   "id": "diomedes-diaz--tres-canciones",
+   "g": "Vallenato",
+   "t": "Tres canciones",
+   "a": "Diomedes Díaz",
+   "p": 274
+  },
+  {
+   "id": "binomio-de-oro--olvidala",
+   "g": "Vallenato",
+   "t": "Olvídala",
+   "a": "Binomio de Oro",
+   "p": 275
+  },
+  {
+   "id": "binomio-de-oro--nina-bonita",
+   "g": "Vallenato",
+   "t": "Niña bonita",
+   "a": "Binomio de Oro",
+   "p": 276
+  },
+  {
+   "id": "binomio-de-oro--dime-pajarito",
+   "g": "Vallenato",
+   "t": "Dime pajarito",
+   "a": "Binomio de Oro",
+   "p": 277
+  },
+  {
+   "id": "binomio-de-oro--la-creciente",
+   "g": "Vallenato",
+   "t": "La creciente",
+   "a": "Binomio de Oro",
+   "p": 278
+  },
+  {
+   "id": "binomio-de-oro--solo-para-ti",
+   "g": "Vallenato",
+   "t": "Solo para ti",
+   "a": "Binomio de Oro",
+   "p": 279
+  },
+  {
+   "id": "binomio-de-oro--me-ilusione",
+   "g": "Vallenato",
+   "t": "Me ilusioné",
+   "a": "Binomio de Oro",
+   "p": 280
+  },
+  {
+   "id": "binomio-de-oro--te-quiero-porque-te-quiero",
+   "g": "Vallenato",
+   "t": "Te quiero porque te quiero",
+   "a": "Binomio de Oro",
+   "p": 281
+  },
+  {
+   "id": "binomio-de-oro--la-candela-viva",
+   "g": "Vallenato",
+   "t": "La candela viva",
+   "a": "Binomio de Oro",
+   "p": 282
+  },
+  {
+   "id": "binomio-de-oro--decidi-cambiar",
+   "g": "Vallenato",
+   "t": "Decidí cambiar",
+   "a": "Binomio de Oro",
+   "p": 283
+  },
+  {
+   "id": "binomio-de-oro--relicario-de-besos",
+   "g": "Vallenato",
+   "t": "Relicario de besos",
+   "a": "Binomio de Oro",
+   "p": 284
+  },
+  {
+   "id": "los-diablitos--los-caminos-de-la-vida",
+   "g": "Vallenato",
+   "t": "Los caminos de la vida",
+   "a": "Los Diablitos",
+   "p": 285
+  },
+  {
+   "id": "los-diablitos--no-voy-a-llorar",
+   "g": "Vallenato",
+   "t": "No voy a llorar",
+   "a": "Los Diablitos",
+   "p": 286
+  },
+  {
+   "id": "los-diablitos--tu-vas-a-volar",
+   "g": "Vallenato",
+   "t": "Tú vas a volar",
+   "a": "Los Diablitos",
+   "p": 287
+  },
+  {
+   "id": "los-diablitos--nuestra-historia",
+   "g": "Vallenato",
+   "t": "Nuestra historia",
+   "a": "Los Diablitos",
+   "p": 288
+  },
+  {
+   "id": "los-diablitos--como-te-olvido",
+   "g": "Vallenato",
+   "t": "Cómo te olvido",
+   "a": "Los Diablitos",
+   "p": 289
+  },
+  {
+   "id": "los-diablitos--a-besitos",
+   "g": "Vallenato",
+   "t": "A besitos",
+   "a": "Los Diablitos",
+   "p": 290
+  },
+  {
+   "id": "los-diablitos--si-tu-amor-no-vuelve",
+   "g": "Vallenato",
+   "t": "Si tu amor no vuelve",
+   "a": "Los Diablitos",
+   "p": 291
+  },
+  {
+   "id": "los-diablitos--busca-un-confidente",
+   "g": "Vallenato",
+   "t": "Busca un confidente",
+   "a": "Los Diablitos",
+   "p": 292
+  },
+  {
+   "id": "los-diablitos--cuando-quieras-quiero",
+   "g": "Vallenato",
+   "t": "Cuando quieras quiero",
+   "a": "Los Diablitos",
+   "p": 293
+  },
+  {
+   "id": "los-diablitos--quiero-saber-de-ti",
+   "g": "Vallenato",
+   "t": "Quiero saber de ti",
+   "a": "Los Diablitos",
+   "p": 294
+  },
+  {
+   "id": "jorge-celedon--esta-vida",
+   "g": "Vallenato",
+   "t": "Esta vida",
+   "a": "Jorge Celedón",
+   "p": 295
+  },
+  {
+   "id": "jorge-celedon--ay-hombe",
+   "g": "Vallenato",
+   "t": "Ay hombe",
+   "a": "Jorge Celedón",
+   "p": 296
+  },
+  {
+   "id": "jorge-celedon--cuatro-rosas",
+   "g": "Vallenato",
+   "t": "Cuatro rosas",
+   "a": "Jorge Celedón",
+   "p": 297
+  },
+  {
+   "id": "jorge-celedon--parranda-en-el-cafetal",
+   "g": "Vallenato",
+   "t": "Parranda en El Cafetal",
+   "a": "Jorge Celedón",
+   "p": 298
+  },
+  {
+   "id": "jorge-celedon--lo-que-tu-necesitas",
+   "g": "Vallenato",
+   "t": "Lo que tú necesitas",
+   "a": "Jorge Celedón",
+   "p": 299
+  },
+  {
+   "id": "jorge-celedon--mi-locura",
+   "g": "Vallenato",
+   "t": "Mi locura",
+   "a": "Jorge Celedón",
+   "p": 300
+  },
+  {
+   "id": "jorge-celedon--la-invitacion",
+   "g": "Vallenato",
+   "t": "La invitación",
+   "a": "Jorge Celedón",
+   "p": 301
+  },
+  {
+   "id": "jorge-celedon--gracias-senor",
+   "g": "Vallenato",
+   "t": "Gracias señor",
+   "a": "Jorge Celedón",
+   "p": 302
+  },
+  {
+   "id": "jorge-celedon--no-podran-separarnos",
+   "g": "Vallenato",
+   "t": "No podrán separarnos",
+   "a": "Jorge Celedón",
+   "p": 303
+  },
+  {
+   "id": "jorge-celedon--el-amor-es-asi",
+   "g": "Vallenato",
+   "t": "El amor es así",
+   "a": "Jorge Celedón",
+   "p": 304
+  },
+  {
+   "id": "silvestre-dangond--la-colegiala",
+   "g": "Vallenato",
+   "t": "La colegiala",
+   "a": "Silvestre Dangond",
+   "p": 305
+  },
+  {
+   "id": "silvestre-dangond--la-tartamuda",
+   "g": "Vallenato",
+   "t": "La tartamuda",
+   "a": "Silvestre Dangond",
+   "p": 306
+  },
+  {
+   "id": "silvestre-dangond--la-gringa",
+   "g": "Vallenato",
+   "t": "La gringa",
+   "a": "Silvestre Dangond",
+   "p": 307
+  },
+  {
+   "id": "silvestre-dangond--niegame-tres-veces",
+   "g": "Vallenato",
+   "t": "Niégame tres veces",
+   "a": "Silvestre Dangond",
+   "p": 308
+  },
+  {
+   "id": "silvestre-dangond--materialista",
+   "g": "Vallenato",
+   "t": "Materialista",
+   "a": "Silvestre Dangond",
+   "p": 309
+  },
+  {
+   "id": "silvestre-dangond--que-no-se-enteren",
+   "g": "Vallenato",
+   "t": "Que no se enteren",
+   "a": "Silvestre Dangond",
+   "p": 310
+  },
+  {
+   "id": "silvestre-dangond--casate-conmigo",
+   "g": "Vallenato",
+   "t": "Cásate conmigo",
+   "a": "Silvestre Dangond",
+   "p": 311
+  },
+  {
+   "id": "silvestre-dangond--ya-no-me-duele-mas",
+   "g": "Vallenato",
+   "t": "Ya no me duele más",
+   "a": "Silvestre Dangond",
+   "p": 312
+  },
+  {
+   "id": "silvestre-dangond--vivir-bailando",
+   "g": "Vallenato",
+   "t": "Vivir bailando",
+   "a": "Silvestre Dangond",
+   "p": 313
+  },
+  {
+   "id": "silvestre-dangond--la-difunta",
+   "g": "Vallenato",
+   "t": "La difunta",
+   "a": "Silvestre Dangond",
+   "p": 314
+  },
+  {
+   "id": "peter-manjarres--tragao-de-ti",
+   "g": "Vallenato",
+   "t": "Tragao de ti",
+   "a": "Peter Manjarrés",
+   "p": 315
+  },
+  {
+   "id": "peter-manjarres--te-empeliculaste",
+   "g": "Vallenato",
+   "t": "Te empeliculaste",
+   "a": "Peter Manjarrés",
+   "p": 316
+  },
+  {
+   "id": "peter-manjarres--el-papa-de-los-amores",
+   "g": "Vallenato",
+   "t": "El papá de los amores",
+   "a": "Peter Manjarrés",
+   "p": 317
+  },
+  {
+   "id": "peter-manjarres--que-dios-te-bendiga",
+   "g": "Vallenato",
+   "t": "Que Dios te bendiga",
+   "a": "Peter Manjarrés",
+   "p": 318
+  },
+  {
+   "id": "peter-manjarres--me-hace-falta",
+   "g": "Vallenato",
+   "t": "Me hace falta",
+   "a": "Peter Manjarrés",
+   "p": 319
+  },
+  {
+   "id": "peter-manjarres--al-fin-llegaste-tu",
+   "g": "Vallenato",
+   "t": "Al fin llegaste tú",
+   "a": "Peter Manjarrés",
+   "p": 320
+  },
+  {
+   "id": "peter-manjarres--la-peliculera",
+   "g": "Vallenato",
+   "t": "La peliculera",
+   "a": "Peter Manjarrés",
+   "p": 321
+  },
+  {
+   "id": "peter-manjarres--mirame-fijamente",
+   "g": "Vallenato",
+   "t": "Mírame fijamente",
+   "a": "Peter Manjarrés",
+   "p": 322
+  },
+  {
+   "id": "peter-manjarres--obsesion",
+   "g": "Vallenato",
+   "t": "Obsesión",
+   "a": "Peter Manjarrés",
+   "p": 323
+  },
+  {
+   "id": "peter-manjarres--no-quiero-perderte",
+   "g": "Vallenato",
+   "t": "No quiero perderte",
+   "a": "Peter Manjarrés",
+   "p": 324
+  },
+  {
+   "id": "felipe-pelaez--el-amor-mas-grande-del-planeta",
+   "g": "Vallenato",
+   "t": "El amor más grande del planeta",
+   "a": "Felipe Peláez",
+   "p": 325
+  },
+  {
+   "id": "felipe-pelaez--tan-natural",
+   "g": "Vallenato",
+   "t": "Tan natural",
+   "a": "Felipe Peláez",
+   "p": 326
+  },
+  {
+   "id": "felipe-pelaez--lo-tienes-todo",
+   "g": "Vallenato",
+   "t": "Lo tienes todo",
+   "a": "Felipe Peláez",
+   "p": 327
+  },
+  {
+   "id": "felipe-pelaez--borracha",
+   "g": "Vallenato",
+   "t": "Borracha",
+   "a": "Felipe Peláez",
+   "p": 328
+  },
+  {
+   "id": "felipe-pelaez--deberia-ser-mi-mujer",
+   "g": "Vallenato",
+   "t": "Debería ser mi mujer",
+   "a": "Felipe Peláez",
+   "p": 329
+  },
+  {
+   "id": "felipe-pelaez--mi-celosa-hermosa",
+   "g": "Vallenato",
+   "t": "Mi celosa hermosa",
+   "a": "Felipe Peláez",
+   "p": 330
+  },
+  {
+   "id": "felipe-pelaez--volver",
+   "g": "Vallenato",
+   "t": "Volver",
+   "a": "Felipe Peláez",
+   "p": 331
+  },
+  {
+   "id": "felipe-pelaez--te-amo-te-amo",
+   "g": "Vallenato",
+   "t": "Te amo te amo",
+   "a": "Felipe Peláez",
+   "p": 332
+  },
+  {
+   "id": "felipe-pelaez--acepto-el-reto",
+   "g": "Vallenato",
+   "t": "Acepto el reto",
+   "a": "Felipe Peláez",
+   "p": 333
+  },
+  {
+   "id": "felipe-pelaez--tu-hombre-soy-yo",
+   "g": "Vallenato",
+   "t": "Tu hombre soy yo",
+   "a": "Felipe Peláez",
+   "p": 334
+  },
+  {
+   "id": "jean-carlos-centeno--ave-libre",
+   "g": "Vallenato",
+   "t": "Ave libre",
+   "a": "Jean Carlos Centeno",
+   "p": 335
+  },
+  {
+   "id": "jean-carlos-centeno--un-8-de-marzo",
+   "g": "Vallenato",
+   "t": "Un 8 de marzo",
+   "a": "Jean Carlos Centeno",
+   "p": 336
+  },
+  {
+   "id": "jean-carlos-centeno--entregame-tu-amor",
+   "g": "Vallenato",
+   "t": "Entrégame tu amor",
+   "a": "Jean Carlos Centeno",
+   "p": 337
+  },
+  {
+   "id": "jean-carlos-centeno--me-vas-a-extranar",
+   "g": "Vallenato",
+   "t": "Me vas a extrañar",
+   "a": "Jean Carlos Centeno",
+   "p": 338
+  },
+  {
+   "id": "jean-carlos-centeno--dejala-ir",
+   "g": "Vallenato",
+   "t": "Déjala ir",
+   "a": "Jean Carlos Centeno",
+   "p": 339
+  },
+  {
+   "id": "jean-carlos-centeno--pasion",
+   "g": "Vallenato",
+   "t": "Pasión",
+   "a": "Jean Carlos Centeno",
+   "p": 340
+  },
+  {
+   "id": "jean-carlos-centeno--besame",
+   "g": "Vallenato",
+   "t": "Bésame",
+   "a": "Jean Carlos Centeno",
+   "p": 341
+  },
+  {
+   "id": "jean-carlos-centeno--mi-poema",
+   "g": "Vallenato",
+   "t": "Mi poema",
+   "a": "Jean Carlos Centeno",
+   "p": 342
+  },
+  {
+   "id": "jean-carlos-centeno--volvi-a-enamorarme",
+   "g": "Vallenato",
+   "t": "Volví a enamorarme",
+   "a": "Jean Carlos Centeno",
+   "p": 343
+  },
+  {
+   "id": "jean-carlos-centeno--que-sera-de-mi",
+   "g": "Vallenato",
+   "t": "Qué será de mí",
+   "a": "Jean Carlos Centeno",
+   "p": 344
+  },
+  {
+   "id": "nelson-velasquez--nunca-niegues-que-te-amo",
+   "g": "Vallenato",
+   "t": "Nunca niegues que te amo",
+   "a": "Nelson Velásquez",
+   "p": 345
+  },
+  {
+   "id": "nelson-velasquez--regalame-una-noche",
+   "g": "Vallenato",
+   "t": "Regálame una noche",
+   "a": "Nelson Velásquez",
+   "p": 346
+  },
+  {
+   "id": "nelson-velasquez--te-pierdo-y-te-pienso",
+   "g": "Vallenato",
+   "t": "Te pierdo y te pienso",
+   "a": "Nelson Velásquez",
+   "p": 347
+  },
+  {
+   "id": "nelson-velasquez--no-te-vayas",
+   "g": "Vallenato",
+   "t": "No te vayas",
+   "a": "Nelson Velásquez",
+   "p": 348
+  },
+  {
+   "id": "nelson-velasquez--mi-diosa-humana",
+   "g": "Vallenato",
+   "t": "Mi diosa humana",
+   "a": "Nelson Velásquez",
+   "p": 349
+  },
+  {
+   "id": "nelson-velasquez--buscame",
+   "g": "Vallenato",
+   "t": "Búscame",
+   "a": "Nelson Velásquez",
+   "p": 350
+  },
+  {
+   "id": "nelson-velasquez--acompaname",
+   "g": "Vallenato",
+   "t": "Acompáñame",
+   "a": "Nelson Velásquez",
+   "p": 351
+  },
+  {
+   "id": "nelson-velasquez--volver",
+   "g": "Vallenato",
+   "t": "Volver",
+   "a": "Nelson Velásquez",
+   "p": 352
+  },
+  {
+   "id": "nelson-velasquez--quiero-saber-de-ti",
+   "g": "Vallenato",
+   "t": "Quiero saber de ti",
+   "a": "Nelson Velásquez",
+   "p": 353
+  },
+  {
+   "id": "nelson-velasquez--entregame-tu-amor",
+   "g": "Vallenato",
+   "t": "Entrégame tu amor",
+   "a": "Nelson Velásquez",
+   "p": 354
+  },
+  {
+   "id": "kaleth-morales--vivo-en-el-limbo",
+   "g": "Vallenato",
+   "t": "Vivo en el limbo",
+   "a": "Kaleth Morales",
+   "p": 355
+  },
+  {
+   "id": "kaleth-morales--todo-de-cabeza",
+   "g": "Vallenato",
+   "t": "Todo de cabeza",
+   "a": "Kaleth Morales",
+   "p": 356
+  },
+  {
+   "id": "kaleth-morales--siete-palabras",
+   "g": "Vallenato",
+   "t": "Siete palabras",
+   "a": "Kaleth Morales",
+   "p": 357
+  },
+  {
+   "id": "kaleth-morales--destrozaste-mi-alma",
+   "g": "Vallenato",
+   "t": "Destrozaste mi alma",
+   "a": "Kaleth Morales",
+   "p": 358
+  },
+  {
+   "id": "kaleth-morales--la-hora-de-la-verdad",
+   "g": "Vallenato",
+   "t": "La hora de la verdad",
+   "a": "Kaleth Morales",
+   "p": 359
+  },
+  {
+   "id": "patricia-teheran--tarde-lo-conoci",
+   "g": "Vallenato",
+   "t": "Tarde lo conocí",
+   "a": "Patricia Teherán",
+   "p": 360
+  },
+  {
+   "id": "patricia-teheran--amor-de-papel",
+   "g": "Vallenato",
+   "t": "Amor de papel",
+   "a": "Patricia Teherán",
+   "p": 361
+  },
+  {
+   "id": "patricia-teheran--me-dejaste-sin-nada",
+   "g": "Vallenato",
+   "t": "Me dejaste sin nada",
+   "a": "Patricia Teherán",
+   "p": 362
+  },
+  {
+   "id": "patricia-teheran--dueno-de-mi-pasion",
+   "g": "Vallenato",
+   "t": "Dueño de mi pasión",
+   "a": "Patricia Teherán",
+   "p": 363
+  },
+  {
+   "id": "patricia-teheran--que-me-bese",
+   "g": "Vallenato",
+   "t": "Que me bese",
+   "a": "Patricia Teherán",
+   "p": 364
+  },
+  {
+   "id": "vilma-palma-e-vampiros--la-pachanga",
+   "g": "Rock en español y ska",
+   "t": "La pachanga",
+   "a": "Vilma Palma e Vampiros",
+   "p": 365
+  },
+  {
+   "id": "vilma-palma-e-vampiros--auto-rojo",
+   "g": "Rock en español y ska",
+   "t": "Auto rojo",
+   "a": "Vilma Palma e Vampiros",
+   "p": 366
+  },
+  {
+   "id": "los-autenticos-decadentes--loco",
+   "g": "Rock en español y ska",
+   "t": "Loco",
+   "a": "Los Auténticos Decadentes",
+   "p": 367
+  },
+  {
+   "id": "los-prisioneros--el-baile-de-los-que-sobran",
+   "g": "Rock en español y ska",
+   "t": "El baile de los que sobran",
+   "a": "Los Prisioneros",
+   "p": 368
+  },
+  {
+   "id": "miguel-mateos--obsesion",
+   "g": "Rock en español y ska",
+   "t": "Obsesión",
+   "a": "Miguel Mateos",
+   "p": 369
+  },
+  {
+   "id": "miguel-mateos--cuando-seas-grande",
+   "g": "Rock en español y ska",
+   "t": "Cuando seas grande",
+   "a": "Miguel Mateos",
+   "p": 370
+  },
+  {
+   "id": "git--la-calle-es-su-lugar",
+   "g": "Rock en español y ska",
+   "t": "La calle es su lugar",
+   "a": "GIT",
+   "p": 371
+  },
+  {
+   "id": "virus--amor-descartable",
+   "g": "Rock en español y ska",
+   "t": "Amor descartable",
+   "a": "Virus",
+   "p": 372
+  },
+  {
+   "id": "charly-garcia--nos-siguen-pegando-abajo",
+   "g": "Rock en español y ska",
+   "t": "Nos siguen pegando abajo",
+   "a": "Charly García",
+   "p": 373
+  },
+  {
+   "id": "fito-paez--mariposa-tecnicolor",
+   "g": "Rock en español y ska",
+   "t": "Mariposa tecnicolor",
+   "a": "Fito Páez",
+   "p": 374
+  },
+  {
+   "id": "fito-paez--11-y-6",
+   "g": "Rock en español y ska",
+   "t": "11 y 6",
+   "a": "Fito Páez",
+   "p": 375
+  },
+  {
+   "id": "andres-calamaro--paloma",
+   "g": "Rock en español y ska",
+   "t": "Paloma",
+   "a": "Andrés Calamaro",
+   "p": 376
+  },
+  {
+   "id": "joaquin-sabina--19-dias-y-500-noches",
+   "g": "Rock en español y ska",
+   "t": "19 días y 500 noches",
+   "a": "Joaquín Sabina",
+   "p": 377
+  },
+  {
+   "id": "joaquin-sabina--contigo",
+   "g": "Rock en español y ska",
+   "t": "Contigo",
+   "a": "Joaquín Sabina",
+   "p": 378
+  },
+  {
+   "id": "ricardo-arjona--historia-de-taxi",
+   "g": "Baladas románticas",
+   "t": "Historia de taxi",
+   "a": "Ricardo Arjona",
+   "p": 379
+  },
+  {
+   "id": "ricardo-arjona--senora-de-las-cuatro-decadas",
+   "g": "Baladas románticas",
+   "t": "Señora de las cuatro décadas",
+   "a": "Ricardo Arjona",
+   "p": 380
+  },
+  {
+   "id": "franco-de-vita--un-buen-perdedor",
+   "g": "Baladas románticas",
+   "t": "Un buen perdedor",
+   "a": "Franco De Vita",
+   "p": 381
+  },
+  {
+   "id": "franco-de-vita--te-amo",
+   "g": "Baladas románticas",
+   "t": "Te amo",
+   "a": "Franco De Vita",
+   "p": 382
+  },
+  {
+   "id": "ricardo-montaner--tan-enamorados",
+   "g": "Baladas románticas",
+   "t": "Tan enamorados",
+   "a": "Ricardo Montaner",
+   "p": 383
+  },
+  {
+   "id": "ricardo-montaner--dejame-llorar",
+   "g": "Baladas románticas",
+   "t": "Déjame llorar",
+   "a": "Ricardo Montaner",
+   "p": 384
+  },
+  {
+   "id": "chayanne--torero",
+   "g": "Pop en español",
+   "t": "Torero",
+   "a": "Chayanne",
+   "p": 385
+  },
+  {
+   "id": "ricky-martin--la-copa-de-la-vida",
+   "g": "Pop en español",
+   "t": "La copa de la vida",
+   "a": "Ricky Martin",
+   "p": 386
+  },
+  {
+   "id": "enrique-iglesias--bailando",
+   "g": "Pop en español",
+   "t": "Bailando",
+   "a": "Enrique Iglesias",
+   "p": 387
+  },
+  {
+   "id": "david-bisbal--ave-maria",
+   "g": "Pop en español",
+   "t": "Ave María",
+   "a": "David Bisbal",
+   "p": 388
+  },
+  {
+   "id": "david-bisbal--buleria",
+   "g": "Pop en español",
+   "t": "Bulería",
+   "a": "David Bisbal",
+   "p": 389
+  },
+  {
+   "id": "paulina-rubio--el-ultimo-adios",
+   "g": "Pop en español",
+   "t": "El último adiós",
+   "a": "Paulina Rubio",
+   "p": 390
+  },
+  {
+   "id": "gloria-trevi--todos-me-miran",
+   "g": "Pop en español",
+   "t": "Todos me miran",
+   "a": "Gloria Trevi",
+   "p": 391
+  },
+  {
+   "id": "alejandra-guzman--eternamente-bella",
+   "g": "Pop en español",
+   "t": "Eternamente bella",
+   "a": "Alejandra Guzmán",
+   "p": 392
+  },
+  {
+   "id": "yuri--la-maldita-primavera",
+   "g": "Baladas románticas",
+   "t": "La maldita primavera",
+   "a": "Yuri",
+   "p": 393
+  },
+  {
+   "id": "emmanuel--la-chica-de-humo",
+   "g": "Baladas románticas",
+   "t": "La chica de humo",
+   "a": "Emmanuel",
+   "p": 394
+  },
+  {
+   "id": "emmanuel--toda-la-vida",
+   "g": "Baladas románticas",
+   "t": "Toda la vida",
+   "a": "Emmanuel",
+   "p": 395
+  },
+  {
+   "id": "mijares--soldado-del-amor",
+   "g": "Baladas románticas",
+   "t": "Soldado del amor",
+   "a": "Mijares",
+   "p": 396
+  },
+  {
+   "id": "mijares--bella",
+   "g": "Baladas románticas",
+   "t": "Bella",
+   "a": "Mijares",
+   "p": 397
+  },
+  {
+   "id": "rocio-durcal--amor-eterno",
+   "g": "Ranchera y mariachi",
+   "t": "Amor eterno",
+   "a": "Rocío Dúrcal",
+   "p": 398
+  },
+  {
+   "id": "ana-gabriel--quien-como-tu",
+   "g": "Baladas románticas",
+   "t": "Quién como tú",
+   "a": "Ana Gabriel",
+   "p": 399
+  },
+  {
+   "id": "los-bukis--a-donde-vayas",
+   "g": "Grupero",
+   "t": "A dónde vayas",
+   "a": "Los Bukis",
+   "p": 400
+  },
+  {
+   "id": "los-temerarios--tu-ultima-cancion",
+   "g": "Grupero",
+   "t": "Tu última canción",
+   "a": "Los Temerarios",
+   "p": 401
+  },
+  {
+   "id": "los-acosta--como-duele-un-adios",
+   "g": "Grupero",
+   "t": "Cómo duele un adiós",
+   "a": "Los Acosta",
+   "p": 402
+  },
+  {
+   "id": "industria-del-amor--si-te-quedas",
+   "g": "Grupero",
+   "t": "Si te quedas",
+   "a": "Industria del Amor",
+   "p": 403
+  },
+  {
+   "id": "liberacion--enamorado-de-un-fantasma",
+   "g": "Grupero",
+   "t": "Enamorado de un fantasma",
+   "a": "Liberación",
+   "p": 404
+  },
+  {
+   "id": "yndio--dame-un-beso-y-dime-adios",
+   "g": "Grupero",
+   "t": "Dame un beso y dime adiós",
+   "a": "Yndio",
+   "p": 405
+  },
+  {
+   "id": "los-freddys--dejenme-llorar",
+   "g": "Grupero",
+   "t": "Déjenme llorar",
+   "a": "Los Freddys",
+   "p": 406
+  },
+  {
+   "id": "los-terricolas--te-juro-que-te-amo",
+   "g": "Grupero",
+   "t": "Te juro que te amo",
+   "a": "Los Terrícolas",
+   "p": 407
+  },
+  {
+   "id": "los-angeles-negros--y-volvere",
+   "g": "Baladas románticas",
+   "t": "Y volveré",
+   "a": "Los Ángeles Negros",
+   "p": 408
+  },
+  {
+   "id": "los-pasteles-verdes--esclavo-y-amo",
+   "g": "Baladas románticas",
+   "t": "Esclavo y amo",
+   "a": "Los Pasteles Verdes",
+   "p": 409
+  },
+  {
+   "id": "leo-dan--esa-pared",
+   "g": "Baladas románticas",
+   "t": "Esa pared",
+   "a": "Leo Dan",
+   "p": 410
+  },
+  {
+   "id": "palito-ortega--la-felicidad",
+   "g": "Baladas románticas",
+   "t": "La felicidad",
+   "a": "Palito Ortega",
+   "p": 411
+  },
+  {
+   "id": "sandro--rosa-rosa",
+   "g": "Baladas románticas",
+   "t": "Rosa rosa",
+   "a": "Sandro",
+   "p": 412
+  },
+  {
+   "id": "raphael--yo-soy-aquel",
+   "g": "Baladas románticas",
+   "t": "Yo soy aquel",
+   "a": "Raphael",
+   "p": 413
+  },
+  {
+   "id": "raphael--escandalo",
+   "g": "Baladas románticas",
+   "t": "Escándalo",
+   "a": "Raphael",
+   "p": 414
+  },
+  {
+   "id": "nino-bravo--un-beso-y-una-flor",
+   "g": "Baladas románticas",
+   "t": "Un beso y una flor",
+   "a": "Nino Bravo",
+   "p": 415
+  },
+  {
+   "id": "nino-bravo--libre",
+   "g": "Baladas románticas",
+   "t": "Libre",
+   "a": "Nino Bravo",
+   "p": 416
+  },
+  {
+   "id": "jose-luis-perales--y-como-es-el",
+   "g": "Baladas románticas",
+   "t": "¿Y cómo es él?",
+   "a": "José Luis Perales",
+   "p": 417
+  },
+  {
+   "id": "jose-luis-perales--un-velero-llamado-libertad",
+   "g": "Baladas románticas",
+   "t": "Un velero llamado libertad",
+   "a": "José Luis Perales",
+   "p": 418
+  },
+  {
+   "id": "roberto-carlos--amigo",
+   "g": "Baladas románticas",
+   "t": "Amigo",
+   "a": "Roberto Carlos",
+   "p": 419
+  },
+  {
+   "id": "roberto-carlos--detalles",
+   "g": "Baladas románticas",
+   "t": "Detalles",
+   "a": "Roberto Carlos",
+   "p": 420
+  },
+  {
+   "id": "julio-iglesias--me-olvide-de-vivir",
+   "g": "Baladas románticas",
+   "t": "Me olvidé de vivir",
+   "a": "Julio Iglesias",
+   "p": 421
+  },
+  {
+   "id": "julio-iglesias--hey",
+   "g": "Baladas románticas",
+   "t": "Hey",
+   "a": "Julio Iglesias",
+   "p": 422
+  },
+  {
+   "id": "pepe-aguilar--directo-al-corazon",
+   "g": "Ranchera y mariachi",
+   "t": "Directo al corazón",
+   "a": "Pepe Aguilar",
+   "p": 423
+  },
+  {
+   "id": "antonio-aguilar--triste-recuerdo",
+   "g": "Ranchera y mariachi",
+   "t": "Triste recuerdo",
+   "a": "Antonio Aguilar",
+   "p": 424
+  },
+  {
+   "id": "chavela-vargas--la-llorona",
+   "g": "Ranchera y mariachi",
+   "t": "La llorona",
+   "a": "Chavela Vargas",
+   "p": 425
+  },
+  {
+   "id": "cuco-sanchez--fallaste-corazon",
+   "g": "Ranchera y mariachi",
+   "t": "Fallaste corazón",
+   "a": "Cuco Sánchez",
+   "p": 426
+  },
+  {
+   "id": "armando-manzanero--contigo-aprendi",
+   "g": "Baladas románticas",
+   "t": "Contigo aprendí",
+   "a": "Armando Manzanero",
+   "p": 427
+  },
+  {
+   "id": "armando-manzanero--somos-novios",
+   "g": "Baladas románticas",
+   "t": "Somos novios",
+   "a": "Armando Manzanero",
+   "p": 428
+  },
+  {
+   "id": "agustin-lara--solamente-una-vez",
+   "g": "Baladas románticas",
+   "t": "Solamente una vez",
+   "a": "Agustín Lara",
+   "p": 429
+  },
+  {
+   "id": "consuelo-velazquez--besame-mucho",
+   "g": "Baladas románticas",
+   "t": "Bésame mucho",
+   "a": "Consuelo Velázquez",
+   "p": 430
+  },
+  {
+   "id": "alvaro-carrillo--sabor-a-mi",
+   "g": "Baladas románticas",
+   "t": "Sabor a mí",
+   "a": "Álvaro Carrillo",
+   "p": 431
+  },
+  {
+   "id": "roberto-cantoral--la-barca",
+   "g": "Baladas románticas",
+   "t": "La barca",
+   "a": "Roberto Cantoral",
+   "p": 432
+  },
+  {
+   "id": "maria-grever--jurame",
+   "g": "Baladas románticas",
+   "t": "Júrame",
+   "a": "María Grever",
+   "p": 433
+  },
+  {
+   "id": "abba--mamma-mia",
+   "g": "Inglés",
+   "t": "Mamma Mia",
+   "a": "ABBA",
+   "p": 434
+  },
+  {
+   "id": "bon-jovi--it-s-my-life",
+   "g": "Inglés",
+   "t": "It's My Life",
+   "a": "Bon Jovi",
+   "p": 435
+  },
+  {
+   "id": "toto--africa",
+   "g": "Inglés",
+   "t": "Africa",
+   "a": "Toto",
+   "p": 436
+  },
+  {
+   "id": "cyndi-lauper--girls-just-want-to-have-fun",
+   "g": "Inglés",
+   "t": "Girls Just Want to Have Fun",
+   "a": "Cyndi Lauper",
+   "p": 437
+  },
+  {
+   "id": "madonna--like-a-prayer",
+   "g": "Inglés",
+   "t": "Like a Prayer",
+   "a": "Madonna",
+   "p": 438
+  },
+  {
+   "id": "nsync--bye-bye-bye",
+   "g": "Inglés",
+   "t": "Bye Bye Bye",
+   "a": "*NSYNC",
+   "p": 439
+  },
+  {
+   "id": "spice-girls--wannabe",
+   "g": "Inglés",
+   "t": "Wannabe",
+   "a": "Spice Girls",
+   "p": 440
+  },
+  {
+   "id": "ace-of-base--all-that-she-wants",
+   "g": "Inglés",
+   "t": "All That She Wants",
+   "a": "Ace of Base",
+   "p": 441
+  },
+  {
+   "id": "roxette--it-must-have-been-love",
+   "g": "Inglés",
+   "t": "It Must Have Been Love",
+   "a": "Roxette",
+   "p": 442
+  },
+  {
+   "id": "scorpions--wind-of-change",
+   "g": "Inglés",
+   "t": "Wind of Change",
+   "a": "Scorpions",
+   "p": 443
+  },
+  {
+   "id": "metallica--nothing-else-matters",
+   "g": "Inglés",
+   "t": "Nothing Else Matters",
+   "a": "Metallica",
+   "p": 444
+  },
+  {
+   "id": "imagine-dragons--believer",
+   "g": "Inglés",
+   "t": "Believer",
+   "a": "Imagine Dragons",
+   "p": 445
+  },
+  {
+   "id": "bruno-mars--uptown-funk",
+   "g": "Inglés",
+   "t": "Uptown Funk",
+   "a": "Bruno Mars",
+   "p": 446
+  },
+  {
+   "id": "lady-gaga--poker-face",
+   "g": "Inglés",
+   "t": "Poker Face",
+   "a": "Lady Gaga",
+   "p": 447
+  },
+  {
+   "id": "beyonce--halo",
+   "g": "Inglés",
+   "t": "Halo",
+   "a": "Beyoncé",
+   "p": 448
+  },
+  {
+   "id": "rihanna--umbrella",
+   "g": "Inglés",
+   "t": "Umbrella",
+   "a": "Rihanna",
+   "p": 449
+  },
+  {
+   "id": "katy-perry--firework",
+   "g": "Inglés",
+   "t": "Firework",
+   "a": "Katy Perry",
+   "p": 450
+  },
+  {
+   "id": "los-tigres-del-norte--jefe-de-jefes",
+   "g": "Norteño y regional",
+   "t": "Jefe de jefes",
+   "a": "Los Tigres del Norte",
+   "p": 451
+  },
+  {
+   "id": "los-tucanes-de-tijuana--la-chona",
+   "g": "Norteño y regional",
+   "t": "La chona",
+   "a": "Los Tucanes de Tijuana",
+   "p": 452
+  },
+  {
+   "id": "los-tucanes-de-tijuana--el-centenario",
+   "g": "Norteño y regional",
+   "t": "El centenario",
+   "a": "Los Tucanes de Tijuana",
+   "p": 453
+  },
+  {
+   "id": "ramon-ayala--tragos-amargos",
+   "g": "Norteño y regional",
+   "t": "Tragos amargos",
+   "a": "Ramón Ayala",
+   "p": 454
+  },
+  {
+   "id": "ramon-ayala--un-puno-de-tierra",
+   "g": "Norteño y regional",
+   "t": "Un puño de tierra",
+   "a": "Ramón Ayala",
+   "p": 455
+  },
+  {
+   "id": "la-arrolladora-banda-el-limon--el-ruido-de-tus-zapatos",
+   "g": "Banda",
+   "t": "El ruido de tus zapatos",
+   "a": "La Arrolladora Banda El Limón",
+   "p": 456
+  },
+  {
+   "id": "la-adictiva--despues-de-ti-quien",
+   "g": "Banda",
+   "t": "Después de ti, ¿quién?",
+   "a": "La Adictiva",
+   "p": 457
+  },
+  {
+   "id": "banda-ms--hermosa-experiencia",
+   "g": "Banda",
+   "t": "Hermosa experiencia",
+   "a": "Banda MS",
+   "p": 458
+  },
+  {
+   "id": "banda-ms--tengo-que-colgar",
+   "g": "Banda",
+   "t": "Tengo que colgar",
+   "a": "Banda MS",
+   "p": 459
+  },
+  {
+   "id": "calibre-50--siempre-te-voy-a-querer",
+   "g": "Banda",
+   "t": "Siempre te voy a querer",
+   "a": "Calibre 50",
+   "p": 460
+  },
+  {
+   "id": "calibre-50--contigo",
+   "g": "Banda",
+   "t": "Contigo",
+   "a": "Calibre 50",
+   "p": 461
+  },
+  {
+   "id": "gerardo-ortiz--damaso",
+   "g": "Corridos tumbados y regional actual",
+   "t": "Dámaso",
+   "a": "Gerardo Ortiz",
+   "p": 462,
+   "x": 1
+  },
+  {
+   "id": "los-tigres-del-norte--la-banda-del-carro-rojo",
+   "g": "Norteño y regional",
+   "t": "La banda del carro rojo",
+   "a": "Los Tigres del Norte",
+   "p": 463
+  },
+  {
+   "id": "ramon-ayala--mi-tesoro",
+   "g": "Norteño y regional",
+   "t": "Mi tesoro",
+   "a": "Ramón Ayala",
+   "p": 464
   }
  ]
 }
