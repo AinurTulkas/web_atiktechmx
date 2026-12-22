@@ -2021,10 +2021,46 @@ async function quitarModelo(id) {
   render();
 }
 
+
+// Confirmación dentro de la página (no la nativa del navegador): la nativa
+// no se puede aceptar desde automatización y dejaba los borrados a mano.
+// Devuelve true solo si se pulsa «Sí, eliminar».
+function confirmarEnPagina(mensaje) {
+  return new Promise((resolve) => {
+    const fondo = document.createElement("div");
+    fondo.className = "modal-fondo";
+    fondo.style.zIndex = "60";
+    const caja = document.createElement("div");
+    caja.className = "modal-caja";
+    caja.setAttribute("role", "alertdialog");
+    caja.setAttribute("aria-modal", "true");
+    const texto = document.createElement("p");
+    texto.textContent = mensaje;
+    const acciones = document.createElement("div");
+    acciones.className = "modal-acciones";
+    const btnNo = document.createElement("button");
+    btnNo.type = "button";
+    btnNo.textContent = "Cancelar";
+    const btnSi = document.createElement("button");
+    btnSi.type = "button";
+    btnSi.className = "btn-peligro";
+    btnSi.textContent = "Sí, eliminar";
+    const cerrar = (valor) => { fondo.remove(); resolve(valor); };
+    btnNo.addEventListener("click", () => cerrar(false));
+    btnSi.addEventListener("click", () => cerrar(true));
+    fondo.addEventListener("click", (e) => { if (e.target === fondo) cerrar(false); });
+    acciones.append(btnNo, btnSi);
+    caja.append(texto, acciones);
+    fondo.append(caja);
+    document.body.append(fondo);
+    btnNo.focus();
+  });
+}
+
 // Se marca como eliminada (no se borra el documento: quien no es admin no puede borrar en Firestore).
 async function borrarNota(id) {
   const nota = estadoApp.notas.find(n => n.id === id);
-  if (!nota || !confirm("¿Borrar esta nota?")) return;
+  if (!nota || !(await confirmarEnPagina("¿Borrar esta nota?"))) return;
   try {
     await updateDoc(doc(db, "posts", id), { eliminada: true, actualizadoEn: serverTimestamp(), ultimoEditor: estadoApp.usuarioUid });
   } catch (err) {
@@ -2340,7 +2376,7 @@ document.getElementById("btn-guardar").addEventListener("click", async (e) => {
 document.getElementById("btn-eliminar").addEventListener("click", async () => {
   const post = estadoApp.postSeleccionado;
   if (!post) return;
-  if (!confirm(`¿Eliminar "${post.titulo}"? Esta acción no se puede deshacer.`)) return;
+  if (!(await confirmarEnPagina(`¿Eliminar "${post.titulo}"? Esta acción no se puede deshacer.`))) return;
   const btn = document.getElementById("btn-eliminar");
   btn.disabled = true;
   const textoBtn = btn.textContent;
