@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
 :root {
   color-scheme: light;
@@ -828,6 +829,8 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
             <input type="url" id="campo-drive" placeholder="https://drive.google.com/…" />
             <small class="hint">Cuenta privada: el enlace funciona con la sesión de la agencia; no cambia permisos.</small>
           </label>
+          <button id="btn-buscar-drive" type="button">Buscar en Drive</button>
+          <p id="drive-busqueda-estado" class="hint" role="status" hidden></p>
           <p id="vitrina-info" class="hint" hidden></p>
           <p id="drive-enlace" class="hint" hidden></p>
         </fieldset>
@@ -1169,6 +1172,43 @@ function puedePromover(post, ahora = new Date()) {
 function enlaceDriveDe(post) {
   const u = String(_campo(post, ["driveUrl", "enlaceDrive", "drive_url", "enlaceDescargaDrive", "descargaDrive", "urlDrive", "enlace_descarga"]) || "").trim();
   return /^https:\/\/(drive|docs)\.google\.com\//.test(u) ? u : "";
+}
+// Automatizar el enlace (paso 5): buscar el archivo YA sincronizado en Drive
+// con la sesión de la agencia y guardar el webViewLink que devuelve la API.
+// Solo lectura de metadatos (drive.metadata.readonly): nunca se crean
+// permisos ni se comparte el archivo; el enlace sigue pidiendo la sesión de
+// la agencia. Pegar a mano sigue siendo el respaldo si no se encuentra.
+function _escaparConsultaDrive(texto) {
+  return String(texto || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+}
+function referenciasDriveDe(post) {
+  const ruta = String((post && (post.rutaLocal || post.ruta_local)) || "");
+  const archivo = ruta.split(/[\\/]/).filter(Boolean).pop() || "";
+  const carpeta = String((post && post.carpeta) || "").trim();
+  const titulo = String((post && post.titulo) || "").trim();
+  return { archivo, carpeta, titulo, termino: archivo || carpeta || titulo };
+}
+function consultaDriveDe(post) {
+  const r = referenciasDriveDe(post);
+  if (!r.termino) return "";
+  return "name contains '" + _escaparConsultaDrive(r.termino) + "' and trashed = false";
+}
+function elegirArchivoDrive(archivos, post) {
+  const r = referenciasDriveDe(post);
+  const candidatos = (archivos || []).filter(a => a && a.id && a.webViewLink &&
+    a.mimeType !== "application/vnd.google-apps.folder");
+  if (!candidatos.length) return null;
+  const puntaje = a => {
+    let p = 0;
+    if (r.archivo && a.name === r.archivo) p += 100;
+    else if (r.archivo && String(a.name || "").toLowerCase() === r.archivo.toLowerCase()) p += 90;
+    if (r.carpeta && String(a.name || "").includes(r.carpeta)) p += 20;
+    if (r.titulo && String(a.name || "").includes(r.titulo)) p += 10;
+    return p;
+  };
+  return candidatos.slice().sort((a, b) =>
+    puntaje(b) - puntaje(a) ||
+    String(b.modifiedTime || "").localeCompare(String(a.modifiedTime || "")))[0];
 }
 function _masMeses(d, n) { const x = new Date(d); x.setMonth(x.getMonth() + n); return x; }
 // Tips/videos reutilizables cada 3-4 meses: fecha sugerida desde la publicación.
@@ -2558,6 +2598,60 @@ function leerPlataformasSeleccionadas() {
 }
 
 document.getElementById("modal-cerrar").addEventListener("click", () => cerrarDialogo(modalPost));
+
+// Paso 5: buscar el enlace de Drive con la sesión Google de la agencia.
+// Requiere un OAuth Client ID web (Google Cloud, Drive API habilitada y este
+// origen autorizado) en DRIVE_OAUTH_CLIENT_ID; sin eso, el botón avisa y el
+// enlace se sigue pegando a mano. El token vive solo en memoria y el alcance
+// es de solo lectura de metadatos: no se tocan permisos del archivo.
+const DRIVE_OAUTH_CLIENT_ID = "";
+let _driveTokenClient = null;
+document.getElementById("btn-buscar-drive").addEventListener("click", () => {
+  const post = estadoApp.postSeleccionado;
+  const estado = document.getElementById("drive-busqueda-estado");
+  const avisar = texto => { estado.textContent = texto; estado.hidden = !texto; };
+  if (!post) return;
+  const consulta = consultaDriveDe(post);
+  if (!consulta) { avisar("Esta ficha no trae archivo, carpeta ni título para buscar en Drive; pega el enlace a mano."); return; }
+  if (!DRIVE_OAUTH_CLIENT_ID) {
+    avisar("Falta configurar el OAuth Client ID de Drive; mientras tanto pega el enlace a mano.");
+    return;
+  }
+  if (!window.google || !google.accounts || !google.accounts.oauth2) {
+    avisar("Google aún no cargó; inténtalo de nuevo o pega el enlace a mano.");
+    return;
+  }
+  const buscar = async token => {
+    const params = new URLSearchParams({
+      q: consulta, pageSize: "20", orderBy: "modifiedTime desc",
+      fields: "files(id,name,mimeType,modifiedTime,size,webViewLink)",
+    });
+    const resp = await fetch("https://www.googleapis.com/drive/v3/files?" + params, {
+      headers: { Authorization: "Bearer " + token },
+    });
+    if (!resp.ok) throw new Error("Drive respondió " + resp.status);
+    const datos = await resp.json();
+    const elegido = elegirArchivoDrive(datos.files || [], post);
+    if (!elegido) {
+      avisar("No se encontró el archivo en Drive (¿ya sincronizó?); pega el enlace a mano.");
+      return;
+    }
+    document.getElementById("campo-drive").value = elegido.webViewLink;
+    avisar("Enlace encontrado: " + elegido.name + ". Revisa y pulsa Guardar; no se cambiaron permisos.");
+  };
+  if (!_driveTokenClient) {
+    _driveTokenClient = google.accounts.oauth2.initTokenClient({
+      client_id: DRIVE_OAUTH_CLIENT_ID,
+      scope: "https://www.googleapis.com/auth/drive.metadata.readonly",
+      callback: resp => {
+        if (resp && resp.access_token) buscar(resp.access_token).catch(e => avisar("No se pudo buscar en Drive: " + e.message));
+        else avisar("No se autorizó el acceso a Drive; pega el enlace a mano.");
+      },
+    });
+  }
+  avisar("Buscando en Drive con la sesión de la agencia…");
+  _driveTokenClient.requestAccessToken();
+});
 
 document.getElementById("btn-repost").addEventListener("click", async () => {
   const original = estadoApp.postSeleccionado;
