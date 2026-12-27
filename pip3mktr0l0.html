@@ -719,6 +719,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
     <div id="leyenda" class="leyenda" aria-label="Etapas del embudo"></div>
     <div id="metas" class="metas" aria-label="Metas de la semana"></div>
     <p id="carga-error" class="error-msg" role="alert" hidden></p>
+    <p id="aviso-borrado" class="ok-msg" role="status" hidden></p>
     <main id="contenedor-vista" class="contenedor-vista"></main>
 
   </div>
@@ -1157,6 +1158,36 @@ function estadoVigencia(post, ahora = new Date()) {
   if (dias < 0) return { clase: "vencido", fecha, dias, que, etiqueta: "Vencido · " + que + " " + _fechaCorta(fecha) };
   if (dias < umbral) return { clase: "por_vencer", fecha, dias, que, etiqueta: "Por vencer · " + que + " " + _fechaCorta(fecha) + " (" + dias + (dias === 1 ? " día" : " días") + ")" };
   return { clase: "vigente", fecha, dias, que, etiqueta: "Vigente · " + que + " hasta " + _fechaCorta(fecha) };
+}
+
+// Borrado masivo de vencidas (decisión de Malthus): automático 30 días
+// después. Solo promos con fecha EXPLÍCITA de reserva o de viaje/evento
+// vencida hace 30 días o más. Nunca tips, videos de datos curiosos,
+// republicaciones ni fichas sin fecha; una fecha detectada solo en el
+// texto no basta para borrar.
+const DIAS_BORRADO_VENCIDAS = 30;
+function _fechaReservaExplicita(post) {
+  const f = _aFecha(_campo(post, ["fecha_limite_reserva", "fechaLimiteReserva", "vigencia_reserva", "vigenciaReserva"]));
+  if (f) return f;
+  if (post && post.vigenciaManual === true) return null;
+  return _aFecha(post && post.vigencia);
+}
+function vencidaParaBorrar(post, ahora = new Date()) {
+  if (!post || post.eliminada || (post.tipo && post.tipo !== "promo")) return null;
+  const candidatas = [];
+  const reserva = _fechaReservaExplicita(post);
+  if (reserva) candidatas.push({ fecha: reserva, que: "reserva" });
+  const viaje = fechaViajeDe(post);
+  if (viaje) candidatas.push({ fecha: viaje, que: esEvento(post) ? "evento" : "viaje" });
+  if (!candidatas.length) return null;
+  candidatas.sort((a, b) => a.fecha - b.fecha);
+  const { fecha, que } = candidatas[0];
+  const dias = Math.round((_inicioDia(ahora) - _inicioDia(fecha)) / 86400000);
+  return dias >= DIAS_BORRADO_VENCIDAS ? { post, fecha, que, dias } : null;
+}
+function vencidasParaBorrar(posts, ahora = new Date()) {
+  return (posts || []).map(post => vencidaParaBorrar(post, ahora)).filter(Boolean)
+    .sort((a, b) => a.fecha - b.fecha);
 }
 // Promover de vitrina a publicación: respeta vigencia, no programa solo.
 function puedePromover(post, ahora = new Date()) {
@@ -1866,6 +1897,7 @@ onAuthStateChanged(auth, async (user) => {
 
   await cargarDatos();
   render();
+  borradoAutomaticoVencidas();
   aplicarAutoPublicado();
   if (!estadoApp.relojAuto) estadoApp.relojAuto = setInterval(aplicarAutoPublicado, 60000);
 });
@@ -1909,6 +1941,7 @@ async function recargarTodo() {
   await cargarDatos();
   ultimaCarga = Date.now();
   render();
+  borradoAutomaticoVencidas();
   aplicarAutoPublicado();
 }
 document.getElementById("btn-recargar").addEventListener("click", recargarTodo);
@@ -2366,6 +2399,100 @@ function confirmarEnPagina(mensaje, textoSi = "Sí, eliminar") {
     fondo.addEventListener("click", (e) => { if (e.target === fondo) cerrar(false); });
     acciones.append(btnNo, btnSi);
     caja.append(texto, acciones);
+    fondo.append(caja);
+    document.body.append(fondo);
+    btnNo.focus();
+  });
+}
+
+
+// Borrado masivo de vencidas: manual solo admin con vista previa, y
+// automático una vez al día al abrir. Sin sesión admin no se borra nada.
+// Se registra el resultado (localStorage + consola) y se avisa en pantalla
+// cuántas se borraron y cuáles fallaron.
+function _avisarBorrado(texto, esError) {
+  const el = document.getElementById("aviso-borrado");
+  if (!el) return;
+  el.textContent = texto;
+  el.className = esError ? "error-msg" : "ok-msg";
+  el.hidden = !texto;
+}
+async function borrarVencidas(lista, origen) {
+  if (estadoApp.usuarioRol !== "admin") return { borradas: [], fallaron: [] };
+  const borradas = [], fallaron = [];
+  for (const item of lista) {
+    try {
+      await deleteDoc(doc(db, "posts", item.post.id));
+      borradas.push(item);
+    } catch (err) {
+      console.error("No se borró la vencida", item.post.id, err);
+      fallaron.push({ item, error: mensajeErrorFirestore(err) });
+    }
+  }
+  if (borradas.length) {
+    const ids = new Set(borradas.map(x => x.post.id));
+    estadoApp.posts = estadoApp.posts.filter(post => !ids.has(post.id));
+    render();
+  }
+  const registro = {
+    fecha: new Date().toISOString(), origen,
+    borradas: borradas.map(x => ({ id: x.post.id, titulo: x.post.titulo || "", que: x.que, dias: x.dias })),
+    fallaron: fallaron.map(x => ({ id: x.item.post.id, titulo: x.item.post.titulo || "", error: x.error })),
+  };
+  try { localStorage.setItem("mf_borrado_vencidas_ultimo", JSON.stringify(registro)); } catch (e) {}
+  console.info("Borrado de vencidas", registro);
+  if (borradas.length || fallaron.length) {
+    _avisarBorrado(
+      "Vencidas (" + origen + "): se borraron " + borradas.length +
+      (fallaron.length ? "; fallaron " + fallaron.length + ": " +
+        fallaron.map(x => "«" + (x.item.post.titulo || x.item.post.id) + "» (" + x.error + ")").join(", ") : "."),
+      fallaron.length > 0);
+  }
+  return { borradas, fallaron };
+}
+function borradoAutomaticoVencidas() {
+  if (estadoApp.usuarioRol !== "admin") return;
+  const hoy = new Date();
+  const claveDia = hoy.getFullYear() + "-" + String(hoy.getMonth() + 1).padStart(2, "0") + "-" + String(hoy.getDate()).padStart(2, "0");
+  try {
+    if (localStorage.getItem("mf_borrado_vencidas_dia") === claveDia) return;
+    localStorage.setItem("mf_borrado_vencidas_dia", claveDia);
+  } catch (e) { return; }   // sin registro diario no se borra a ciegas
+  const lista = vencidasParaBorrar(estadoApp.posts, hoy);
+  if (lista.length) borrarVencidas(lista, "automático");
+}
+function confirmarBorradoVencidas(lista) {
+  return new Promise((resolve) => {
+    const fondo = document.createElement("div");
+    fondo.className = "modal-fondo";
+    fondo.style.zIndex = "60";
+    const caja = document.createElement("div");
+    caja.className = "modal-caja";
+    caja.setAttribute("role", "alertdialog");
+    caja.setAttribute("aria-modal", "true");
+    const texto = document.createElement("p");
+    texto.textContent = "Se eliminarán " + lista.length + " promos vencidas hace " +
+      DIAS_BORRADO_VENCIDAS + " días o más. Tips, videos, republicaciones y fichas sin fecha no se tocan. No se puede deshacer:";
+    const ul = document.createElement("ul");
+    for (const item of lista) {
+      const li = document.createElement("li");
+      li.textContent = (item.post.titulo || "(sin título)") + " — " + item.que + " " +
+        _fechaCorta(item.fecha) + " (hace " + item.dias + " días)";
+      ul.append(li);
+    }
+    const acciones = document.createElement("div");
+    acciones.className = "modal-acciones";
+    const btnNo = document.createElement("button");
+    btnNo.type = "button"; btnNo.textContent = "Cancelar";
+    const btnSi = document.createElement("button");
+    btnSi.type = "button"; btnSi.className = "btn-peligro";
+    btnSi.textContent = "Sí, eliminar " + lista.length;
+    const cerrar = valor => { fondo.remove(); resolve(valor); };
+    btnNo.addEventListener("click", () => cerrar(false));
+    btnSi.addEventListener("click", () => cerrar(true));
+    fondo.addEventListener("click", e => { if (e.target === fondo) cerrar(false); });
+    acciones.append(btnNo, btnSi);
+    caja.append(texto, ul, acciones);
     fondo.append(caja);
     document.body.append(fondo);
     btnNo.focus();
@@ -3517,6 +3644,8 @@ function renderVitrina() {
         <label class="fila-check"><input type="checkbox" id="vit-vencidos" ${f.mostrarVencidos ? "checked" : ""} /> Mostrar vencidos</label>
       </form>
       <p class="vitrina-resumen">${lista.length} de ${catalogo.length} fichas en el catálogo (una por publicación, sin duplicar; lo publicado también se ve aquí).</p>
+      ${estadoApp.usuarioRol === "admin" ? `<p><button type="button" id="vit-eliminar-vencidas" class="btn-peligro">Eliminar vencidas (${vencidasParaBorrar(estadoApp.posts, ahora).length})</button>
+      <small class="hint">Solo promos vencidas hace ${DIAS_BORRADO_VENCIDAS} días o más, con vista previa. El borrado automático corre una vez al día al abrir.</small></p>` : ""}
       <div class="vitrina-grid">${tarjetas || '<p class="tarjeta-vacio">Nada con esos filtros. Prueba quitar alguno o marcar «Mostrar vencidos».</p>'}</div>
     </section>`;
 
@@ -3541,6 +3670,16 @@ function renderVitrina() {
   document.getElementById("vitrina-filtros").addEventListener("submit", e => e.preventDefault());
   contenedor.querySelectorAll(".vit-abrir").forEach(b => b.addEventListener("click", () => abrirModal(b.dataset.id)));
   contenedor.querySelectorAll(".vit-promover").forEach(b => b.addEventListener("click", () => promoverPost(b.dataset.id, b)));
+  const btnVencidas = document.getElementById("vit-eliminar-vencidas");
+  if (btnVencidas) btnVencidas.addEventListener("click", async () => {
+    if (estadoApp.usuarioRol !== "admin") return;
+    const vencidas = vencidasParaBorrar(estadoApp.posts, new Date());
+    if (!vencidas.length) { _avisarBorrado("No hay promos vencidas hace " + DIAS_BORRADO_VENCIDAS + " días o más.", false); return; }
+    if (!(await confirmarBorradoVencidas(vencidas))) return;
+    btnVencidas.disabled = true;
+    try { await borrarVencidas(vencidas, "manual"); }
+    finally { btnVencidas.disabled = false; }
+  });
 }
 
 // Aviso de cupo semanal por personaje (no bloquea: sugiere vitrina destacada).
