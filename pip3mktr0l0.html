@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#C41E25" />
 <link rel="manifest" href="pip3mktr0l0.webmanifest" />
 <link rel="apple-touch-icon" href="pip3mktr0l0-apple-180.png" />
-<title>Control de Publicaciones — Cherry Travels</title>
+<title>Mi Fluviana (MF) — Cherry Travels</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -40,6 +40,7 @@
   /* Colores funcionales del embudo, cada uno con su color de texto (contraste ≥ 4.5:1).
      Deliberadamente distintos de la marca. Además cada etapa lleva un icono y
      un nombre: el color nunca es la única señal. */
+  --etapa-vitrina:     #0F766E;  --etapa-vitrina-fg:     #FFFFFF;
   --etapa-por_disenar: #6D28D9;  --etapa-por_disenar-fg: #FFFFFF;
   --etapa-revisada:    #1D4ED8;  --etapa-revisada-fg:    #FFFFFF;
   --etapa-programada:  #15803D;  --etapa-programada-fg:  #FFFFFF;
@@ -67,6 +68,7 @@
     --ok-text: #8FD68A;
     --foco: #8DB8FF;
 
+    --etapa-vitrina:     #5EEAD4;  --etapa-vitrina-fg:     #04211D;
     --etapa-por_disenar: #A78BFA;  --etapa-por_disenar-fg: #1B1030;
     --etapa-revisada:    #7FB0FF;  --etapa-revisada-fg:    #0B1B3A;
     --etapa-programada:  #5FD38D;  --etapa-programada-fg:  #0B2A18;
@@ -632,6 +634,30 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 .modelo-nota { display: inline-flex; border-radius: 999px; overflow: hidden; border: 1.5px solid #c9a800; background: #fff9c4; color: #3a3200; }
 .modelo-nota button { border: 0; background: transparent; color: inherit; cursor: pointer; font-size: 12px; font-weight: 700; padding: 3px 8px; }
 
+/* ---------- Mi Fluviana: Vitrina (catálogo único) ---------- */
+.vitrina-filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; background: var(--surface-100); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+.vitrina-filtros label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 700; }
+.vitrina-filtros .fila-check { flex-direction: row; align-items: center; }
+.vitrina-resumen { font-weight: 800; color: var(--ink-muted); margin: 0 0 10px; }
+.vitrina-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; align-items: start; }
+.vitrina-card { background: var(--card); border-radius: 14px; padding: 12px; box-shadow: 0 2px 6px var(--sombra); border-top: 6px solid var(--e-bg, var(--line)); }
+.vitrina-card img { width: 100%; border-radius: 8px; display: block; margin-bottom: 8px; max-height: 150px; object-fit: cover; }
+.vitrina-card h3 { margin: 0 0 6px; font-size: 16px; overflow-wrap: anywhere; }
+.vitrina-meta { font-size: 13px; color: var(--ink-muted); display: flex; flex-direction: column; gap: 3px; }
+.vitrina-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.badge { display: inline-flex; align-items: center; border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 800; background: var(--surface-200); color: var(--ink); }
+.badge-estado { background: var(--e-bg); color: var(--e-fg); }
+.vig-vencido { background: #B91C1C; color: #FFFFFF; }
+.vig-por_vencer { background: #F59E0B; color: #2A1A00; }
+.vig-vigente { background: #15803D; color: #FFFFFF; }
+.vig-sin_vigencia, .vig-no_vence { background: var(--surface-200); color: var(--ink-muted); }
+.vitrina-acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+.vitrina-acciones a { font-weight: 800; color: var(--accion); }
+.vitrina-motivo { font-size: 12px; font-weight: 700; color: var(--danger-text); margin-top: 6px; }
+.campos-vitrina { border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px 12px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.campos-vitrina legend { font-size: 13px; font-weight: 800; padding: 0 6px; }
+
+
 </style>
 </head>
 <body>
@@ -639,8 +665,8 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
   <!-- ---------- Pantalla de acceso ---------- -->
   <div id="pantalla-login" class="pantalla-login">
     <form id="form-login" class="tarjeta-login">
-      <h1>Control de Publicaciones</h1>
-      <p class="subt">Cherry Travels</p>
+      <h1>Mi Fluviana (MF)</h1>
+      <p class="subt">Control de publicaciones · Cherry Travels</p>
       <label>Correo
         <input type="email" id="login-email" required autocomplete="username" />
       </label>
@@ -660,7 +686,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
     <header class="topbar">
       <div class="marca">
         <span class="marca-punto" aria-hidden="true"></span>
-        <span><span class="marca-largo">Control de </span>Publicaciones</span>
+        <span>Mi Fluviana (MF)</span>
       </div>
 
       <nav class="vistas" aria-label="Vista del calendario">
@@ -668,6 +694,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
         <button class="vista-btn" data-vista="semana" aria-pressed="false">Semana</button>
         <button class="vista-btn" data-vista="dia" aria-pressed="false">Día</button>
         <button class="vista-btn" data-vista="agenda" aria-pressed="false">Agenda<span id="agenda-contador" class="contador-sug" hidden></span></button>
+        <button class="vista-btn" data-vista="vitrina" aria-pressed="false">Vitrina</button>
       </nav>
 
       <div class="navegacion-fecha">
@@ -759,6 +786,51 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
           <input type="checkbox" id="campo-destacado" />
           Destacado
         </label>
+        <fieldset class="campos-vitrina">
+          <legend>Vitrina / catálogo</legend>
+          <label class="fila-2">
+            <span>Personaje
+              <select id="campo-personaje">
+                <option value="">Sin personaje</option>
+                <option value="SAKI">Saki (playas/cruceros)</option>
+                <option value="LUX">Lux (conciertos/eventos)</option>
+                <option value="NINGUNO">Ninguno</option>
+              </select>
+            </span>
+            <span>Mes de salida
+              <input type="month" id="campo-mes-salida" />
+            </span>
+          </label>
+          <label class="fila-2">
+            <span>Destino
+              <input type="text" id="campo-destino" placeholder="Ej. Cancún" />
+            </span>
+            <span>Evento / artista
+              <input type="text" id="campo-evento" placeholder="Ej. concierto…" />
+            </span>
+          </label>
+          <label class="fila-2">
+            <span>Precio desde
+              <input type="number" id="campo-precio" min="0" step="any" inputmode="decimal" placeholder="Ej. 9999" />
+            </span>
+            <span>Moneda
+              <select id="campo-moneda">
+                <option value="">Sin moneda</option>
+                <option value="MXN">MXN</option>
+                <option value="USD">USD</option>
+              </select>
+            </span>
+          </label>
+          <label>Fecha de viaje o evento
+            <input type="date" id="campo-fecha-viaje" />
+          </label>
+          <label>Enlace de descarga en Drive
+            <input type="url" id="campo-drive" placeholder="https://drive.google.com/…" />
+            <small class="hint">Cuenta privada: el enlace funciona con la sesión de la agencia; no cambia permisos.</small>
+          </label>
+          <p id="vitrina-info" class="hint" hidden></p>
+          <p id="drive-enlace" class="hint" hidden></p>
+        </fieldset>
 
         <div class="etapa-actual">
           Etapa: <strong id="etapa-actual-texto"></strong>
@@ -770,6 +842,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 
       <div class="modal-acciones">
         <button id="btn-eliminar" class="btn-peligro" hidden>Eliminar</button>
+        <button id="btn-promover" type="button" hidden>Promover a publicar</button>
         <button id="btn-repost" type="button">Republicar</button>
         <button id="btn-guardar" class="btn-primario">Guardar</button>
       </div>
@@ -782,8 +855,9 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
     <div class="modal-caja modal-ancha" role="dialog" aria-modal="true" aria-label="Sugerencias de programación">
       <button class="modal-cerrar" id="sugerencias-cerrar" aria-label="Cerrar"><span aria-hidden="true">✕</span></button>
       <h2>Sugerencias de programación</h2>
-      <p class="hint">Reglas: 2 flyers de promoción por día (los que tienen vigencia pueden pasar de 2), sin domingos,
-        entre 2:00 y 8:00 pm con horarios que rotan. Tips y videos van aparte. Al aceptar, la publicación pasa a «Programada».</p>
+      <p class="hint">Meta semanal 14: 7 promos en video (5 Saki + 2 Lux), 2 tips, 3 videos y 2 republicaciones, con historias.
+        Sin domingos, entre 2:00 y 8:00 pm con horarios que rotan. Lo que está en Vitrina no se sugiere: primero se promueve a «Por diseñar».
+        Al aceptar, la publicación pasa a «Programada».</p>
       <div id="lista-sugerencias" class="lista-sugerencias"></div>
       <div class="modal-acciones">
         <span id="sug-msg" class="guardar-msg" role="status" hidden></span>
@@ -803,6 +877,15 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
           <option value="promo">Promoción</option>
           <option value="tip">Tip</option>
           <option value="video">Video</option>
+        </select>
+        <select id="nueva-estado" aria-label="Estado">
+          <option value="por_disenar">Por diseñar</option>
+          <option value="vitrina">Vitrina (catálogo, no se publica)</option>
+        </select>
+        <select id="nueva-personaje" aria-label="Personaje">
+          <option value="">Sin personaje</option>
+          <option value="SAKI">Saki</option>
+          <option value="LUX">Lux</option>
         </select>
         <textarea id="nueva-copy" rows="6" placeholder="Texto para publicar, con #hashtags (opcional)"></textarea>
         <label class="hint" for="nueva-fecha">Fecha (opcional; si la dejas vacía el calendario te sugiere una)</label>
@@ -861,8 +944,9 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 //  - Máximo 2 flyers de PROMOCIÓN por día; los domingos no se publica.
 //  - Un flyer con VIGENCIA (fecha límite) sí puede pasar de 2 en un día, para no
 //    mover todo el calendario y aun así publicarlo a tiempo.
-//  - Tips y videos se toman por separado (no cuentan para el límite de 2) y tienen
-//    metas por semana: mínimo 2 tips y 3-4 videos.
+//  - Meta semanal (estrategia 23 dic 2026): 14 publicaciones = 7 promos en video
+//    (5 Saki playas/cruceros + 2 Lux eventos) + 2 tips + 3 videos + 2 republicaciones,
+//    con historias. Lo que está en Vitrina no cuenta ni se sugiere.
 //  - Cada flyer sale en TODAS las redes; cada red lleva su horario (escalonado).
 //  - Lo recién subido NO se programa para el día en curso, aunque haya hueco; solo las
 //    publicaciones con VIGENCIA (fecha límite de reserva) pueden salir hoy.
@@ -897,7 +981,7 @@ const PLAN = {
   diasDeEspera: 1,          // sin vigencia: el primer día posible es mañana, no hoy
   autoPublicarDespuesMin: 5,   // una publicación «Programada» se da por publicada 5 min después de su hora
   horizonteDias: 90,
-  metas: { promo: { meta: 12, tope: 15 }, tip: { min: 2 }, video: { min: 4, max: 4 }, repost: { min: 3 } },   // promo: 2 por día x 6 días = 12; hasta 15 con las de vigencia
+  metas: { total: 14, promo: { meta: 7, tope: 7, saki: 5, lux: 2 }, tip: { meta: 2, min: 2 }, video: { meta: 3, min: 3, max: 3 }, repost: { meta: 2, min: 2 } },
 };
 const REDES_PLAN = ["instagram", "facebook", "tiktok", "whatsapp"];
 const NOMBRE_RED = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", whatsapp: "WhatsApp" };
@@ -974,6 +1058,174 @@ function vigenciaDe(post, ahora = new Date()) {
   if (post.vigenciaManual === true) return null;
   const d = detectarVigencia(post.copy, ahora);
   return d ? { fecha: d, detectada: true } : null;
+}
+
+// ------------------------------------------------- Mi Fluviana: vitrina
+// Catálogo único: la MISMA ficha vive en un solo estado (vitrina / por_disenar /
+// revisada / programada / publicada); la vista Vitrina la muestra sin duplicarla,
+// incluida la ya publicada. Los campos pueden venir arriba o dentro de
+// `post.vitrina` (lo que escribe MiRebranda); arriba manda.
+function _vit(post) { return (post && typeof post.vitrina === "object" && post.vitrina) || {}; }
+function _campo(post, nombres) {
+  for (const n of nombres) {
+    if (post && post[n] !== undefined && post[n] !== null && post[n] !== "") return post[n];
+    const v = _vit(post)[n];
+    if (v !== undefined && v !== null && v !== "") return v;
+  }
+  return null;
+}
+function _normTxt(v) {
+  return String(v == null ? "" : v).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+}
+function personajeDe(post) {
+  const r = String(_campo(post, ["personaje"]) || "").toUpperCase();
+  if (r.includes("SAKI")) return "SAKI";
+  if (r.includes("LUX")) return "LUX";
+  if (r.includes("NINGUNO")) return "NINGUNO";
+  return "";
+}
+function frenteDe(post) {
+  const r = String(_campo(post, ["frente"]) || "").toUpperCase();
+  if (r.includes("PLAYA")) return "PLAYAS";
+  if (r.includes("EVENTO")) return "EVENTOS";
+  if (r.includes("OTRO")) return "OTRO";
+  return "";
+}
+function destinoDe(post) { return String(_campo(post, ["destino"]) || "").trim(); }
+function eventoDe(post) { return String(_campo(post, ["evento", "evento_artista", "eventoArtista", "artista"]) || "").trim(); }
+function esEvento(post) {
+  return personajeDe(post) === "LUX" || frenteDe(post) === "EVENTOS" || !!eventoDe(post) ||
+    /concierto|evento|festival/.test(_normTxt(_campo(post, ["tipo_viaje", "tipoViaje", "categoria"])));
+}
+// Estado del catálogo. MiRebranda puede mandar decision VITRINA/VITRINA_DESTACADA
+// con la ficha aún en por_disenar: eso también es vitrina (no se publica sola).
+function esVitrina(post) {
+  if (!post) return false;
+  if (post.estado === "vitrina") return true;
+  const d = String(post.decision || "").toUpperCase();
+  return (d === "VITRINA" || d === "VITRINA_DESTACADA") &&
+    !["revisada", "programada", "publicada"].includes(post.estado);
+}
+function estadoCatalogoDe(post) {
+  if (esVitrina(post)) return "vitrina";
+  return ["por_disenar", "revisada", "programada", "publicada"].includes(post.estado) ? post.estado : "por_disenar";
+}
+function precioDe(post) {
+  const crudo = _campo(post, ["precio_desde", "precioDesde", "precio"]);
+  let valor = null, moneda = String(_campo(post, ["moneda"]) || "").toUpperCase();
+  if (typeof crudo === "number" && isFinite(crudo)) valor = crudo;
+  else if (typeof crudo === "string" && crudo.trim()) {
+    if (!moneda && /usd|d[oó]lar/i.test(crudo)) moneda = "USD";
+    if (!moneda && /mxn|peso/i.test(crudo)) moneda = "MXN";
+    const n = Number(crudo.replace(/[^0-9.]/g, ""));
+    if (isFinite(n) && n > 0) valor = n;
+  }
+  if (moneda !== "MXN" && moneda !== "USD") moneda = valor != null ? (moneda || "") : "";
+  return { valor, moneda, texto: valor == null ? "" : "Desde $" + valor.toLocaleString("es-MX") + (moneda ? " " + moneda : "") };
+}
+function fechaViajeDe(post) {
+  return _aFecha(_campo(post, ["fecha_viaje_o_evento", "fechaViajeOEvento", "fecha_viaje", "fecha_evento", "fechaViaje", "fechaEvento"]));
+}
+function fechaLimiteReservaDe(post, ahora = new Date()) {
+  const f = _aFecha(_campo(post, ["fecha_limite_reserva", "fechaLimiteReserva", "vigencia_reserva", "vigenciaReserva"]));
+  if (f) return { fecha: _finDia(f), detectada: false };
+  return vigenciaDe(post, ahora);   // campo `vigencia` o detectada en el texto
+}
+function mesSalidaDe(post) {
+  const m = String(_campo(post, ["mes_salida", "mesSalida"]) || "");
+  if (/^\d{4}-(0[1-9]|1[0-2])$/.test(m)) return m;
+  const f = fechaViajeDe(post) || _aFecha(post.fechaProgramada);
+  return f ? f.getFullYear() + "-" + String(f.getMonth() + 1).padStart(2, "0") : "";
+}
+// Vencimiento: SOLO promos con límite de reserva o fecha de viaje/evento.
+// Tips y videos de datos curiosos nunca vencen (ni se eliminan por fecha).
+// Rojo = ya pasó; ámbar = quedan menos de 3 días (menos de 10 si es evento).
+function estadoVigencia(post, ahora = new Date()) {
+  if (tipoDe(post) !== "promo") return { clase: "no_vence", fecha: null, dias: null, etiqueta: "No vence" };
+  const limite = fechaLimiteReservaDe(post, ahora);
+  const viaje = fechaViajeDe(post);
+  const candidatas = [];
+  if (limite) candidatas.push({ fecha: limite.fecha, que: "reserva" });
+  if (viaje) candidatas.push({ fecha: _finDia(viaje), que: esEvento(post) ? "evento" : "viaje" });
+  if (!candidatas.length) return { clase: "sin_vigencia", fecha: null, dias: null, etiqueta: "Sin vigencia" };
+  candidatas.sort((a, b) => a.fecha - b.fecha);
+  const { fecha, que } = candidatas[0];
+  const dias = Math.round((_inicioDia(fecha) - _inicioDia(ahora)) / 86400000);
+  const umbral = esEvento(post) ? 10 : 3;
+  if (dias < 0) return { clase: "vencido", fecha, dias, que, etiqueta: "Vencido · " + que + " " + _fechaCorta(fecha) };
+  if (dias < umbral) return { clase: "por_vencer", fecha, dias, que, etiqueta: "Por vencer · " + que + " " + _fechaCorta(fecha) + " (" + dias + (dias === 1 ? " día" : " días") + ")" };
+  return { clase: "vigente", fecha, dias, que, etiqueta: "Vigente · " + que + " hasta " + _fechaCorta(fecha) };
+}
+// Promover de vitrina a publicación: respeta vigencia, no programa solo.
+function puedePromover(post, ahora = new Date()) {
+  if (!esVitrina(post)) return { ok: false, motivo: "No está en vitrina." };
+  const v = estadoVigencia(post, ahora);
+  if (v.clase === "vencido") return { ok: false, motivo: "No se promueve: " + v.etiqueta.toLowerCase() + ". Actualiza precio/fechas o déjala en vitrina." };
+  if (v.clase === "por_vencer") return { ok: false, motivo: "No se promueve: " + v.etiqueta.toLowerCase() + " (mínimo " + (esEvento(post) ? "10 días en eventos" : "3 días") + ")." };
+  return { ok: true, motivo: "" };
+}
+// Enlace de descarga en Drive: solo https de drive/docs.google.com (cuenta
+// privada; abrirlo pide la sesión de la agencia, no se tocan permisos).
+function enlaceDriveDe(post) {
+  const u = String(_campo(post, ["driveUrl", "enlaceDrive", "drive_url", "enlaceDescargaDrive", "descargaDrive", "urlDrive", "enlace_descarga"]) || "").trim();
+  return /^https:\/\/(drive|docs)\.google\.com\//.test(u) ? u : "";
+}
+function _masMeses(d, n) { const x = new Date(d); x.setMonth(x.getMonth() + n); return x; }
+// Tips/videos reutilizables cada 3-4 meses: fecha sugerida desde la publicación.
+function fechaReutilizacionDe(post) {
+  if (tipoDe(post) !== "tip" && tipoDe(post) !== "video") return null;
+  const explicita = _aFecha(_campo(post, ["fecha_sugerida_reutilizacion", "fechaSugeridaReutilizacion", "reutilizar_desde"]));
+  if (explicita) return { desde: explicita, hasta: null };
+  const base = _aFecha(post.fechaProgramada) || _aFecha(post.actualizadoEn) || _aFecha(post.creadoEn);
+  if (!base) return null;
+  return { desde: _masMeses(base, 3), hasta: _masMeses(base, 4) };
+}
+// Métricas si la ficha ya trae campos (visitas al perfil, seguidores, mensajes…).
+function metricasDe(post) {
+  const m = (post && typeof post.metricas === "object" && post.metricas) || (post && typeof post.metrics === "object" && post.metrics) || {};
+  const defs = [["vistas", "Vistas"], ["views", "Vistas"], ["alcance", "Alcance"], ["visitasPerfil", "Visitas al perfil"],
+    ["visitas_perfil", "Visitas al perfil"], ["seguidores", "Seguidores"], ["seguidoresNetos", "Seguidores netos"],
+    ["mensajes", "Mensajes"], ["likes", "Me gusta"], ["comentarios", "Comentarios"], ["compartidos", "Compartidos"]];
+  const out = [], vistos = new Set();
+  defs.forEach(([k, label]) => {
+    const v = m[k] !== undefined ? m[k] : (post ? post[k] : undefined);
+    if (typeof v === "number" && isFinite(v) && !vistos.has(label)) { vistos.add(label); out.push({ label, valor: v }); }
+  });
+  return out;
+}
+// Catálogo único sin duplicar (una ficha por id; notas fuera; eliminadas fuera).
+function catalogoVitrina(posts) {
+  const porId = new Map();
+  (posts || []).forEach(p => {
+    if (!p || p.eliminada || p.tipo === "nota" || p.tipo === "nota_modelo") return;
+    if (!porId.has(p.id)) porId.set(p.id, p);
+  });
+  return [...porId.values()];
+}
+function filtrarVitrina(posts, filtros = {}, ahora = new Date()) {
+  const q = _normTxt(filtros.texto);
+  const precioMax = filtros.precioMax === "" || filtros.precioMax == null ? null : Number(filtros.precioMax);
+  return catalogoVitrina(posts).filter(p => {
+    const v = estadoVigencia(p, ahora);
+    // Vencidos fuera de lo cotizable salvo que se pidan (casilla o filtro de vigencia).
+    if (v.clase === "vencido" && !filtros.mostrarVencidos && filtros.vigencia !== "vencido") return false;
+    if (filtros.estado && filtros.estado !== "todos" && estadoCatalogoDe(p) !== filtros.estado) return false;
+    if (filtros.tipo && filtros.tipo !== "todos" && tipoDe(p) !== filtros.tipo) return false;
+    if (filtros.personaje && filtros.personaje !== "todos" && (personajeDe(p) || "NINGUNO") !== filtros.personaje) return false;
+    if (filtros.destino && _normTxt(destinoDe(p)) !== _normTxt(filtros.destino)) return false;
+    if (filtros.evento && _normTxt(eventoDe(p)) !== _normTxt(filtros.evento)) return false;
+    if (filtros.mes && mesSalidaDe(p) !== filtros.mes) return false;
+    if (filtros.vigencia && filtros.vigencia !== "todas" && v.clase !== filtros.vigencia) return false;
+    const pr = precioDe(p);
+    if (filtros.moneda && filtros.moneda !== "todas" && pr.moneda !== filtros.moneda) return false;
+    if (precioMax != null && isFinite(precioMax) && (pr.valor == null || pr.valor > precioMax)) return false;
+    if (q) {
+      const bolsa = _normTxt([p.titulo, destinoDe(p), eventoDe(p), p.copy, p.fuente, p.carpeta,
+        (Array.isArray(_vit(p).etiquetas) ? _vit(p).etiquetas.join(" ") : "")].join(" "));
+      if (!bolsa.includes(q)) return false;
+    }
+    return true;
+  });
 }
 
 // -------------------------------------------------------- partir el texto
@@ -1053,6 +1305,7 @@ function planificarTodo(posts, ahora = new Date(), plan = PLAN) {
   const cuentaTipo = { tip: {}, video: {}, repost: {} };
 
   posts.forEach(p => {
+    if (p.eliminada || esVitrina(p)) return;   // vitrina no ocupa hueco ni se sugiere
     const f = _aFecha(p.fechaProgramada);
     if (!f) return;
     const k = _clave(f), t = tipoDe(p);
@@ -1143,30 +1396,42 @@ function planificarTodo(posts, ahora = new Date(), plan = PLAN) {
 function colaDePromos(posts, sugerencias, ahora = new Date()) {
   const hoy = _inicioDia(ahora);
   const sinFecha = posts.filter(p => tipoDe(p) === "promo" && !_aFecha(p.fechaProgramada) && (p.estado === "por_disenar" || p.estado === "revisada")).length;
-  const fechas = posts.filter(p => tipoDe(p) === "promo").map(p => _aFecha(p.fechaProgramada)).filter(f => f && f >= hoy)
+  const fechas = posts.filter(p => tipoDe(p) === "promo" && !p.eliminada && !esVitrina(p)).map(p => _aFecha(p.fechaProgramada)).filter(f => f && f >= hoy)
     .concat((sugerencias || []).filter(s => s.tipo === "promo").map(s => s.dia));
   const hasta = fechas.length ? new Date(Math.max(...fechas.map(f => _inicioDia(f).getTime()))) : null;
   return { sinFecha, hasta, dias: hasta ? Math.round((hasta - hoy) / 86400000) : -1 };
 }
 
-// Metas de la semana (lunes a sábado) de la fecha `ref`: cuántos tips y videos hay con fecha.
+// Metas de la semana (lunes a domingo) de la fecha `ref`: 14 = 7 promos en video
+// (5 Saki + 2 Lux) + 2 tips + 3 videos + 2 republicaciones. Vitrina no cuenta.
 function metasSemana(posts, ref = new Date(), plan = PLAN) {
   const d = _inicioDia(ref);
   const lunes = _masDias(d, d.getDay() === 0 ? -6 : 1 - d.getDay());
   const domingo = _finDia(_masDias(lunes, 6));
-  const n = { promo: 0, tip: 0, video: 0, repost: 0 };
+  const n = { promo: 0, tip: 0, video: 0, repost: 0, saki: 0, lux: 0, sinPersonaje: 0 };
   posts.forEach(p => {
+    if (p.eliminada || esVitrina(p)) return;
     // Fecha que cuenta: la programada o, si se publicó directo sin programarla, el día en que se
     // marcó como publicada (si no, un tip publicado hoy sin fecha no sumaba a la meta de la semana).
     const f = _aFecha(p.fechaProgramada) || (p.estado === "publicada" ? _aFecha(p.actualizadoEn) : null);
-    if (f && f >= lunes && f <= domingo) n[tipoDe(p)]++;
+    if (f && f >= lunes && f <= domingo) {
+      n[tipoDe(p)]++;
+      if (tipoDe(p) === "promo") {
+        const per = personajeDe(p);
+        if (per === "SAKI") n.saki++; else if (per === "LUX") n.lux++; else n.sinPersonaje++;
+      }
+    }
   });
+  const total = n.promo + n.tip + n.video + n.repost;
   return {
-    lunes, promos: n.promo,
-    promo: { n: n.promo, meta: plan.metas.promo.meta, tope: plan.metas.promo.tope, ok: n.promo >= plan.metas.promo.meta, sobre: n.promo > plan.metas.promo.tope },
-    tip: { n: n.tip, min: plan.metas.tip.min, ok: n.tip >= plan.metas.tip.min },
-    video: { n: n.video, min: plan.metas.video.min, max: plan.metas.video.max, ok: n.video >= plan.metas.video.min },
-    repost: { n: n.repost, min: plan.metas.repost.min, ok: n.repost >= plan.metas.repost.min },
+    lunes, promos: n.promo, total,
+    promo: { n: n.promo, meta: plan.metas.promo.meta, tope: plan.metas.promo.tope, ok: n.promo >= plan.metas.promo.meta, sobre: n.promo > plan.metas.promo.tope,
+      saki: { n: n.saki, meta: plan.metas.promo.saki, ok: n.saki >= plan.metas.promo.saki, sobre: n.saki > plan.metas.promo.saki },
+      lux: { n: n.lux, meta: plan.metas.promo.lux, ok: n.lux >= plan.metas.promo.lux, sobre: n.lux > plan.metas.promo.lux },
+      sinPersonaje: n.sinPersonaje },
+    tip: { n: n.tip, meta: plan.metas.tip.meta, min: plan.metas.tip.min, ok: n.tip >= plan.metas.tip.meta, sobre: n.tip > plan.metas.tip.meta },
+    video: { n: n.video, meta: plan.metas.video.meta, min: plan.metas.video.min, max: plan.metas.video.max, ok: n.video >= plan.metas.video.meta, sobre: n.video > plan.metas.video.meta },
+    repost: { n: n.repost, meta: plan.metas.repost.meta, min: plan.metas.repost.min, ok: n.repost >= plan.metas.repost.meta, sobre: n.repost > plan.metas.repost.meta },
   };
 }
 
@@ -1236,6 +1501,7 @@ function historiaHechaDe(post, red) {
 function accionesDelDia(posts, dia, ahora = new Date()) {
   const k = _clave(dia), out = [];
   posts.forEach(p => {
+    if (p.eliminada || esVitrina(p)) return;
     const fecha = _aFecha(p.fechaProgramada);
     if (!fecha) return;
     const hechas = p.hechas || {};
@@ -1354,7 +1620,7 @@ function _horaCorta(d) { return String(d.getHours()).padStart(2, "0") + ":" + St
 </script>
   <script type="module">
 // ============================================================================
-// Control de Publicaciones — Cherry Travels
+// Mi Fluviana (MF) — control de publicaciones de Cherry Travels
 // Frontend estático (sin build step) conectado directo al proyecto de
 // Firebase que ya usa MiRebranda. No hay backend propio: Firebase Auth +
 // Firestore son el backend (no se usa Firebase Storage — las imágenes
@@ -1398,6 +1664,7 @@ const db = getFirestore(app);
 // la etapa nunca dependa solo del color. Los colores viven en styles.css
 // (--etapa-<id> y --etapa-<id>-fg) y cambian solos en tema oscuro.
 const ESTADOS = [
+  { id: "vitrina",     n: 0, label: "Vitrina",     color: "var(--etapa-vitrina)",     fg: "var(--etapa-vitrina-fg)" },
   { id: "por_disenar", n: 1, label: "Por diseñar", color: "var(--etapa-por_disenar)", fg: "var(--etapa-por_disenar-fg)" },
   { id: "revisada",    n: 2, label: "Revisada",    color: "var(--etapa-revisada)",    fg: "var(--etapa-revisada-fg)" },
   { id: "programada",  n: 3, label: "Programada",  color: "var(--etapa-programada)",  fg: "var(--etapa-programada-fg)" },
@@ -1422,8 +1689,9 @@ const PLATAFORMAS_DISPONIBLES = ["Instagram", "Facebook", "TikTok", "Reels", "Wh
 const AGENCIA = "Cherry Travels";
 
 function estadoInfo(id) {
-  return ESTADOS.find(e => e.id === id) || ESTADOS[0];
+  return ESTADOS.find(e => e.id === id) || ESTADOS.find(e => e.id === "por_disenar");
 }
+const ESTADOS_EMBUDO = ESTADOS.filter(e => e.id !== "vitrina");   // el día muestra solo el embudo
 function siguienteEstado(id) {
   const i = ESTADOS.findIndex(e => e.id === id);
   return i >= 0 && i < ESTADOS.length - 1 ? ESTADOS[i + 1].id : null;
@@ -1444,6 +1712,8 @@ const estadoApp = {
   modelos: [],   // notas reutilizables (posts con tipo "nota_modelo"): la lista de la que se eligen
   notas: [],   // notas de día (posts con tipo "nota"): ideas sueltas, sin publicación
   filtroTipos: new Set(["promo", "tip", "video", "repost"]),   // tipos que se ven en el mes, la semana y el día
+  vitrinaFiltros: { texto: "", estado: "todos", tipo: "todos", personaje: "todos", destino: "", evento: "",
+    mes: "", vigencia: "todas", moneda: "todas", precioMax: "", mostrarVencidos: false },
   postSeleccionado: null,
 };
 
@@ -1637,6 +1907,7 @@ function fechaDelPost(post) {
 }
 
 function esAtrasada(post) {
+  if (esVitrina(post)) return false;
   const ahora = Date.now();
   if (post.estado === "programada" && post.fechaProgramada) {
     const limite = post.fechaProgramada.toDate().getTime() + HORAS_ATRASO_PROGRAMADA * 3600 * 1000;
@@ -1682,7 +1953,7 @@ function notasSemanaHtml(fecha) {
 }
 
 function postsDelDia(fecha) {
-  return estadoApp.posts.filter(p => estadoApp.filtroTipos.has(tipoDe(p)) && mismoDia(fechaDelPost(p), fecha));
+  return estadoApp.posts.filter(p => !p.eliminada && !esVitrina(p) && estadoApp.filtroTipos.has(tipoDe(p)) && mismoDia(fechaDelPost(p), fecha));
 }
 
 const NOMBRES_MES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1708,6 +1979,7 @@ document.getElementById("btn-hoy").addEventListener("click", () => {
 
 function moverFecha(direccion) {
   const f = new Date(estadoApp.fechaAncla);
+  if (estadoApp.vista === "vitrina") return;
   if (estadoApp.vista === "mes") f.setMonth(f.getMonth() + direccion);
   else if (estadoApp.vista === "semana") f.setDate(f.getDate() + direccion * 7);
   else f.setDate(f.getDate() + direccion);
@@ -1743,6 +2015,7 @@ function render() {
   if (estadoApp.vista === "mes") { renderEtiquetaFecha(); renderMes(); }
   else if (estadoApp.vista === "semana") { renderEtiquetaFecha(); renderSemana(); }
   else if (estadoApp.vista === "agenda") { renderEtiquetaFecha(); renderAgenda(); }
+  else if (estadoApp.vista === "vitrina") { renderEtiquetaFecha(); renderVitrina(); }
   else { renderEtiquetaFecha(); renderDia(); }
 }
 
@@ -1778,7 +2051,9 @@ function hacerActivable(el, etiqueta, accion) {
 function renderEtiquetaFecha() {
   const f = estadoApp.fechaAncla;
   const el = document.getElementById("etiqueta-fecha");
-  if (estadoApp.vista === "mes") {
+  if (estadoApp.vista === "vitrina") {
+    el.textContent = "Vitrina · catálogo";
+  } else if (estadoApp.vista === "mes") {
     el.textContent = `${NOMBRES_MES[f.getMonth()]} ${f.getFullYear()}`;
   } else if (estadoApp.vista === "semana") {
     const inicio = inicioDeSemana(f);
@@ -1923,7 +2198,7 @@ function renderDia() {
   const posts = postsDelDia(estadoApp.fechaAncla);
 
   let html = `<div class="embudo">`;
-  ESTADOS.forEach(estado => {
+  ESTADOS_EMBUDO.forEach(estado => {
     const enEstaEtapa = posts.filter(p => p.estado === estado.id);
     html += `
       <div class="columna-etapa">
@@ -2025,7 +2300,7 @@ async function quitarModelo(id) {
 // Confirmación dentro de la página (no la nativa del navegador): la nativa
 // no se puede aceptar desde automatización y dejaba los borrados a mano.
 // Devuelve true solo si se pulsa «Sí, eliminar».
-function confirmarEnPagina(mensaje) {
+function confirmarEnPagina(mensaje, textoSi = "Sí, eliminar") {
   return new Promise((resolve) => {
     const fondo = document.createElement("div");
     fondo.className = "modal-fondo";
@@ -2044,7 +2319,7 @@ function confirmarEnPagina(mensaje) {
     const btnSi = document.createElement("button");
     btnSi.type = "button";
     btnSi.className = "btn-peligro";
-    btnSi.textContent = "Sí, eliminar";
+    btnSi.textContent = textoSi;
     const cerrar = (valor) => { fondo.remove(); resolve(valor); };
     btnNo.addEventListener("click", () => cerrar(false));
     btnSi.addEventListener("click", () => cerrar(true));
@@ -2176,6 +2451,41 @@ function abrirModal(postId) {
   }
   document.getElementById("campo-notas").value = post.notas || "";
   document.getElementById("campo-destacado").checked = !!post.destacado;
+  // Vitrina/catálogo: se precarga lo que traiga la ficha (arriba o en post.vitrina)
+  // y se guarda el original para escribir solo lo que la persona cambie.
+  const prModal = precioDe(post);
+  const viajeModal = fechaViajeDe(post);
+  const valoresVitrina = {
+    "campo-personaje": personajeDe(post),
+    "campo-destino": destinoDe(post),
+    "campo-evento": eventoDe(post),
+    "campo-precio": prModal.valor == null ? "" : String(prModal.valor),
+    "campo-moneda": prModal.moneda,
+    "campo-fecha-viaje": viajeModal ? fechaLocalISO(viajeModal) : "",
+    "campo-mes-salida": mesSalidaDe(post),
+    "campo-drive": enlaceDriveDe(post),
+  };
+  Object.entries(valoresVitrina).forEach(([id, v]) => {
+    const el = document.getElementById(id);
+    el.value = v; el.dataset.original = v;
+  });
+  const vigModal = estadoVigencia(post, new Date());
+  const reusoModal = fechaReutilizacionDe(post);
+  const metsModal = metricasDe(post);
+  const infoVitrina = [
+    "Estado en catálogo: " + NOMBRE_ESTADO_CATALOGO[estadoCatalogoDe(post)] + " · " + vigModal.etiqueta + ".",
+    reusoModal ? "Reutilizable desde el " + _fechaCorta(reusoModal.desde) +
+      (reusoModal.hasta ? " (ventana 3–4 meses, hasta el " + _fechaCorta(reusoModal.hasta) + ")." : ".") : "",
+    metsModal.length ? "Métricas: " + metsModal.map(m => m.label + " " + m.valor.toLocaleString("es-MX")).join(" · ") + "." : "",
+  ].filter(Boolean).join(" ");
+  const elInfoVitrina = document.getElementById("vitrina-info");
+  elInfoVitrina.textContent = infoVitrina; elInfoVitrina.hidden = !infoVitrina;
+  const driveModal = enlaceDriveDe(post);
+  const elDrive = document.getElementById("drive-enlace");
+  elDrive.innerHTML = driveModal
+    ? `<a href="${escapeHtml(driveModal)}" target="_blank" rel="noopener noreferrer">Descargar de Drive</a> (con la sesión de la agencia)`
+    : "";
+  elDrive.hidden = !driveModal;
 
   if (post.fechaProgramada) {
     const d = post.fechaProgramada.toDate();
@@ -2191,7 +2501,7 @@ function abrirModal(postId) {
     document.getElementById("campo-hora").value = "";
   }
 
-  const info = estadoInfo(post.estado);
+  const info = estadoInfo(estadoCatalogoDe(post));
   document.getElementById("etapa-actual-texto").textContent = info.label + (post.estado === "publicada" && post.publicadaAuto ? " (automático)" : "");
   document.getElementById("etiqueta-atrasada").hidden = !esAtrasada(post);
 
@@ -2199,7 +2509,7 @@ function abrirModal(postId) {
   // permite regresar una etapa por si algo se movió por error).
   const contBotones = document.getElementById("botones-etapa");
   contBotones.innerHTML = "";
-  const idxActual = ESTADOS.findIndex(e => e.id === post.estado);
+  const idxActual = ESTADOS.findIndex(e => e.id === estadoCatalogoDe(post));
   ESTADOS.forEach((estado, idx) => {
     if (idx === idxActual) return;
     const btn = document.createElement("button");
@@ -2211,6 +2521,13 @@ function abrirModal(postId) {
 
   document.getElementById("btn-eliminar").hidden = estadoApp.usuarioRol !== "admin";
   document.getElementById("btn-repost").hidden = post.tipo === "nota" || post.tipo === "nota_modelo";
+  const btnPromover = document.getElementById("btn-promover");
+  btnPromover.hidden = !esVitrina(post);
+  if (esVitrina(post)) {
+    const chequeo = puedePromover(post, new Date());
+    btnPromover.disabled = !chequeo.ok;
+    btnPromover.title = chequeo.ok ? "Pasa a Por diseñar; no se programa sola" : chequeo.motivo;
+  }
   document.getElementById("guardar-msg").hidden = true;
   abrirDialogo(modalPost, document.getElementById("campo-titulo"));
 }
@@ -2259,6 +2576,16 @@ document.getElementById("btn-repost").addEventListener("click", async () => {
   };
   if (original.vigencia !== undefined) datos.vigencia = original.vigencia;
   if (original.vigenciaManual === true) datos.vigenciaManual = true;
+  // La republicación hereda la ficha de catálogo (personaje, precio, Drive…).
+  datos.decision = "PUBLICAR";
+  if (personajeDe(original)) datos.personaje = personajeDe(original);
+  if (destinoDe(original)) datos.destino = destinoDe(original);
+  if (eventoDe(original)) datos.evento = eventoDe(original);
+  const prOriginal = precioDe(original);
+  if (prOriginal.valor != null) { datos.precio_desde = prOriginal.valor; if (prOriginal.moneda) datos.moneda = prOriginal.moneda; }
+  if (mesSalidaDe(original)) datos.mes_salida = mesSalidaDe(original);
+  if (fechaViajeDe(original)) datos.fecha_viaje_o_evento = Timestamp.fromDate(fechaViajeDe(original));
+  if (enlaceDriveDe(original)) datos.driveUrl = enlaceDriveDe(original);
   try {
     const ref = await addDoc(collection(db, "posts"), datos);
     estadoApp.posts.push({ id: ref.id, ...datos }); cerrarDialogo(modalPost); render();
@@ -2337,6 +2664,32 @@ async function guardarPublicacion({ auto = true } = {}) {
     cambios.reelsNA = Object.fromEntries(REDES_HISTORIA.map(r => [r, document.getElementById("reel-na-" + r).checked]));
   }
   Object.assign(cambios, avanceDeEstado(post, hechas, horarios, cambios.plataformas));
+  // Vitrina/catálogo: solo se escribe lo que cambió (las fichas viejas no se
+  // rellenan de campos nuevos por guardar otra cosa).
+  const campoVitrina = id => document.getElementById(id);
+  const cambioVitrina = id => campoVitrina(id).value.trim() !== (campoVitrina(id).dataset.original || "");
+  const driveNuevo = campoVitrina("campo-drive").value.trim();
+  if (driveNuevo && !/^https:\/\/(drive|docs)\.google\.com\//.test(driveNuevo)) {
+    msg.textContent = "El enlace de Drive debe ser https://drive.google.com/… (no se guardó nada).";
+    msg.hidden = false;
+    return false;
+  }
+  if (cambioVitrina("campo-personaje")) cambios.personaje = campoVitrina("campo-personaje").value;
+  if (cambioVitrina("campo-destino")) cambios.destino = campoVitrina("campo-destino").value.trim();
+  if (cambioVitrina("campo-evento")) cambios.evento = campoVitrina("campo-evento").value.trim();
+  if (cambioVitrina("campo-precio")) {
+    const n = Number(campoVitrina("campo-precio").value);
+    cambios.precio_desde = campoVitrina("campo-precio").value && isFinite(n) && n >= 0 ? n : null;
+  }
+  if (cambioVitrina("campo-moneda")) cambios.moneda = campoVitrina("campo-moneda").value;
+  if (cambioVitrina("campo-mes-salida")) cambios.mes_salida = campoVitrina("campo-mes-salida").value;
+  if (cambioVitrina("campo-drive")) cambios.driveUrl = driveNuevo;
+  if (cambioVitrina("campo-fecha-viaje")) {
+    const fv = campoVitrina("campo-fecha-viaje").value;
+    cambios.fecha_viaje_o_evento = fv
+      ? Timestamp.fromDate(new Date(...fv.split("-").map((n, i) => i === 1 ? Number(n) - 1 : Number(n)), 12, 0))
+      : null;
+  }
   // A "Programada" solo se llega manual (mover etapa o aceptar sugerencia): guardar no cambia la etapa.
   // Vigencia: solo se guarda si la persona la cambió (así una detectada del texto no se
   // vuelve "manual" por guardar otra cosa). Si la borra, queda "sin vigencia" a propósito.
@@ -2367,6 +2720,16 @@ async function guardarPublicacion({ auto = true } = {}) {
   if (auto) await aplicarAutoPublicado();
   return true;
 }
+document.getElementById("btn-promover").addEventListener("click", async (e) => {
+  const post = estadoApp.postSeleccionado;
+  if (!post) return;
+  const boton = e.currentTarget;
+  boton.disabled = true;
+  try {
+    if (!(await guardarPublicacion({ auto: false }))) return;
+    if (await promoverPost(post.id, boton)) cerrarDialogo(modalPost);
+  } finally { boton.disabled = false; }
+});
 document.getElementById("btn-guardar").addEventListener("click", async (e) => {
   const boton = e.currentTarget;
   boton.disabled = true;
@@ -2403,6 +2766,17 @@ document.getElementById("btn-eliminar").addEventListener("click", async () => {
 async function moverEtapa(postId, nuevoEstado) {
   const post = estadoApp.posts.find(p => p.id === postId);
   if (!post) return;
+  // Salir de vitrina por los botones de etapa respeta la misma vigencia que
+  // «Promover a publicar» (no es una puerta trasera).
+  if (esVitrina(post) && nuevoEstado !== "vitrina") {
+    const chequeo = puedePromover(post, new Date());
+    if (!chequeo.ok) {
+      const m = document.getElementById("guardar-msg");
+      m.textContent = chequeo.motivo; m.hidden = false;
+      return;
+    }
+    if (!(await confirmarCupoSiRebasa(post, new Date()))) return;
+  }
   // Lo que está en el formulario se guarda primero: así la fecha y los horarios por red que se ven
   // son los que quedan al mover.
   if (estadoApp.postSeleccionado && estadoApp.postSeleccionado.id === postId && !modalPost.hidden) {
@@ -2414,6 +2788,19 @@ async function moverEtapa(postId, nuevoEstado) {
     actualizadoEn: serverTimestamp(),
     ultimoEditor: estadoApp.usuarioUid,
   };
+  if (nuevoEstado === "vitrina") {
+    // A vitrina se entra desprogramada: no ocupa calendario ni agenda.
+    cambios.decision = "VITRINA";
+    cambios.fechaProgramada = null; cambios.horarios = {};
+    cambios.hechas = {}; cambios.hechasAuto = {};
+    cambios.historiasHechas = {}; cambios.reelsHechos = {};
+  } else if (esVitrina(post)) {
+    cambios.decision = "PUBLICAR";
+    if (nuevoEstado === "por_disenar") {
+      cambios.fechaProgramada = null; cambios.horarios = {};
+      cambios.hechas = {}; cambios.hechasAuto = {};
+    }
+  }
   // «Programada» necesita fecha: si no tiene, la de los horarios por red o, si no, la sugerida.
   // Nunca la de creación (así una publicación nueva no caía en el día en que se generó).
   if (nuevoEstado === "programada" && !post.fechaProgramada) {
@@ -2760,6 +3147,7 @@ function textoParaAccion(post, red) {
 
 // Cuando todas las redes de una publicación están hechas, pasa a «Publicada».
 function avanceDeEstado(post, hechas, horarios, plataformas) {
+  if (esVitrina(post)) return {};   // primero se promueve; guardar no la publica
   // Mismas redes que el automático: PLAN.redes + extras marcados (WhatsApp solo si está marcado).
   const redes = redesAProgramar({ plataformas: plataformas !== undefined ? plataformas : post.plataformas });
   const todas = redes.length > 0 && redes.every(r => hechas[r] === true);
@@ -2871,6 +3259,10 @@ function renderMetas() {
   const importa = _inicioDia(new Date()) <= _finDia(_masDias(m.lunes, 6));   // las metas pesan de esta semana en adelante
   const marca = ok => (!importa ? "" : ok ? "✓ " : "⚠ ");
   const clase = ok => "meta-item " + (!importa ? "" : ok ? "ok" : "falta");
+  const item = (n, meta, etiqueta, titulo) => {
+    const ok = n >= meta && n <= meta;
+    return `<span class="${clase(ok)}" title="${titulo}">${marca(ok)}${etiqueta} ${n}/${meta}${n > meta ? " (rebasa)" : ""}</span>`;
+  };
   // Aviso de HOY (siempre, sin importar la semana que se esté viendo): cuántas publicaciones e
   // historias faltan por hacer; al pulsarlo abre la Agenda de hoy.
   const hoy = pendientesDeHoy(estadoApp.posts, new Date());
@@ -2882,11 +3274,14 @@ function renderMetas() {
   if (contadorAgenda) { contadorAgenda.textContent = String(hoy.faltan); contadorAgenda.hidden = hoy.faltan === 0; }
   el.innerHTML =
     `<button type="button" id="meta-hoy" class="meta-item meta-hoy ${claseHoy}" title="Abrir la agenda de hoy">${textoHoy}</button>` +
-    `<span class="meta-item">Semana ${_fechaCorta(m.lunes)} – ${_fechaCorta(finSemana)}</span>` +
-    `<span class="${clase(m.promo.ok && !m.promo.sobre)}" title="Meta ${m.promo.meta} por semana (2 por día); hasta ${m.promo.tope} con las de vigencia">${marca(m.promo.ok && !m.promo.sobre)}Promociones ${m.promo.n}/${m.promo.meta}${m.promo.n > m.promo.meta ? (m.promo.sobre ? ` (pasa del tope de ${m.promo.tope})` : ` (sobre meta, tope ${m.promo.tope})`) : ""}</span>` +
-    `<span class="${clase(m.tip.ok)}">${marca(m.tip.ok)}Tips ${m.tip.n}/${m.tip.min}</span>` +
-    `<span class="${clase(m.video.ok)}">${marca(m.video.ok)}Videos ${m.video.n}/${m.video.min}</span>` +
-    `<span class="${clase(m.repost.ok)}">${marca(m.repost.ok)}Republicaciones ${m.repost.n}/${m.repost.min}</span>` +
+    `<span class="meta-item">Semana ${_fechaCorta(m.lunes)} – ${_fechaCorta(finSemana)} · Meta 14</span>` +
+    item(m.total, PLAN.metas.total, "Total", "14 publicaciones por semana, con historias") +
+    item(m.promo.saki.n, m.promo.saki.meta, "Promos Saki", "5 promos en video de Saki (playas/cruceros)") +
+    item(m.promo.lux.n, m.promo.lux.meta, "Promos Lux", "2 promos en video de Lux (conciertos/eventos)") +
+    (m.promo.sinPersonaje ? `<span class="meta-item falta" title="Promos sin personaje: no cuentan para Saki ni Lux">⚠ Promos sin personaje ${m.promo.sinPersonaje}</span>` : "") +
+    item(m.tip.n, m.tip.meta, "Tips", "2 tips por semana") +
+    item(m.video.n, m.video.meta, "Videos", "3 videos por semana") +
+    item(m.repost.n, m.repost.meta, "Republicaciones", "2 republicaciones por semana (preferencia eventos/conciertos)") +
     `<span class="meta-item" title="Promociones en Por diseñar o Revisada que aún no tienen fecha">Por programar ${cola.sinFecha}</span>` +
     `<span class="${cola.dias < 5 ? "meta-item falta" : "meta-item"}" title="Última promoción programada o sugerida">${cola.dias < 5 ? "⚠ " : ""}${cola.hasta ? "Cubierto hasta el " + _fechaCorta(cola.hasta) : "Sin promociones por publicar"}</span>`;
 }
@@ -2911,6 +3306,161 @@ function actualizarBotonSugerencias() {
   contador.hidden = n === 0;
   btn.classList.toggle("con-sugerencias", n > 0);
   btn.setAttribute("aria-label", n ? `Sugerencias de programación: ${n} pendientes` : "Sugerencias de programación");
+}
+
+// ============================================================================
+// VITRINA — catálogo único buscable/filtrable (incluye lo ya publicado)
+// ============================================================================
+const NOMBRE_ESTADO_CATALOGO = { vitrina: "Vitrina", por_disenar: "Por diseñar", revisada: "Revisada", programada: "Programada", publicada: "Publicada" };
+
+function _opcionesUnicas(valores, actual, etiquetaTodas) {
+  const unicos = [...new Set(valores.filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+  return `<option value="">${etiquetaTodas}</option>` +
+    unicos.map(v => `<option value="${escapeHtml(v)}" ${v === actual ? "selected" : ""}>${escapeHtml(v)}</option>`).join("");
+}
+
+function renderVitrina() {
+  const f = estadoApp.vitrinaFiltros;
+  const ahora = new Date();
+  const catalogo = catalogoVitrina(estadoApp.posts);
+  const lista = filtrarVitrina(estadoApp.posts, f, ahora);
+  const ordenVig = { por_vencer: 0, vigente: 1, sin_vigencia: 2, no_vence: 3, vencido: 4 };
+  lista.sort((a, b) => {
+    const va = estadoVigencia(a, ahora), vb = estadoVigencia(b, ahora);
+    return (ordenVig[va.clase] - ordenVig[vb.clase]) ||
+      ((va.fecha ? va.fecha.getTime() : Infinity) - (vb.fecha ? vb.fecha.getTime() : Infinity)) ||
+      String(a.titulo || "").localeCompare(String(b.titulo || ""), "es");
+  });
+  const sel = (id, etiqueta, opciones) => `<label>${etiqueta}<select id="${id}">${opciones}</select></label>`;
+  const opt = (v, t, actual) => `<option value="${v}" ${v === actual ? "selected" : ""}>${t}</option>`;
+
+  const tarjetas = lista.map(post => {
+    const est = estadoCatalogoDe(post);
+    const info = estadoInfo(est);
+    const vig = estadoVigencia(post, ahora);
+    const pr = precioDe(post);
+    const per = personajeDe(post);
+    const drive = enlaceDriveDe(post);
+    const reuso = fechaReutilizacionDe(post);
+    const mets = metricasDe(post);
+    const imagenValida = typeof post.imagenUrl === "string" && post.imagenUrl.startsWith(PREFIJO_IMAGEN_VALIDO);
+    const promo = puedePromover(post, ahora);
+    const mes = mesSalidaDe(post);
+    return `
+    <article class="vitrina-card" style="${varsEtapa(info)}" data-id="${escapeHtml(post.id)}">
+      ${imagenValida ? `<img src="${escapeHtml(post.imagenUrl)}" alt="" />` : ""}
+      <h3>${iconoTipoHtml(post)} ${escapeHtml(post.titulo || "(sin título)")}</h3>
+      <div class="vitrina-badges">
+        <span class="badge badge-estado">${NOMBRE_ESTADO_CATALOGO[est]}</span>
+        <span class="badge">${NOMBRE_TIPO[tipoDe(post)]}</span>
+        ${per ? `<span class="badge">${per === "SAKI" ? "Saki" : per === "LUX" ? "Lux" : "Sin personaje"}</span>` : ""}
+        <span class="badge vig-${vig.clase}">${escapeHtml(vig.etiqueta)}</span>
+      </div>
+      <div class="vitrina-meta">
+        ${destinoDe(post) ? `<span>Destino: ${escapeHtml(destinoDe(post))}</span>` : ""}
+        ${eventoDe(post) ? `<span>Evento: ${escapeHtml(eventoDe(post))}</span>` : ""}
+        ${pr.texto ? `<span><strong>${escapeHtml(pr.texto)}</strong></span>` : ""}
+        ${mes ? `<span>Mes de salida: ${escapeHtml(mes)}</span>` : ""}
+        ${reuso ? `<span>Reutilizable desde el ${_fechaCorta(reuso.desde)}${reuso.hasta ? " (ventana 3–4 meses, hasta el " + _fechaCorta(reuso.hasta) + ")" : ""}</span>` : ""}
+        ${mets.length ? `<span>${mets.map(m => escapeHtml(m.label) + ": " + m.valor.toLocaleString("es-MX")).join(" · ")}</span>` : ""}
+      </div>
+      ${esVitrina(post) && !promo.ok ? `<div class="vitrina-motivo">${escapeHtml(promo.motivo)}</div>` : ""}
+      <div class="vitrina-acciones">
+        <button type="button" class="vit-abrir" data-id="${escapeHtml(post.id)}">Abrir ficha</button>
+        ${esVitrina(post) ? `<button type="button" class="btn-primario vit-promover" data-id="${escapeHtml(post.id)}" ${promo.ok ? "" : "disabled"}>Promover a publicar</button>` : ""}
+        ${drive ? `<a href="${escapeHtml(drive)}" target="_blank" rel="noopener noreferrer">Descargar de Drive</a>` : ""}
+      </div>
+    </article>`;
+  }).join("");
+
+  contenedor.innerHTML = `
+    <section aria-label="Vitrina, catálogo único">
+      <form class="vitrina-filtros" id="vitrina-filtros">
+        <label>Buscar<input type="search" id="vit-texto" value="${escapeHtml(f.texto)}" placeholder="Destino, evento, título…" /></label>
+        ${sel("vit-estado", "Estado", ["todos", "vitrina", "por_disenar", "revisada", "programada", "publicada"].map(v => opt(v, v === "todos" ? "Todos" : NOMBRE_ESTADO_CATALOGO[v], f.estado)).join(""))}
+        ${sel("vit-tipo", "Tipo", [["todos", "Todos"], ["promo", "Promo"], ["video", "Video"], ["tip", "Tip"], ["repost", "Republicación"]].map(([v, t]) => opt(v, t, f.tipo)).join(""))}
+        ${sel("vit-personaje", "Personaje", [["todos", "Todos"], ["SAKI", "Saki"], ["LUX", "Lux"], ["NINGUNO", "Sin personaje"]].map(([v, t]) => opt(v, t, f.personaje)).join(""))}
+        ${sel("vit-destino", "Destino", _opcionesUnicas(catalogo.map(destinoDe), f.destino, "Todos"))}
+        ${sel("vit-evento", "Evento", _opcionesUnicas(catalogo.map(eventoDe), f.evento, "Todos"))}
+        ${sel("vit-mes", "Mes de salida", _opcionesUnicas(catalogo.map(mesSalidaDe), f.mes, "Todos"))}
+        ${sel("vit-vigencia", "Vigencia", [["todas", "Todas"], ["vigente", "Vigente"], ["por_vencer", "Por vencer (ámbar)"], ["vencido", "Vencido (rojo)"], ["sin_vigencia", "Sin vigencia"], ["no_vence", "No vence (tip/video)"]].map(([v, t]) => opt(v, t, f.vigencia)).join(""))}
+        ${sel("vit-moneda", "Moneda", [["todas", "Todas"], ["MXN", "MXN"], ["USD", "USD"]].map(([v, t]) => opt(v, t, f.moneda)).join(""))}
+        <label>Precio máximo<input type="number" id="vit-precio" min="0" step="any" inputmode="decimal" value="${escapeHtml(f.precioMax)}" placeholder="Ej. 15000" /></label>
+        <label class="fila-check"><input type="checkbox" id="vit-vencidos" ${f.mostrarVencidos ? "checked" : ""} /> Mostrar vencidos</label>
+      </form>
+      <p class="vitrina-resumen">${lista.length} de ${catalogo.length} fichas en el catálogo (una por publicación, sin duplicar; lo publicado también se ve aquí).</p>
+      <div class="vitrina-grid">${tarjetas || '<p class="tarjeta-vacio">Nada con esos filtros. Prueba quitar alguno o marcar «Mostrar vencidos».</p>'}</div>
+    </section>`;
+
+  const aplicar = (id, clave, esCheck) => {
+    const el = document.getElementById(id);
+    const evento = (id === "vit-texto" || id === "vit-precio") ? "input" : "change";
+    el.addEventListener(evento, () => {
+      estadoApp.vitrinaFiltros[clave] = esCheck ? el.checked : el.value;
+      const pos = el.selectionStart;
+      renderVitrina();
+      const nuevo = document.getElementById(id);
+      if (nuevo && (id === "vit-texto" || id === "vit-precio")) {
+        nuevo.focus();
+        try { nuevo.setSelectionRange(pos, pos); } catch (e) { /* number no siempre deja */ }
+      }
+    });
+  };
+  aplicar("vit-texto", "texto"); aplicar("vit-estado", "estado"); aplicar("vit-tipo", "tipo");
+  aplicar("vit-personaje", "personaje"); aplicar("vit-destino", "destino"); aplicar("vit-evento", "evento");
+  aplicar("vit-mes", "mes"); aplicar("vit-vigencia", "vigencia"); aplicar("vit-moneda", "moneda");
+  aplicar("vit-precio", "precioMax"); aplicar("vit-vencidos", "mostrarVencidos", true);
+  document.getElementById("vitrina-filtros").addEventListener("submit", e => e.preventDefault());
+  contenedor.querySelectorAll(".vit-abrir").forEach(b => b.addEventListener("click", () => abrirModal(b.dataset.id)));
+  contenedor.querySelectorAll(".vit-promover").forEach(b => b.addEventListener("click", () => promoverPost(b.dataset.id, b)));
+}
+
+// Aviso de cupo semanal por personaje (no bloquea: sugiere vitrina destacada).
+async function confirmarCupoSiRebasa(post, fechaRef) {
+  if (tipoDe(post) !== "promo") return true;
+  const per = personajeDe(post);
+  const m = metasSemana(estadoApp.posts.filter(p => p.id !== post.id), fechaRef || new Date());
+  const cupo = per === "SAKI" ? m.promo.saki : per === "LUX" ? m.promo.lux : null;
+  if (cupo && cupo.n >= cupo.meta) {
+    return confirmarEnPagina(
+      `Cupo de ${per === "SAKI" ? "Saki" : "Lux"} lleno esta semana (${cupo.n}/${cupo.meta} promos). ` +
+      `La meta es 5 Saki + 2 Lux; lo que rebasa conviene dejarlo en vitrina destacada. ¿Seguir de todos modos?`,
+      "Sí, seguir");
+  }
+  if (!cupo && m.promo.n >= m.promo.meta) {
+    return confirmarEnPagina(
+      `Ya hay ${m.promo.n}/${m.promo.meta} promos esta semana (meta 7: 5 Saki + 2 Lux). ¿Seguir de todos modos?`,
+      "Sí, seguir");
+  }
+  return true;
+}
+
+// Promover: vitrina -> Por diseñar. Respeta vigencia; NO programa solo
+// (limpia fecha/horarios para que entre a sugerencias como ficha nueva).
+async function promoverPost(postId, boton) {
+  const post = estadoApp.posts.find(p => p.id === postId);
+  if (!post) return false;
+  const chequeo = puedePromover(post, new Date());
+  if (!chequeo.ok) { alert(chequeo.motivo); return false; }
+  if (!(await confirmarCupoSiRebasa(post, new Date()))) return false;
+  if (boton) boton.disabled = true;
+  const cambios = {
+    estado: "por_disenar", decision: "PUBLICAR",
+    fechaProgramada: null, horarios: {}, hechas: {}, hechasAuto: {},
+    historiasHechas: {}, reelsHechos: {}, publicadaAuto: false,
+    actualizadoEn: serverTimestamp(), ultimoEditor: estadoApp.usuarioUid,
+  };
+  try {
+    await updateDoc(doc(db, "posts", post.id), cambios);
+  } catch (err) {
+    console.error("Error al promover desde vitrina:", err);
+    alert("No se promovió: " + mensajeErrorFirestore(err));
+    if (boton) boton.disabled = false;
+    return false;
+  }
+  Object.assign(post, cambios, { actualizadoEn: Timestamp.now() });
+  render();
+  return true;
 }
 
 function renderSugerencias() {
@@ -2945,6 +3495,7 @@ async function aceptarSugerencia(s) {
   const post = estadoApp.posts.find(p => p.id === s.id);
   const msg = document.getElementById("sug-msg");
   if (!post) return false;
+  if (!(await confirmarCupoSiRebasa(post, s.dia))) return false;
   const horarios = {};
   Object.entries(s.horarios).forEach(([r, d]) => { horarios[r] = Timestamp.fromDate(d); });
   const nombres = Object.keys(s.horarios).map(r => NOMBRE_RED[r]);
@@ -3015,8 +3566,11 @@ document.getElementById("form-nueva").addEventListener("submit", async (e) => {
     titulo: document.getElementById("nueva-titulo").value.trim(),
     tipo: document.getElementById("nueva-tipo").value,
     plataformas: ["Instagram", "Facebook", "TikTok"],
-    estado: "por_disenar",
-    fechaProgramada: f ? Timestamp.fromDate(new Date(...f.split("-").map((n, i) => i === 1 ? Number(n) - 1 : Number(n)), 14, 0)) : null,
+    estado: document.getElementById("nueva-estado").value,
+    decision: document.getElementById("nueva-estado").value === "vitrina" ? "VITRINA" : "PUBLICAR",
+    personaje: document.getElementById("nueva-personaje").value,
+    fechaProgramada: f && document.getElementById("nueva-estado").value !== "vitrina"
+      ? Timestamp.fromDate(new Date(...f.split("-").map((n, i) => i === 1 ? Number(n) - 1 : Number(n)), 14, 0)) : null,
     copy: document.getElementById("nueva-copy").value,
     notas: "",
     fuente: "Manual",
