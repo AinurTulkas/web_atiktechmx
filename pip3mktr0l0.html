@@ -12,7 +12,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
 :root {
   color-scheme: light;
@@ -1195,13 +1194,14 @@ function consultaDriveDe(post) {
 }
 function elegirArchivoDrive(archivos, post) {
   const r = referenciasDriveDe(post);
-  const candidatos = (archivos || []).filter(a => a && a.id && a.webViewLink &&
+  let candidatos = (archivos || []).filter(a => a && a.id && a.webViewLink &&
     a.mimeType !== "application/vnd.google-apps.folder");
+  // Con archivo en rutaLocal se exige nombre EXACTO: ante la duda no se
+  // elige un enlace parecido; se avisa y se pega a mano.
+  if (r.archivo) candidatos = candidatos.filter(a => a.name === r.archivo);
   if (!candidatos.length) return null;
   const puntaje = a => {
     let p = 0;
-    if (r.archivo && a.name === r.archivo) p += 100;
-    else if (r.archivo && String(a.name || "").toLowerCase() === r.archivo.toLowerCase()) p += 90;
     if (r.carpeta && String(a.name || "").includes(r.carpeta)) p += 20;
     if (r.titulo && String(a.name || "").includes(r.titulo)) p += 10;
     return p;
@@ -2600,27 +2600,59 @@ function leerPlataformasSeleccionadas() {
 document.getElementById("modal-cerrar").addEventListener("click", () => cerrarDialogo(modalPost));
 
 // Paso 5: buscar el enlace de Drive con la sesión Google de la agencia.
-// Requiere un OAuth Client ID web (Google Cloud, Drive API habilitada y este
-// origen autorizado) en DRIVE_OAUTH_CLIENT_ID; sin eso, el botón avisa y el
-// enlace se sigue pegando a mano. El token vive solo en memoria y el alcance
-// es de solo lectura de metadatos: no se tocan permisos del archivo.
-const DRIVE_OAUTH_CLIENT_ID = "";
+// El Client ID NO va fijo en el código: cada agencia/despliegue lo configura
+// sin editar este archivo, en este orden: window.MI_FLUVIANA_CONFIG
+// .driveOauthClientId, localStorage "mf_drive_oauth_client_id" o un
+// mf-config.json junto a esta página con {"driveOauthClientId": "..."}.
+// Sin configuración el botón avisa y el enlace se pega a mano. Google
+// Identity Services se carga SOLO si hay Client ID y se pulsa el botón.
+// El token vive solo en memoria y el alcance es de solo lectura de
+// metadatos: no se tocan permisos del archivo.
+let _driveClientIdCache;
+async function obtenerDriveClientId() {
+  if (_driveClientIdCache !== undefined) return _driveClientIdCache;
+  let id = "";
+  try { id = (window.MI_FLUVIANA_CONFIG || {}).driveOauthClientId || ""; } catch (e) {}
+  if (!id) { try { id = localStorage.getItem("mf_drive_oauth_client_id") || ""; } catch (e) {} }
+  if (!id) {
+    try {
+      const resp = await fetch("mf-config.json", { cache: "no-store" });
+      if (resp.ok) id = (await resp.json()).driveOauthClientId || "";
+    } catch (e) {}
+  }
+  _driveClientIdCache = String(id || "").trim();
+  return _driveClientIdCache;
+}
+let _gisCargando = null;
+function cargarGoogleIdentity() {
+  if (window.google && google.accounts && google.accounts.oauth2) return Promise.resolve();
+  if (!_gisCargando) {
+    _gisCargando = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "https://accounts.google.com/gsi/client";
+      script.async = true;
+      script.onload = () => resolve();
+      script.onerror = () => { _gisCargando = null; reject(new Error("no cargó Google Identity Services")); };
+      document.head.appendChild(script);
+    });
+  }
+  return _gisCargando;
+}
 let _driveTokenClient = null;
-document.getElementById("btn-buscar-drive").addEventListener("click", () => {
+document.getElementById("btn-buscar-drive").addEventListener("click", async () => {
   const post = estadoApp.postSeleccionado;
   const estado = document.getElementById("drive-busqueda-estado");
   const avisar = texto => { estado.textContent = texto; estado.hidden = !texto; };
   if (!post) return;
   const consulta = consultaDriveDe(post);
   if (!consulta) { avisar("Esta ficha no trae archivo, carpeta ni título para buscar en Drive; pega el enlace a mano."); return; }
-  if (!DRIVE_OAUTH_CLIENT_ID) {
-    avisar("Falta configurar el OAuth Client ID de Drive; mientras tanto pega el enlace a mano.");
+  const clientId = await obtenerDriveClientId();
+  if (!clientId) {
+    avisar("Drive aún no está configurado para esta agencia; mientras tanto pega el enlace a mano.");
     return;
   }
-  if (!window.google || !google.accounts || !google.accounts.oauth2) {
-    avisar("Google aún no cargó; inténtalo de nuevo o pega el enlace a mano.");
-    return;
-  }
+  try { await cargarGoogleIdentity(); }
+  catch (e) { avisar("No se pudo cargar Google; pega el enlace a mano."); return; }
   const buscar = async token => {
     const params = new URLSearchParams({
       q: consulta, pageSize: "20", orderBy: "modifiedTime desc",
@@ -2633,7 +2665,9 @@ document.getElementById("btn-buscar-drive").addEventListener("click", () => {
     const datos = await resp.json();
     const elegido = elegirArchivoDrive(datos.files || [], post);
     if (!elegido) {
-      avisar("No se encontró el archivo en Drive (¿ya sincronizó?); pega el enlace a mano.");
+      avisar(referenciasDriveDe(post).archivo
+        ? "No hay un archivo con ese nombre exacto en Drive; pega el enlace a mano."
+        : "No se encontró el archivo en Drive (¿ya sincronizó?); pega el enlace a mano.");
       return;
     }
     document.getElementById("campo-drive").value = elegido.webViewLink;
@@ -2641,7 +2675,7 @@ document.getElementById("btn-buscar-drive").addEventListener("click", () => {
   };
   if (!_driveTokenClient) {
     _driveTokenClient = google.accounts.oauth2.initTokenClient({
-      client_id: DRIVE_OAUTH_CLIENT_ID,
+      client_id: clientId,
       scope: "https://www.googleapis.com/auth/drive.metadata.readonly",
       callback: resp => {
         if (resp && resp.access_token) buscar(resp.access_token).catch(e => avisar("No se pudo buscar en Drive: " + e.message));
